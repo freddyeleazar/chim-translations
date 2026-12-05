@@ -1,0 +1,63 @@
+name: build-es
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: lastseed
+            repo: CageTV/Last-Seed-2026
+            ref: v1.4.4
+            project: plugin
+            vcpkg: plugin/build-local/vcpkg.json
+            dll: LastSeed.dll
+            files: plugin/src/Menu.cpp,plugin/src/McmTable.h
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ matrix.repo }}
+          ref: ${{ matrix.ref }}
+          path: src
+
+      - uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: x64
+
+      - uses: lukka/run-vcpkg@v11
+        with:
+          vcpkgJsonGlob: src/${{ matrix.vcpkg }}
+
+      - name: Apply UI translation
+        run: node scripts/apply-es.mjs --source src --translation translations/${{ matrix.name }}/es.json --files ${{ matrix.files }} --cmake ${{ matrix.project }}/CMakeLists.txt
+
+      - name: Apply Last Seed Spanish food classifier
+        if: matrix.name == 'lastseed'
+        run: node scripts/apply-classifier-es.mjs --source src --map patches/food-es.json
+
+      - name: Validate translations
+        run: node scripts/validate-es.mjs --translation translations/${{ matrix.name }}/es.json
+
+      - name: Configure
+        working-directory: src/${{ matrix.project }}
+        run: cmake --preset release
+
+      - name: Build
+        working-directory: src/${{ matrix.project }}
+        run: cmake --build --preset release
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.name }}-es
+          path: |
+            src/${{ matrix.project }}/build/release/${{ matrix.dll }}
+            src/${{ matrix.project }}/build/release/${{ matrix.dll }}
