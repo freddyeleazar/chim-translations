@@ -15,7 +15,7 @@ jobs:
             project: plugin
             vcpkg: plugin/build-local/vcpkg.json
             dll: LastSeed.dll
-            files: plugin/src/Menu.cpp,plugin/src/McmTable.h
+            files: plugin/src/Menu.cpp,plugin/src/McmTable.h,plugin/src/NativeFoodLists.cpp
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
