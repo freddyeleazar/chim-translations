@@ -1,9 +1,7 @@
-name: build-es
+﻿name: build-es
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
 
 jobs:
   build:
@@ -61,3 +59,4 @@ jobs:
           path: |
             src/${{ matrix.project }}/build/release/${{ matrix.dll }}
             src/${{ matrix.project }}/build/release/${{ matrix.dll }}
+
