@@ -20,10 +20,17 @@ let total = 0;
 for (const rel of files) {
   const file = path.join(source, rel);
   const text = fs.readFileSync(file, 'utf8');
+  const blocked = new Set();
+  if (/McmTable\.h$/.test(rel)) {
+    for (const m of text.matchAll(/\{\s*Kind::[^,]+,\s*"[^"]*",\s*0x[0-9A-Fa-f]+,\s*"([^"]*)"/g)) {
+      if (m[1]) blocked.add(m[1]);
+    }
+  }
   let count = 0;
   const out = text.replace(/"((?:\\.|[^"\\])*)"/g, (full, body) => {
     let value;
     try { value = JSON.parse('"' + body + '"'); } catch { return full; }
+    if (blocked.has(value)) return full;
     if (!Object.prototype.hasOwnProperty.call(map, value)) return full;
     count++;
     return JSON.stringify(map[value]);
