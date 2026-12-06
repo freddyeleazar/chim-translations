@@ -72,7 +72,7 @@
     "description": "Exposición\nTu Exposición ha aumentado y tus habilidades están empezando a verse afectadas. Deberías buscar un fuego para entrar en calor.\nAumentar tu Calor total (llevando armadura cálida) puede reducir tu tasa de Exposición.\nCon un Exposición muy alto, te desmayarás y, por defecto, te despertarás en otro lugar."
   },
   "_Frost_Help_Shelter": {
-    "name": "Wet",
+    "name": "Mojado",
     "description": "FUEGO Y REFUGIO\nEsta zona es tan fría que, incluso con un fuego, no consigues entrar en calor. Los refugios retienen el calor, lo que hace que tu fuego sea más eficaz. Normalmente puedes entrar en calor montando una tienda de campaña cerca del fuego y metiéndote dentro.\nTambién puedes refugiarte en un edificio o una cueva cercanos, o debajo de cualquier cosa lo suficientemente grande como para cubrirte.\nLas hogueras más grandes dan más calor que las pequeñas. Las tiendas de piel dan más calor que las de cuero."
   },
   "_Frost_Help_Warmth": {
@@ -84,7 +84,7 @@
     "description": "El Calor es mayor con equipamiento que tenga aislamiento y pieles. Reduce tu tasa de Exposición en todo momento.\nEl Cobertura es mayor con equipamiento que tenga un ajuste ceñido y materiales repelentes al agua, que bloqueen el viento y la lluvia. Esto retrasa la velocidad a la que te mojas bajo la lluvia y tu índice de Exposición en condiciones meteorológicas adversas.\nPuedes modificar la protección de cualquier equipo seleccionando el poder «Inspeccionar equipo» en el menú de Magia y pulsando «Grito»."
   },
   "_Frost_Help_Wet": {
-    "name": "Wet",
+    "name": "Mojado",
     "description": "Humedad\nEstás empapado por la lluvia o por haber nadado, lo que aumenta considerablemente tu nivel de Exposición. Sécate acercándote a una hoguera o pasando el tiempo suficiente al abrigo de la lluvia y sin nadar.\nAumentar tu nivel de Cobertura puede ayudarte a evitar mojarte con la lluvia."
   },
   "_Frost_HypoState_0": {
@@ -1135,18 +1135,18 @@
     "description": "Estás empapado."
   },
   "_Frost_BeastEffect": {
-    "name": "Fortify Calor",
+    "name": "Aumentar calor",
     "description": "Tu naturaleza bestial mejora tu índice Calor en <500> puntos."
   },
   "_Frost_BoundCloakFX": {
     "name": "Efecto de llama de la Capa Encantada"
   },
   "_Frost_CloakState_Spell_BoundGreater": {
-    "name": "Fortificar Calor y Cobertura",
+    "name": "Aumentar calor y cobertura",
     "description": "Crea una capa mágica de gran calidad durante <dur> segundos."
   },
   "_Frost_CloakState_Spell_BoundLesser": {
-    "name": "Fortificar Calor y Cobertura",
+    "name": "Aumentar calor y cobertura",
     "description": "Crea una capa mágica durante <dur> segundos."
   },
   "_Frost_ColdWater_Effect0": {
@@ -1196,23 +1196,23 @@
     "description": "Tu bebida reduce Exposición en <20> durante <3> minutos. Obtendrás <25> Exposición cuando el efecto desaparezca."
   },
   "_Frost_ExposureArmorFFSelf_1": {
-    "name": "Fortify Calor",
+    "name": "Aumentar calor",
     "description": "Mejora la puntuación Calor del lanzador en <10> puntos durante <dur> segundos."
   },
   "_Frost_ExposureArmorFFSelf_2": {
-    "name": "Fortify Calor",
+    "name": "Aumentar calor",
     "description": "Mejora la puntuación Calor del lanzador en <20> puntos durante <dur> segundos."
   },
   "_Frost_ExposureArmorFFSelf_3": {
-    "name": "Fortify Calor",
+    "name": "Aumentar calor",
     "description": "Mejora la puntuación Calor del lanzador en <30> puntos durante <dur> segundos."
   },
   "_Frost_FoodBuff": {
-    "name": "Fortify Calor",
+    "name": "Aumentar calor",
     "description": "Tu comida mejora tu índice Calor en <25> puntos."
   },
   "_Frost_FrostbiteBodyEffect": {
-    "name": "Congelación (Cuerpo)",
+    "name": "Congelación (cuerpo)",
     "description": "<-25>% Regeneración de salud, magicka y resistencia."
   },
   "_Frost_FrostbiteFeetEffect": {
@@ -1220,11 +1220,11 @@
     "description": "<-10> Sigilo; <-20>% velocidad de movimiento."
   },
   "_Frost_FrostbiteHandsEffect": {
-    "name": "Congelación (Hands)",
+    "name": "Congelación (manos)",
     "description": "<-10> Tiro con arco, Bloqueo, Armas de una mano y Armas de dos manos; <-30> Carterismo y Apertura de cerraduras."
   },
   "_Frost_FrostbiteHeadEffect": {
-    "name": "Congelación (Jefe)",
+    "name": "Congelación (cabeza)",
     "description": "<-10> Habla, Alteración, Restauración, Conjuración, Destrucción e Ilusión."
   },
   "_Frost_Frostbite_MovementPenalty": {
@@ -1234,7 +1234,7 @@
     "name": "Congelación: Se ha reducido la habilidad «Sigilo»"
   },
   "_Frost_FrostResistBonusEffect": {
-    "name": "Fortify Calor",
+    "name": "Aumentar calor",
     "description": "Tu resistencia a la escarcha mejora tu Calor en <mag> puntos."
   },
   "_Frost_HandWarmingEffect": {
@@ -1370,7 +1370,7 @@
     "name": "Exposición: Cálido"
   },
   "_Frost_ImmuneEffect": {
-    "name": "Exposición Inmunidad",
+    "name": "Inmunidad a la exposición",
     "description": "Tu raza te hace completamente inmune a Exposición."
   },
   "_Frost_InnerFire_Effect": {
@@ -1380,15 +1380,15 @@
     "name": "Comprobar estado y equipo equipado"
   },
   "_Frost_KindleEffect": {
-    "name": "Kindle",
+    "name": "Encender",
     "description": "Consume una leña del lanzador para restaurar <20> puntos de Exposición."
   },
   "_Frost_KindleEffectScroll": {
-    "name": "Kindle",
+    "name": "Encender",
     "description": "Consume una leña del lanzador para restaurar <20> puntos de Exposición."
   },
   "_Frost_LegacyConfig_Effect": {
-    "name": "Frostfall Config",
+    "name": "Configuración de Frostfall",
     "description": "Configurar Frostfall."
   },
   "_Frost_MovementPenalty": {
@@ -1443,22 +1443,22 @@
     "name": "Efecto «Detectar refugio cercano»"
   },
   "_Frost_SootheEffect1": {
-    "name": "Soothe",
+    "name": "Calmar",
     "description": "Exposición se reduce en <mag> durante <30> segundos. Cuando el efecto desaparece, se vuelve a obtener el Exposición."
   },
   "_Frost_SootheEffect2": {
-    "name": "Soothe",
+    "name": "Calmar",
     "description": "Exposición se reduce en <mag> durante <30> segundos. Cuando el efecto desaparece, se vuelve a obtener el Exposición."
   },
   "_Frost_SootheEffect3": {
-    "name": "Soothe",
+    "name": "Calmar",
     "description": "Exposición se reduce en <mag> durante <30> segundos. Cuando el efecto desaparece, se vuelve a obtener el Exposición."
   },
   "_Frost_SwimEventEffect": {
     "name": "Efecto del evento «Nadar»"
   },
   "_Frost_TorchStateEffect": {
-    "name": "Fortify Calor",
+    "name": "Aumentar calor",
     "description": "Tu antorcha mejora tu índice Calor en <25> puntos."
   },
   "_Frost_TransmuteWoodEffect": {
@@ -1466,25 +1466,25 @@
     "description": "Transforma una rama en madera muerta, o la madera muerta en leña si el lanzador lleva alguna consigo."
   },
   "_Frost_VampireEffect": {
-    "name": "Fortify Calor",
+    "name": "Aumentar calor",
     "description": "Tu naturaleza de no-muerto te hace menos susceptible a los efectos de Exposición. Tu índice Calor aumenta en <100> puntos y eres inmune a Congelación."
   },
   "_Frost_VaporBlastConditionCheck": {
-    "name": "Vapor Blast",
+    "name": "Estallido de vapor",
     "description": "Genera una ráfaga de vapor que seca al lanzador e inflige hasta <50> puntos de daño de fuego. No surte efecto si el lanzador está seco."
   },
   "_Frost_VaporBlastConditionCheckScroll": {
-    "name": "Vapor Blast",
+    "name": "Estallido de vapor",
     "description": "Genera una ráfaga de vapor que seca al lanzador e inflige hasta <50> puntos de daño de fuego. No surte efecto si el lanzador está seco."
   },
   "_Frost_VaporBlastDamp": {
-    "name": "Vapor Blast Damp"
+    "name": "Humedad por estallido de vapor"
   },
   "_Frost_VaporBlastDrenched": {
     "name": "Empapado por la explosión de vapor"
   },
   "_Frost_VaporBlastWet": {
-    "name": "Vapor Blast Wet"
+    "name": "Mojado por estallido de vapor"
   },
   "_Frost_WaterPotionEffect": {
     "name": "Extracto de baya de nieve",
@@ -1498,19 +1498,19 @@
     "name": "Efecto «Bien aislado»"
   },
   "_Frost_WetStateEffect1": {
-    "name": "Damp",
+    "name": "Húmedo",
     "description": "Estás mojado. El Exposición aumentará ligeramente más rápido cuando estés al aire libre. Eres un <12> % más vulnerable al daño por descarga eléctrica y un <12> % más resistente al daño por fuego."
   },
   "_Frost_WetStateEffect1NoShader": {
-    "name": "Damp",
+    "name": "Húmedo",
     "description": "Estás mojado. El Exposición aumentará ligeramente más rápido cuando estés al aire libre. Eres un <12> % más vulnerable al daño por descarga eléctrica y un <12> % más resistente al daño por fuego."
   },
   "_Frost_WetStateEffect2": {
-    "name": "Wet",
+    "name": "Mojado",
     "description": "Estás mojado. El Exposición aumentará más rápido cuando estés al aire libre. Eres un <25> % más vulnerable al daño por descarga eléctrica y un <25> % más resistente al daño por fuego."
   },
   "_Frost_WetStateEffect2NoShader": {
-    "name": "Wet",
+    "name": "Mojado",
     "description": "Estás mojado. El Exposición aumentará más rápido cuando estés al aire libre. Eres un <25> % más vulnerable al daño por descarga eléctrica y un <25> % más resistente al daño por fuego."
   },
   "_Frost_WetStateEffect3": {
@@ -1528,10 +1528,10 @@
     "name": "Vulnerabilidad a la descarga eléctrica"
   },
   "_Frost_WindbreakerEffect": {
-    "name": "Efecto «Windbreaker»"
+    "name": "Rompevientos"
   },
   "_Frost_BeastSpell": {
-    "name": "Undying"
+    "name": "Imperecedero"
   },
   "_Frost_BoundCloakSpellGreater": {
     "name": "Capa encantada, superior"
@@ -1552,13 +1552,13 @@
     "name": "Conjurar refugio, menor"
   },
   "_Frost_ExposureArmorSpell_1": {
-    "name": "Foxskin"
+    "name": "Piel de zorro"
   },
   "_Frost_ExposureArmorSpell_2": {
-    "name": "Wolfskin"
+    "name": "Piel de lobo"
   },
   "_Frost_ExposureArmorSpell_3": {
-    "name": "Bearskin"
+    "name": "Piel de oso"
   },
   "_Frost_FrostResistBonusSpell": {
     "name": "Resistir a la escarcha"
@@ -1591,7 +1591,7 @@
     "description": "<-75%> Regeneración de salud, magicka y resistencia; <-60> Tiro con arco, armas de una mano, armas de dos manos, bloqueo, sigilo, oratoria y todas las habilidades de magicka; <-100> Carterismo y apertura de cerraduras."
   },
   "_Frost_ImmuneSpell": {
-    "name": "Undying"
+    "name": "Imperecedero"
   },
   "_Frost_InnerFireSpell": {
     "name": "Fuego interior",
@@ -1602,7 +1602,7 @@
     "description": "Comprueba tus valores actuales de Exposición y Humedad. Consulta y modifica la protección de tu equipamiento equipado."
   },
   "_Frost_KindleSpell": {
-    "name": "Kindle"
+    "name": "Encender"
   },
   "_Frost_LegacyConfig_Spell": {
     "name": "Opciones: Frostfall",
@@ -1622,13 +1622,13 @@
     "name": "Rayo detector de refugios"
   },
   "_Frost_SootheSpell1": {
-    "name": "Soothe"
+    "name": "Calmar"
   },
   "_Frost_SootheSpell2": {
-    "name": "Bask"
+    "name": "Deleitarse"
   },
   "_Frost_SootheSpell3": {
-    "name": "Revel"
+    "name": "Regocijarse"
   },
   "_Frost_SwimEventSpell": {
     "name": "Hechizo del evento de natación"
@@ -1640,13 +1640,14 @@
     "name": "Transmutar madera"
   },
   "_Frost_VampireSpell": {
-    "name": "Undying"
+    "name": "Imperecedero"
   },
   "_Frost_VaporBlast": {
-    "name": "Vapor Blast"
+    "name": "Estallido de vapor",
+    "description": ""
   },
   "_Frost_VaporBlastEffects": {
-    "name": "Vapor Blast"
+    "name": "Estallido de vapor"
   },
   "_Frost_Weathersense_Spell": {
     "name": "Sentido del clima",
@@ -1660,5 +1661,244 @@
   },
   "_Frost_WindbreakerSpell": {
     "name": "Hechizo del evento de natación"
+  },
+  "_Frost_RescueLetterSettlement": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Se topó contigo, temblando de frío, mientras cabalgaba. Tenía un asunto urgente que atender, así que, aunque no pude llevarte al pueblo más cercano, pensé que lo mejor era llevarte conmigo. Si los dioses consideran oportuno que te levantes un día más, espero que recuerdes ayudar a otra persona cuando esta lo necesite.\n\n\nQue la suerte te sonría."
+  },
+  "_Frost_RescueLetterSpouse": {
+    "name": "Nota del vagabundo",
+    "bookText": "<font face=\"$HandwrittenFont\">Te encontró tirado en el suelo, temblando de frío. Mi conciencia no me permitía dejarte morir, así que te subí a la carreta junto con el resto de mis provisiones.\n\n\nAl poco tiempo de iniciar el viaje, empezaste a pronunciar un nombre, una y otra vez, llamándolos. Mientras hacíamos una parada en un pueblo cercano, empecé a preguntar por ahí. No tardé mucho en averiguar a quién pertenecía ese nombre y dónde vivían, y como no estaba muy lejos de donde me dirigía, decidí llevarte hasta ellos.\n\n\nAhora que te has reunido con tu ser querido, espero que dejes de lado esa misión absurda en la que te embarcaste al principio y que aprecies las cosas que tienes aquí, en casa."
+  },
+  "_Frost_RobLetterOther": {
+    "name": "Nota del peregrino",
+    "bookText": "<font face=\"$HandwrittenFont\">Viajero,\n\n\nTe encontramos casi muerto de frío mientras pasábamos por esta zona. Aunque los demás miembros de mi grupo sugirieron que te dejáramos a tu suerte, yo divisé un campamento desocupado cerca e insistí en que te lleváramos allí. Por tu gran suerte, estuvieron de acuerdo.\n\n\nMe duele admitirlo, pero hemos cogido unas cuantas monedas de tu mochila. No suele ser nuestra costumbre, pero sin los suministros adecuados, quizá nunca lleguemos a nuestro destino. Quizá haya sido el destino lo que nos ha hecho encontrarnos en estas circunstancias tan peculiares.\n\n\nEstás empezando a despertarte, así que supongo que esto es un adiós. Sea lo que sea lo que busques, espero que lo encuentres.\n\n\nAtentamente,\n\n\nUn compañero de viaje"
+  },
+  "_Frost_RobLetterSettlement_Dawnstar": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Lucero del Alba. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Frost_RobLetterSettlement_DragonBridge": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un buen trecho de la carretera mientras cabalgábamos de camino al Puente Dragón. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en la carreta. En cuanto lleguemos allí, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Frost_RobLetterSettlement_Falkreath": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Falkreath. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Frost_RobLetterSettlement_Ivarstead": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras cabalgábamos de camino a Ivarstead. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Frost_RobLetterSettlement_Kynesgrove": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Arboleda de Kynes. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Frost_RobLetterSettlement_Markarth": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Marcarth. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Frost_RobLetterSettlement_Morthal": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras cabalgábamos de camino a Morthal. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Frost_RobLetterSettlement_NightgateInn": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un buen trecho de la carretera mientras íbamos de camino a Posada Puerta Nocturna. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en la carreta. En cuanto lleguemos allí, te dejaremos allí. A partir de ese momento, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Frost_RobLetterSettlement_Riften": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras cabalgábamos de camino a Riften. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, ya serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Frost_RobLetterSettlement_Riverwood": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras cabalgábamos de camino a Cauce Boscoso. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Frost_RobLetterSettlement_Rorikstead": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Rorikstead. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Frost_RobLetterSettlement_Solitude": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Soledad. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Frost_RobLetterSettlement_Whiterun": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Carrera Blanca. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Frost_RobLetterSettlement_Windhelm": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Ventalia. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Frost_RobLetterSettlement_Winterhold": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Hibernalia. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Frost_SpellTomeBearskin": {
+    "name": "Tomo de hechizos: Piel de oso",
+    "bookText": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\n\nBearskin"
+  },
+  "_Frost_SpellTomeBoundCloakGreater": {
+    "name": "Tomo de hechizos: Capa encantada, Mayor",
+    "bookText": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\n\nCapa encantada, superior"
+  },
+  "_Frost_SpellTomeBoundCloakLesser": {
+    "name": "Tomo de hechizos: Capa encantada, menor",
+    "bookText": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\n\nCapa encantada, menor"
+  },
+  "_Frost_SpellTomeConjureShelterGreater": {
+    "name": "Tomo de hechizos: Conjurar refugio, mayor",
+    "bookText": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\n\nConjurar refugio, mayor"
+  },
+  "_Frost_SpellTomeConjureShelterLesser": {
+    "name": "Tomo de hechizos: Conjurar refugio, menor",
+    "bookText": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\n\nConjurar refugio, menor"
+  },
+  "_Frost_SpellTomeFoxskin": {
+    "name": "Tomo de hechizos: Piel de zorro",
+    "bookText": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\n\nFoxskin"
+  },
+  "_Frost_SpellTomeKindle": {
+    "name": "Tomo de hechizo: Encender",
+    "bookText": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\n\nKindle"
+  },
+  "_Frost_SpellTomeSoothe1": {
+    "name": "Tomo de hechizos: Calmar",
+    "bookText": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\n\nSoothe"
+  },
+  "_Frost_SpellTomeSoothe2": {
+    "name": "Tomo de hechizo: Deleitarse",
+    "bookText": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\n\nBask"
+  },
+  "_Frost_SpellTomeSoothe3": {
+    "name": "Tomo de hechizo: Regocijarse",
+    "bookText": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\n\nRevel"
+  },
+  "_Frost_SpellTomeTransmuteWood": {
+    "name": "Tomo de hechizos: Transmutar madera",
+    "bookText": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\n\nTransmutar madera"
+  },
+  "_Frost_SpellTomeVaporBlast": {
+    "name": "Tomo de hechizos: Explosión de vapor",
+    "bookText": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\n\nVapor Blast"
+  },
+  "_Frost_SpellTomeWolfskin": {
+    "name": "Tomo de hechizos: Piel de lobo",
+    "bookText": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\n\nWolfskin"
+  },
+  "_Frost_SurvivorsGuide": {
+    "name": "Guía de supervivencia de Skyrim",
+    "bookText": "[pagebreak]\n\n<p align=\"center\">\n\n\nDe Falkreath a Lucero del Alba\n\n\nUna guía de supervivencia de Skyrim\n\n\npor Verick Gaerford\n\nExplorador, pionero y aventurero menor\n\n\nRedactado con la ayuda de Carius Harmevus en este día, 16 de Frostfall, 4E 118\n\n[pagebreak]\n\n\n<p align='center'><img src='img://textures/frostfall/_Frost_bookart0.dds' height='367' width='281'></p>\n\n[pagebreak]\n\n<p align=\"center\">PRÓLOGO\n\n\n<p align=\"left\">Se dice que Skyrim es, en sí misma, más peligrosa que cualquier hombre, mer, gigante o gato sable que habite dentro de sus fronteras. Cualquiera que haya sentido el frío punzante de El Pálido o haya visto los cadáveres congelados en las escaleras de Alto Hrothgar puede dar fe de ello. Se lleva las almas de los temerarios, los valientes, los astutos y los desprevenidos con la misma rapidez y entusiasmo.\n\n\nMi objetivo es ofrecerte una guía para sobrevivir a las pruebas de las regiones más inhóspitas de Skyrim.  Espero que tú, querido lector, evites el destino de aquellos mencionados anteriormente. La sabiduría es tu única arma contra el frío, así que ármate con ella en las páginas siguientes. Sin embargo, incluso con este conocimiento, no puedo garantizar tu seguridad; uno solo puede prepararse hasta cierto punto. Si el comerciante que te vendió este libro te dio tal garantía, te pido mis más sinceras disculpas.\n\n\nAhora, sin más preámbulos, pasemos a tratar el tema que nos ocupa.</p>\n\n\n[pagebreak]\n\n<p align=\"center\">EL FRÍO CAMINO QUE NOS ESPERA\n\n\n<p align=\"left\"> El frío es el enemigo. Es tan peligroso como un luchador experimentado con una espada afilada y una cuenta pendiente. Es un enemigo insidioso, que se te mete en los huesos, en la mente, y te roba la voluntad misma de sobrevivir. Pero, como cualquier enemigo, es posible defenderse de él. Debes adaptarte para derrotarlo.\n\n\nSi el frío es un agente de la muerte, el fuego es vida. El fuego ofrece muchos beneficios, entre los que destacan el calor y la piel seca. Encender una hoguera debería convertirse en algo natural para ti, tan rutinario como ponerte las botas. Enciende hogueras pronto y a menudo, y busca leña con mucha antelación respecto a cuando creas que la vas a necesitar. Puede llevarte varias horas encontrar leña suficiente para hacer una hoguera de un tamaño útil. Si te ves atrapado en una ventisca o tras haber caído en un lago helado, esas son varias horas que no puedes permitirte perder. Lleva en la mochila algo de yesca de calidad para emergencias; un poco de paja o algodón servirá perfectamente. El fuego es un amigo, pero uno hambriento.\n\n\nA la hora de prepararte para viajar, lo primero que debes tener en cuenta es tu vestimenta. Llevar ropa de abrigo de la cabeza a los pies es lo más importante que puedes hacer para garantizar tu supervivencia. Cada parte del cuerpo que dejes al descubierto hace que sea cada vez más difícil mantenerte caliente y seco. Puede que te creas a salvo en los condados del sur, pero mojarte bajo una tormenta puede restarte fácilmente el calor corporal.\n\n\nHay muchas formas de mejorar tu resistencia a la exposición al frío. Con el tiempo, tu cuerpo se irá acostumbrando al clima de Skyrim. Ocurrirá de forma lenta y natural, y solo aquellos que vivan lo suficiente podrán descubrir que el cambio se ha producido. Una antorcha puede resultar muy beneficiosa, ya que calienta los brazos y la cara. Una capa puede servir como otra barrera útil contra las heladas y la lluvia. Las sopas calientan desde dentro hacia fuera. Por último, los abalorios que otorgan resistencia mágica a las heladas proporcionan ayuda a quienes los llevan.\n\n\nNo hay una única forma de prepararse para un viaje en el frío, pero todas estas cosas juntas te ayudarán a mantenerte a salvo de lo eterno.\n\n\n<p align='center'><img src='img://textures/frostfall/_Frost_bookart1.dds' height='256' width='256'></p>\n\n\n[pagebreak]\n\n<p align=\"center\">SURVIVIR EN AGUAS HELADAS\n\n\n<p align=\"left\">A veces, incluso después de haber hecho todo lo posible por tener cuidado cerca de las traicioneras y gélidas masas de agua de Skyrim, puede ocurrir una catástrofe; una roca suelta hace que pierdas el equilibrio, o no te das cuenta de que hay una frágil capa de hielo en un lago helado. De repente, te ves sumergido de pies a cabeza en agua a una temperatura apenas por encima del punto de congelación. El cuerpo experimentará una serie de reacciones que pueden resultar impactantes para los no iniciados, pero al repasar lo que sucederá si esto ocurre, uno puede prepararse mentalmente para la ocasión. Con una voluntad firme y algo de suerte, uno puede incluso sobrevivir para contarlo.\n\n\nEn primer lugar, tu cuerpo jadea profundamente de forma involuntaria en busca de aire. Cuando esto ocurra, sentirás (paradójicamente) como si te hubieran dejado sin aliento, incapaz de recuperar el aliento. Te sentirás completamente sin energía y es posible que tus ojos tengan dificultades para enfocar.\n\n\nA continuación, suponiendo que no hayas inhalado una bocanada de agua helada, deberías haber recuperado lo suficiente el sentido como para poder encontrar el camino de vuelta a la orilla. Se trata de una oportunidad muy breve; ¡no la desperdicies!\n\n\nTras salir del agua, es imprescindible que montes un campamento o te refugies inmediatamente en el albergue cálido más cercano, ya que tu cuerpo ya se ha enfriado peligrosamente. Muchos se han salvado de una muerte acuática solo para morir en tierra firme minutos después.\n\n\nSi por alguna razón no consigues llegar a la orilla con la suficiente rapidez, te resultará difícil mover las extremidades hasta que se entumecen tanto que dejan de responder por completo. En ese momento, lo más probable es que te ahogues.\n\n\n[pagebreak]\n\n<p align=\"center\">EQUIPO PARA EL VIAJE\n\n\n<p align=\"left\">Las habilidades adecuadas, una actitud positiva y algunos suministros. Con cada una de estas cosas que lleves contigo, aumentarás tus posibilidades de superar cualquier obstáculo con el que te encuentres durante el camino. Todo empieza con un simple hacha.\n\n\nEl hacha de leñador es, con diferencia, la herramienta más imprescindible que puedes llevar contigo. Con ella, podrás recoger troncos más grandes de los árboles caídos cercanos de forma rápida y sencilla. ¡Mantenla afilada!\n\n\nSi no se dispone de un hacha, se puede fabricar un hacha rudimentaria de piedra. Busca una rama adecuada y átale o clava con un martillo una piedra que tengas a mano. Esta herramienta tardará mucho más en usarse que un hacha de verdad, pero servirá para hacer el trabajo.\n\n\nAunque el uso más obvio de la leña que recoges es encender una hoguera crepitante, hay otros objetos útiles que puedes fabricar con los trozos que te sobren. Un arco para cazar; un sencillo bastón; un bastidor para curtir el cuero.\n\n\nCon una tienda de campaña, podrás aguantar la lluvia helada y las ventiscas en campo abierto. Una hoguera tiene una utilidad limitada cuando permaneces expuesto a los elementos. Al viajar por los condados del sur, donde el aire es más cálido y llueve con frecuencia, una tienda de cuero te mantendrá seco a la vez que te protegerá del suave frío nocturno. Si te aventuras hacia el norte, es más adecuada una tienda hecha de pieles de animales. Estas tiendas retienen el calor mucho más eficazmente, pero son propensas a tener goteras durante las tormentas. Si te pilla una tormenta sin tienda a mano, refúgiate bajo la estructura adecuada más cercana y espera a que pase.\n\n\nUna pequeña olla de acero te puede ayudar a preparar comidas calientes mientras viajas, lejos del hogar más cercano.\n\n\nPor último, una mochila bien equipada puede ser de gran ayuda para transportar tus pertenencias a grandes distancias sin forzar el cuello ni la espalda. Una buena mochila debe tener espacio para guardar todo lo que necesitas y aún sobrar algo de espacio.\n\n[pagebreak]\n\n\n<p align='center'><img src='img://textures/frostfall/_Frost_bookart3.dds' height='367' width='281'></p>\n\n[pagebreak]\n\n<p align=\"center\">COMIDA Y CERVEZA\n\n\n<p align=\"left\">No todos los alimentos son iguales. Algunos son mucho más adecuados para ayudar al cuerpo a soportar los viajes en climas fríos.\n\n\nEn general, las sopas calientes, los guisos y los caldos deben consumirse cuando se recorren largas distancias por terrenos fríos. Aportan calor desde dentro, lo que ayuda a evitar la pérdida de calor por fuera.\n\n\nSe rumorea que las bayas de nieve, muy comunes en los feudos del norte, también ayudan a combatir el frío. Los viajeros de las tierras del norte confían ciegamente en ellas, aunque no haya pruebas alquímicas que lo confirmen ni lo desmientan. Dejo que sea el lector quien decida si estas pequeñas bayas aportan realmente un beneficio o si se trata solo de un truco de la mente.\n\n\nUna nota especial sobre el tema favorito de todo nórdico: la bebida. Aunque uno podría pensar rápidamente que la cerveza y el hidromiel calientan el estómago, muchos de los que recurren a bebidas fuertes para evitar una muerte helada no hacen más que acelerarla al final. Dicho esto, la fortaleza mental y física desempeñan un papel igual de importante en tu supervivencia. Un trago rápido de cerveza podría ser justo lo que necesitas para darte la determinación de dar un último empujón hacia la seguridad. Esta es una decisión que tendrás que tomar por ti mismo cuando llegue el momento.\n\n<p align=\"center\"><img src='img://textures/frostfall/_Frost_bookart4.dds' height='256' width='256'></p>\n\n[pagebreak]\n\n<p align=\"center\">\n\nSkyrim\n\nY SUS ALREDEDORES\n\n<p align='center'><img src='img://textures/frostfall/_Frost_bookart5.dds' height='281' width='281'></p>\n\n[pagebreak]\n\n<p align=\"left\">Skyrim es una nación dividida en territorios conocidos como «Holds». Cada Hold presenta características ambientales únicas que favorecen o dificultan el paso de quienes lo atraviesan. A continuación se describen, ordenados de menor a mayor dureza e imprevisibilidad.\n\n[pagebreak]\n\nFalkreath\n\nLa zona que rodea Falkreath es un bosque templado de hoja perenne con un clima relativamente cálido y aguas refrescantes. Los días son agradables incluso cuando el sol está en su punto más alto, y las noches son lo suficientemente templadas como para que uno se anime a contemplar las estrellas cuando el cielo está despejado. Este condado es, sin duda, el más hospitalario de todo Skyrim.\n\n[pagebreak]\n\nMarca Oriental\n\nAunque Marca Oriental es más fresco que Falkreath al estar más al norte, este condado está surcado por fisuras volcánicas que expulsan grandes columnas de vapor caliente que mantienen la zona lo suficientemente cálida como para poder habitarla sin interrupción, tanto de día como de noche, durante todo el año.\n\n\nLa Grieta\n\nEste condado alberga un extenso bosque mixto de frondosas al sureste de Skyrim. Aunque se encuentra en la frontera sur de Skyrim, su altitud, el dosel arbóreo y la humedad hacen que esta zona sea mucho más fresca de lo que podría parecer a primera vista.  Aunque un día despejado en la Grieta es casi tan agradable como en Falkreath, la lluvia acompañada de fuertes vientos puede minar las fuerzas de una guerrera más rápido de lo que le gustaría admitir. Es muy agradable bañarse en los numerosos arroyos y lagos de la Grieta en los días soleados.\n\n\nLa Cuenca\n\nEl condado de Marcarth se extiende a lo largo de la frontera occidental de Skyrim y se caracteriza por un gran río que atraviesa un valle profundo y escarpado. Los vientos que bajan de las montañas occidentales y se adentran en el valle son fríos durante la mayor parte del día.  El aire nocturno, combinado con las lluvias frías, puede llevar a los viajeros prudentes a encender una hoguera o a buscar refugio. Las aguas de la Cuenca son bastante frías, pero no deberían suponer una amenaza si uno tiene el cuidado de secarse bien una vez terminada la actividad.\n\n\nCarrera Blanca\n\nEl corazón de Skyrim es una fría tundra salpicada por los pocos árboles que logran echar raíces a través del permafrost. Los agricultores trabajan sin descanso aquí para labrar la tierra y cultivar lo poco que pueden en las pulgadas de suelo de que disponen. A los forasteros esta zona les puede resultar incómodamente fría durante el día, aunque nada que un par de botas y unos guantes resistentes no puedan solucionar. Por la noche, los fuertes vientos que azotan las llanuras abiertas atraviesan la ropa y la piel. Nunca nieva en Carrera Blanca (al contrario de lo que sugiere su nombre), pero el suelo permanece lo suficientemente frío como para congelar la lluvia en el momento en que toca la tierra. Los fríos arroyos de Carrera Blanca suelen ser lo suficientemente poco profundos como para no tener que preocuparse por acabar completamente empapado.\n\n\nHjaalmarch\n\nLas marismas de la tundra de Hjaalmarch son inhóspitas para quien no esté preparado. El suelo es casi en su totalidad permafrost, y las marismas del norte tienen aguas que se mantienen a la temperatura de congelación o por debajo de ella. Monta el campamento temprano y no te alejes mucho de él. Si se acerca la noche o aparecen nubes oscuras, construye o busca refugio de inmediato. Nunca intentes nadar en estas aguas; busca siempre un puente de tierra o un camino alternativo.\n\n[pagebreak]\n\nEl Pálido y las montañas\n\nLos páramos helados del Pálido son mortales incluso en las mejores circunstancias. Acampa a menudo. Evita pasar la noche al aire libre. Si te sorprende una ventisca, corres un grave peligro y tu supervivencia se mide en minutos. Busca refugio inmediatamente. Más vale ser una rata de cueva viva que un héroe muerto. Los vientos huracanados y el aire gélido de las montañas llevarán tu resistencia al límite y más allá. Huelga decir que el Mar de los Fantasmas hace honor a su nombre. Lo mismo ocurre con los ríos helados que discurren al este y al sur de Ventalia.\n\n[pagebreak]\n\n<p align=\"center\">MAGIC\n\n\n<p align=\"left\">Es lógico pensar que calentarse con hechizos de fuego debería ser fácil, ya que los hechizos de llamas son de los primeros que aprende cualquier estudiante de la escuela de Destrucción. Pero ten cuidado: dirigir los hechizos contra uno mismo es increíblemente peligroso y es una práctica que conviene evitar. Dirige tus llamas hacia tu hoguera en su lugar.\n\n\nSe sabe que existen ciertos hechizos que pueden ayudar a protegerse del frío, conjurar refugios de la nada e incluso reducir directamente la exposición al frío. Busca a un mago para obtener más información, ya que estos temas quedan fuera del alcance de este libro.\n\n\n[pagebreak]\n\n<p align=\"center\">CONCLUSIÓN\n\n\n<p align=\"left\">Si has llegado hasta aquí, ¡enhorabuena! Ahora estás mucho mejor preparado para el frío camino que te espera. Espero que mis instrucciones te hayan resultado útiles. Aunque este autor espera que nunca necesites este libro, te aconsejo que lo lleves contigo en tus viajes para que puedas consultarlo siempre que surja la necesidad.\n\n\n¡Mantente abrigado! ¡Mantente seco! ¡Mantente alerta!"
+  },
+  "_Frost_DrinkEffectPotion1": {
+    "name": "Brebaje fuerte"
+  },
+  "_Frost_DrinkEffectPotion2": {
+    "name": "Brebaje fuerte"
+  },
+  "_Frost_DrinkEffectPotion3": {
+    "name": "Brebaje fuerte"
+  },
+  "_Frost_FoodEffectPotion": {
+    "name": "Comida sustanciosa"
+  },
+  "_Frost_FrostbittenPotionBody": {
+    "name": "Congelación (Cuerpo)"
+  },
+  "_Frost_FrostbittenPotionFeet": {
+    "name": "Congelación (pies)"
+  },
+  "_Frost_FrostbittenPotionHands": {
+    "name": "Congelación (manos)"
+  },
+  "_Frost_FrostbittenPotionHead": {
+    "name": "Congelación (cabeza)"
+  },
+  "_Frost_WaterPotion": {
+    "name": "Extracto de baya de nieve"
+  },
+  "_Frost_ScrollBask": {
+    "name": "Pergamino de deleitarse"
+  },
+  "_Frost_ScrollBearskin": {
+    "name": "Pergamino de piel de oso"
+  },
+  "_Frost_ScrollBoundCloakGreater": {
+    "name": "Pergamino de la Capa Encantada, Mayor"
+  },
+  "_Frost_ScrollBoundCloakLesser": {
+    "name": "Pergamino de la Capa Encantada, Menor"
+  },
+  "_Frost_ScrollConjureShelterGreater": {
+    "name": "Pergamino de Conjurar refugio, mayor"
+  },
+  "_Frost_ScrollConjureShelterLesser": {
+    "name": "Pergamino de «Conjurar refugio», menor"
+  },
+  "_Frost_ScrollFoxskin": {
+    "name": "Pergamino de piel de zorro"
+  },
+  "_Frost_ScrollKindle": {
+    "name": "Pergamino de encender"
+  },
+  "_Frost_ScrollRevel": {
+    "name": "Pergamino de regocijarse"
+  },
+  "_Frost_ScrollSoothe": {
+    "name": "Pergamino de Calma"
+  },
+  "_Frost_ScrollVaporBlast": {
+    "name": "Pergamino de Explosión de Vapor"
+  },
+  "_Frost_ScrollWolfskin": {
+    "name": "Pergamino de piel de lobo"
+  },
+  "_FrostLeather_Camp_ACT": {
+    "name": "Tu saco de dormir"
+  },
+  "_Frost_ConjuredShelterChest": {
+    "name": "Cofre conjurado"
+  },
+  "_Frost_ConjuredShelter_Greater": {
+    "name": "Tu cama conjurada"
+  },
+  "_Frost_ConjuredShelter_Lesser": {
+    "name": "Tu cama conjurada"
+  },
+  "_Frost_HandWarmingExitTrigger": {
+    "name": "Calentar las manos"
+  },
+  "_Frost_MakeshiftCamp_ACT": {
+    "name": "Tu saco de dormir"
+  },
+  "_Frost_PN_Endurance_2FrostWard": {
+    "name": "Guardia de escarcha"
+  },
+  "_Frost_PN_Endurance_3WellInsulated": {
+    "name": "Bien aislado"
+  },
+  "_Frost_PN_Endurance_4GlacialSwimmer": {
+    "name": "Nadador glacial"
+  },
+  "_Frost_PN_Endurance_5Windbreaker": {
+    "name": "Cortavientos"
+  },
+  "_Frost_PN_Endurance_6InnerFlame": {
+    "name": "Llama interior"
+  },
+  "_DE_ShelterChairCommon": {
+    "name": "Silla"
+  },
+  "_DE_Shelter_G_Controller": {
+    "name": "Cama conjurada"
+  },
+  "_Frost_SitMarkerInnerFire": {
+    "name": "Siéntate"
+  },
+  "_DE_Chest_Shelter": {
+    "name": "Cofre conjurado"
+  },
+  "_Frost_MakeshiftCamp_MISC": {
+    "name": "Campamento improvisado"
   }
 }
