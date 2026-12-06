@@ -1175,5 +1175,98 @@
   "_Seed_VitalityEffect8": {
     "name": "Vitalidad: En plena forma",
     "description": "Todas las habilidades son un <20>% más efectivas. Un <30>% más resistente a las enfermedades."
+  },
+  "_Seed_FatigueSpell1": {
+    "name": "Descansado"
+  },
+  "_Seed_FatigueSpell2": {
+    "name": "Despejado"
+  },
+  "_Seed_FatigueSpell3": {
+    "name": "Cansado"
+  },
+  "_Seed_FatigueSpell4": {
+    "name": "Muy cansado"
+  },
+  "_Seed_FatigueSpell5": {
+    "name": "Agotado"
+  },
+  "_Seed_FatigueSpell6": {
+    "name": "Extremadamente agotado"
+  },
+  "_Seed_FatigueSpell_AdoptionFemale": {
+    "name": "Amor de madre"
+  },
+  "_Seed_FatigueSpell_AdoptionMale": {
+    "name": "Amor de padre"
+  },
+  "_Seed_FatigueSpell_Marriage": {
+    "name": "Consuelo de amante"
+  },
+  "_Seed_FatigueSpell_Rested": {
+    "name": "Descansado"
+  },
+  "_Seed_FatigueSpell_WellRested": {
+    "name": "Bien descansado"
+  },
+  "_Seed_HungerSpell1": {
+    "name": "Saciado"
+  },
+  "_Seed_HungerSpell2": {
+    "name": "Satisfecho"
+  },
+  "_Seed_HungerSpell3": {
+    "name": "Hambriento"
+  },
+  "_Seed_HungerSpell4": {
+    "name": "Muy hambriento"
+  },
+  "_Seed_HungerSpell5": {
+    "name": "Voraz"
+  },
+  "_Seed_HungerSpell6": {
+    "name": "Famélico"
+  },
+  "_Seed_ThirstSpell1": {
+    "name": "Saciado"
+  },
+  "_Seed_ThirstSpell2": {
+    "name": "Refrescado"
+  },
+  "_Seed_ThirstSpell3": {
+    "name": "Sediento"
+  },
+  "_Seed_ThirstSpell4": {
+    "name": "Muy sediento"
+  },
+  "_Seed_ThirstSpell5": {
+    "name": "Reseco"
+  },
+  "_Seed_ThirstSpell6": {
+    "name": "Extremadamente reseco"
+  },
+  "_Seed_VitalitySpell1": {
+    "name": "Muriendo"
+  },
+  "_Seed_VitalitySpell2": {
+    "name": "Destrozado"
+  },
+  "_Seed_VitalitySpell3": {
+    "name": "Debilitado"
+  },
+  "_Seed_VitalitySpell4": {
+    "name": "Agotado"
+  },
+  "_Seed_VitalitySpell5": {
+    "name": "Sano"
+  },
+  "_Seed_VitalitySpell6": {
+    "name": "Muy sano"
+  },
+  "_Seed_VitalitySpell7": {
+    "name": "Vigoroso"
+  },
+  "_Seed_VitalitySpell8": {
+    "name": "En plena forma"
   }
 }
