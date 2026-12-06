@@ -1529,5 +1529,136 @@
   },
   "_Frost_WindbreakerEffect": {
     "name": "Efecto «Windbreaker»"
+  },
+  "_Frost_BeastSpell": {
+    "name": "Undying"
+  },
+  "_Frost_BoundCloakSpellGreater": {
+    "name": "Capa encantada, superior"
+  },
+  "_Frost_BoundCloakSpellLesser": {
+    "name": "Capa encantada, menor"
+  },
+  "_Frost_ColdWaterDeathSpell": {
+    "name": "Muerte por agua fría"
+  },
+  "_Frost_ColdWaterSpell": {
+    "name": "Agua fría"
+  },
+  "_Frost_ConjureShelter_Greater": {
+    "name": "Conjurar refugio, mayor"
+  },
+  "_Frost_ConjureShelter_Lesser": {
+    "name": "Conjurar refugio, menor"
+  },
+  "_Frost_ExposureArmorSpell_1": {
+    "name": "Foxskin"
+  },
+  "_Frost_ExposureArmorSpell_2": {
+    "name": "Wolfskin"
+  },
+  "_Frost_ExposureArmorSpell_3": {
+    "name": "Bearskin"
+  },
+  "_Frost_FrostResistBonusSpell": {
+    "name": "Resistir a la escarcha"
+  },
+  "_Frost_HandWarmingSpell": {
+    "name": "Hechizo para calentar las manos"
+  },
+  "_Frost_Hypothermia_Spell_0": {
+    "name": "Exposición: Cálido",
+    "description": "El tiempo que has pasado junto al fuego te ha dejado con una sensación de calor y tranquilidad. <+10> Salud, Magicka y Resistencia."
+  },
+  "_Frost_Hypothermia_Spell_1": {
+    "name": "Exposición: Cómodo",
+    "description": "Te sientes a gusto."
+  },
+  "_Frost_Hypothermia_Spell_2": {
+    "name": "Exposición: Frío",
+    "description": "Sientes frío. <-10%> Regeneración de salud, magicka y resistencia."
+  },
+  "_Frost_Hypothermia_Spell_3": {
+    "name": "Exposición: Mucho frío",
+    "description": "<-25%> Regeneración de salud, magicka y resistencia; <-10> Tiro con arco, armas de una mano, armas de dos manos, bloqueo y todas las habilidades de magicka; <-30> Carterismo y apertura de cerraduras."
+  },
+  "_Frost_Hypothermia_Spell_4": {
+    "name": "Exposición: Congelación",
+    "description": "<-50%> Regeneración de salud, magicka y resistencia; <-30> Tiro con arco, armas de una mano, armas de dos manos, bloqueo, sigilo, oratoria y todas las habilidades de magicka; <-60> Carterismo y apertura de cerraduras."
+  },
+  "_Frost_Hypothermia_Spell_5": {
+    "name": "Exposición: Morir de frío",
+    "description": "<-75%> Regeneración de salud, magicka y resistencia; <-60> Tiro con arco, armas de una mano, armas de dos manos, bloqueo, sigilo, oratoria y todas las habilidades de magicka; <-100> Carterismo y apertura de cerraduras."
+  },
+  "_Frost_ImmuneSpell": {
+    "name": "Undying"
+  },
+  "_Frost_InnerFireSpell": {
+    "name": "Fuego interior",
+    "description": "Una vez al día, entra en un estado meditativo que evita que tu Exposición suba por encima de «Congelante». El movimiento y recibir un impacto anulan el efecto."
+  },
+  "_Frost_InspectEquipment_Spell": {
+    "name": "Inspeccionar equipamiento",
+    "description": "Comprueba tus valores actuales de Exposición y Humedad. Consulta y modifica la protección de tu equipamiento equipado."
+  },
+  "_Frost_KindleSpell": {
+    "name": "Kindle"
+  },
+  "_Frost_LegacyConfig_Spell": {
+    "name": "Opciones: Frostfall",
+    "description": "Configura los ajustes de Frostfall. (Pulsa «Grito» para utilizarlo.)"
+  },
+  "_Frost_NoWait_Spell": {
+    "name": "Esperando desactivado",
+    "description": "No puedes esperar mientras estés al aire libre."
+  },
+  "_Frost_RegionDetect": {
+    "name": "Detección de región"
+  },
+  "_Frost_ShelterDetectBeamFar": {
+    "name": "Rayo detector de refugios"
+  },
+  "_Frost_ShelterDetectBeamNear": {
+    "name": "Rayo detector de refugios"
+  },
+  "_Frost_SootheSpell1": {
+    "name": "Soothe"
+  },
+  "_Frost_SootheSpell2": {
+    "name": "Bask"
+  },
+  "_Frost_SootheSpell3": {
+    "name": "Revel"
+  },
+  "_Frost_SwimEventSpell": {
+    "name": "Hechizo del evento de natación"
+  },
+  "_Frost_TorchStateSpell": {
+    "name": "Antorcha"
+  },
+  "_Frost_TransmuteWood": {
+    "name": "Transmutar madera"
+  },
+  "_Frost_VampireSpell": {
+    "name": "Undying"
+  },
+  "_Frost_VaporBlast": {
+    "name": "Vapor Blast"
+  },
+  "_Frost_VaporBlastEffects": {
+    "name": "Vapor Blast"
+  },
+  "_Frost_Weathersense_Spell": {
+    "name": "Sentido del clima",
+    "description": "Muestra tus valores actuales de Exposición y Humedad, así como las condiciones meteorológicas a tu alrededor."
+  },
+  "_Frost_WellInsulatedSpell": {
+    "name": "Hechizo del evento de natación"
+  },
+  "_Frost_WetVFXSpell": {
+    "name": "Humedad"
+  },
+  "_Frost_WindbreakerSpell": {
+    "name": "Hechizo del evento de natación"
   }
 }
