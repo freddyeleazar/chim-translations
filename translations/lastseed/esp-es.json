@@ -870,7 +870,11 @@
     "description": "No tengo suficiente vitalidad."
   },
   "_Seed_StartSleepMsg": {
-    "description": "¿Iniciar Last Seed?"
+    "description": "¿Iniciar Last Seed?",
+    "buttons": [
+      "Sí",
+      "No"
+    ]
   },
   "_Seed_FatiguePoorSleepHungerMsg": {
     "description": "Debido al hambre, no pude descansar plenamente."
@@ -1268,5 +1272,2880 @@
   },
   "_Seed_VitalitySpell8": {
     "name": "En plena forma"
+  },
+  "_Seed_CACOWarning": {
+    "description": "Last Seed ha detectado CACO. Este mod incluye muchos alimentos nuevos, por lo que añadirlos a Last Seed puede llevar algo de tiempo. Antes de añadirlos, debes asegurarte de que te encuentras en un lugar seguro y cubierto. ¿Quieres añadirlos ahora o esperar hasta la próxima vez que cargues el juego?",
+    "buttons": [
+      "Añadir más tarde",
+      "Añadir ahora"
+    ]
+  },
+  "_Seed_Campfire_Skill_IronStomach": {
+    "description": "PELEAZURO BORRACHO\nRecibes una bonificación al daño sin armas y a la resistencia al daño cuando estás borracho o muy borracho.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
+    "buttons": [
+      "Elige una habilidad",
+      "Acerca de Provisioning",
+      "Atrás"
+    ]
+  },
+  "_Seed_Campfire_Skill_Outdoorsman": {
+    "description": "OUTDOORSMAN\nConsigue la capacidad de descansar bien mientras duermes al aire libre.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
+    "buttons": [
+      "Elige una habilidad",
+      "Acerca de Provisioning",
+      "Atrás"
+    ]
+  },
+  "_Seed_Campfire_Skill_Preservationist": {
+    "description": "CONSERVACIONISTA\n1. Desbloquea recetas de comida en conserva.\n2. Conservar la comida requiere la mitad de sal.\n3. Desbloquea la receta del polvo de espectro de hielo.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
+    "buttons": [
+      "Elige una habilidad",
+      "Acerca de Provisioning",
+      "Atrás"
+    ]
+  },
+  "_Seed_Campfire_Skill_Provisioning": {
+    "description": "ABASTECIMIENTO\nSkyrim es una tierra implacable, pero estas habilidades te ayudarán a mantenerte sano y descansado durante tus viajes.\nRecupera por completo tus necesidades para conseguir ventajas y mantén tu Vitalidad alta para conseguirlas más rápido.\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
+    "buttons": [
+      "Atrás"
+    ]
+  },
+  "_Seed_Campfire_Skill_SkoomaFiend": {
+    "description": "ADICTO AL SKOOMA\n+%.0f de resistencia a la adicción skooma. Desbloquea las recetas de fabricación skooma.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
+    "buttons": [
+      "Elige una habilidad",
+      "Acerca de Provisioning",
+      "Atrás"
+    ]
+  },
+  "_Seed_Campfire_Skill_StrongBack": {
+    "description": "ESPALDA FUERTE\nEl peso de carga aumenta en %.0f puntos.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
+    "buttons": [
+      "Elige una habilidad",
+      "Acerca de Provisioning",
+      "Atrás"
+    ]
+  },
+  "_Seed_Campfire_Skill_UnboundIntensity": {
+    "description": "INTENSIDAD SIN LÍMITES\n1. Desbloquea «Intensidad sin límites».\n2. «Intensidad sin límites» requiere 25%% menos de Vitalidad.\n3. «Intensidad sin límites» requiere 50%% menos de Vitalidad.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
+    "buttons": [
+      "Elige una habilidad",
+      "Acerca de Provisioning",
+      "Atrás"
+    ]
+  },
+  "_Seed_CantDrinkSeaWater": {
+    "description": "¡No se puede beber agua de mar!"
+  },
+  "_Seed_CoDoLS_ActivatorFixedMsg": {
+    "description": "Usar «Fuente de agua»",
+    "buttons": [
+      "Hecho",
+      "Bebida",
+      "Rellenar"
+    ]
+  },
+  "_Seed_CoDoLS_ActivatorMsg": {
+    "description": "Usar «Fuente de agua»",
+    "buttons": [
+      "Nada",
+      "Bebida",
+      "Rellenar",
+      "Recoger"
+    ]
+  },
+  "_Seed_CoDoLS_ObjectSetupMsg": {
+    "description": "Cambiar la posición de un objeto",
+    "buttons": [
+      "Subir",
+      "Bajar",
+      "Gira a la izquierda",
+      "Gira a la derecha",
+      "Salir",
+      "Mudarse",
+      "Mover a la izquierda",
+      "Desplazarse a la derecha",
+      "Recoger",
+      "Salir"
+    ]
+  },
+  "_Seed_ConfigMenuAlcoholDisease": {
+    "description": "ALCOHOL Y ENFERMEDADES",
+    "buttons": [
+      "Menú principal",
+      "Habilitar el alcohol",
+      "Tropezones por alcohol",
+      "Desmayo aleatorio",
+      "Más"
+    ]
+  },
+  "_Seed_ConfigMenuAlcoholDisease2": {
+    "description": "ALCOHOL Y ENFERMEDADES",
+    "buttons": [
+      "*Enfermedades progresivas*",
+      "Enfermedades adicionales",
+      "Pociones para curar enfermedades",
+      "Enfermedades y santuarios",
+      "Más"
+    ]
+  },
+  "_Seed_ConfigMenuAlcoholDisease_AdditionalDiseases": {
+    "description": "ENFERMEDADES ADICIONALES\nAñade más enfermedades al juego.\nPOR DEFECTO: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuAlcoholDisease_Alcohol": {
+    "description": "ACTIVAR EL SISTEMA DE ALCOHOL Y SKOOMA\nCuando esté activado, consumir alcohol y skooma te emborrachará y te colocará, respectivamente.\nPor defecto: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuAlcoholDisease_Disease": {
+    "description": "ENFERMEDADES PROGRESIVAS\nActivar enfermedades progresivas.\nVALORES POR DEFECTO:\nSolo por diversión: Desactivado\nReto inmersivo: Activado\nSupervivencia extrema: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuAlcoholDisease_Potions": {
+    "description": "POCIONES CURATIVAS\nGenérico (solo por diversión): Las pociones curativas curan todas las enfermedades.\nEspecífico (reto inmersivo): Las pociones curativas aumentan tu resistencia a las enfermedades, y cada enfermedad tiene su propia poción curativa.\nSin cura (Supervivencia extrema): Las pociones curativas aumentan tu resistencia a las enfermedades, pero no puedes curarlas por completo con pociones.",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuAlcoholDisease_RandomPassOut": {
+    "description": "CAMBIAR UBICACIÓN AL DESMAYAR\nSi está activado, te despertarás en una ubicación aleatoria (o posiblemente en la cárcel) tras desmayarte.\nPor defecto: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuAlcoholDisease_Shrines": {
+    "description": "LOS SANTUARIOS NO CURAN LAS ENFERMEDADES\nLos santuarios aumentarán tu resistencia a las enfermedades (lo que ayuda a superar las enfermedades progresivas), en lugar de curarlas por completo. \\nPor defecto: Activado\nVALORES POR DEFECTO:\nSolo por diversión: Desactivado\nReto inmersivo: Desactivado\nSupervivencia extrema: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuAlcoholDisease_Tripping": {
+    "description": "ALCOHOL Y ADICCIÓN: TROPEZONES",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuEffects1": {
+    "description": "EFECTOS (1/3)",
+    "buttons": [
+      "Menú principal",
+      "Efectos de sonido",
+      "Efectos a pantalla completa",
+      "Force Feedback",
+      "Más"
+    ]
+  },
+  "_Seed_ConfigMenuEffects2": {
+    "description": "EFECTOS  (2/3)",
+    "buttons": [
+      "Notificaciones al jugador",
+      "Notificaciones de los seguidores",
+      "Animaciones del jugador",
+      "Animaciones de los seguidores",
+      "Más"
+    ]
+  },
+  "_Seed_ConfigMenuEffects3": {
+    "description": "EFECTOS  (3/3)",
+    "buttons": [
+      "Notificaciones de Focus",
+      "Más"
+    ]
+  },
+  "_Seed_ConfigMenuEffects_Animations": {
+    "description": "ANIMACIONES DEL JUGADOR\nEl personaje del jugador reproducirá animaciones al comer, beber y llenar odres.\nPor defecto: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuEffects_AnimationsFollowers": {
+    "description": "ANIMACIONES DE LOS SEGUIDORES",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuEffects_Feedback": {
+    "description": "RETROALIMENTACIÓN DEL MANDO\nUsuarios de mando: sentiréis los efectos de la retroalimentación cuando vuestro estado se agrave.\nPor defecto: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuEffects_Notifications": {
+    "description": "NOTIFICACIONES AL JUGADOR\nSi está activado, recibirás notificaciones periódicas sobre cambios en tu estado.\nADVERTENCIA: Esta es la principal forma en que Last Seed te avisa del empeoramiento de las condiciones del jugador. ¡Desactívalo bajo tu propia responsabilidad!\nPor defecto: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuEffects_NotificationsFocus": {
+    "description": "NOTIFICACIONES DE ENFOQUE\nSi está activado, recibirás notificaciones cuando te centres en algo.\nPor defecto: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuEffects_NotificationsFollowers": {
+    "description": "NOTIFICACIONES DE LOS SEGUIDORES\nSi está activada, recibirás notificaciones periódicas sobre los cambios en el estado de tus seguidores.\nADVERTENCIA: Esta es la principal forma en que Last Seed te avisa del empeoramiento del estado de tus seguidores. ¡Desactívala bajo tu propia responsabilidad!\nPor defecto: Activada",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuEffects_SFX": {
+    "description": "EFECTOS DE SONIDO\nSi está activado, se reproducirán efectos de sonido cuando tus necesidades se agraven.\nPor defecto: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuEffects_VFX": {
+    "description": "EFECTOS DE PANTALLA COMPLETA\nActiva o desactiva los efectos de pantalla completa provocados por el alcohol, skooma o una vitalidad baja.\nPor defecto: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuHelp1": {
+    "description": "OTROS",
+    "buttons": [
+      "Menú principal",
+      "Mostrar tutoriales",
+      "Restablecer tutoriales",
+      "Restablecer las listas de alimentos",
+      "Más"
+    ]
+  },
+  "_Seed_ConfigMenuHelp2": {
+    "description": "OTROS",
+    "buttons": [
+      "vampiro Supervisión",
+      "El jugador es un lich",
+      "Más"
+    ]
+  },
+  "_Seed_ConfigMenuHelp_IsLich": {
+    "description": "EL JUGADOR ES UN LICH\nActiva esta opción si tienes instalado un mod de lich y te has transformado en uno. Cuando esté activada, no recuperarás el hambre ni la sed por los medios habituales, sino que tendrás que consumir Esencia de Vida (que se puede fabricar a partir de gemas de alma llenas). Tampoco morirás por falta de Vitalidad.\nPor defecto: Desactivado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuHelp_Reset": {
+    "description": "REINICIAR TUTORIALES\nTodos los tutoriales se reiniciarán al cerrar el menú de configuración del mod.\nPor defecto: Activado",
+    "buttons": [
+      "Atrás",
+      "1. No reiniciar",
+      "2. Reiniciar"
+    ]
+  },
+  "_Seed_ConfigMenuHelp_ResetFoodLists": {
+    "description": "REINICIAR LISTAS DE ALIMENTOS\nSi se selecciona esta opción, todas las personalizaciones de alimentos añadidas por el jugador se restablecerán al cerrar el menú de configuración del mod.\nPor defecto: Desactivado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuHelp_Show": {
+    "description": "MOSTRAR TUTORIALES\nMostrar tutoriales contextuales cada vez que realices una tarea por primera vez.\nPor defecto: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuHelp_VampireMonitoring": {
+    "description": "MONITOR DE ALIMENTACIÓN DE VAMPIRO",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuMain": {
+    "description": "OPCIONES DE LAST SEED",
+    "buttons": [
+      "Salir",
+      "Resumen",
+      "Se necesita",
+      "Alcohol y enfermedades",
+      "Deterioro de los alimentos",
+      "Efectos",
+      "Otros"
+    ]
+  },
+  "_Seed_ConfigMenuNeeds1": {
+    "description": "NECESIDADES (1/3)",
+    "buttons": [
+      "Menú principal",
+      "Habilitar Vitalidad",
+      "Con vitalidad a cero",
+      "Habilitar el hambre",
+      "Rendimientos decrecientes",
+      "Más"
+    ]
+  },
+  "_Seed_ConfigMenuNeeds2": {
+    "description": "NECESIDADES (2/3)",
+    "buttons": [
+      "Habilitar la sed",
+      "Habilitar la fatiga",
+      "Habilitar Focus",
+      "Canibalismo",
+      "Siguiente"
+    ]
+  },
+  "_Seed_ConfigMenuNeeds3": {
+    "description": "NECESIDADES (3/3)",
+    "buttons": [
+      "Comer automáticamente",
+      "vampiro Comportamiento",
+      "Necesita «Afectar al movimiento»",
+      "Necesidades de los compañeros",
+      "Siguiente"
+    ]
+  },
+  "_Seed_ConfigMenuNeedsOLD": {
+    "description": "NECESIDADES",
+    "buttons": [
+      "Menú principal",
+      "Habilitar Vitalidad",
+      "Muerte a 0 de vitalidad",
+      "Habilitar el hambre",
+      "Rendimientos decrecientes",
+      "Siguiente",
+      "Habilitar la sed",
+      "Habilitar la fatiga",
+      "Habilitar Focus",
+      "Porciones generosas de comida",
+      "De «porciones» a «provisiones»",
+      "Siguiente",
+      "Comer automáticamente",
+      "vampiro Comportamiento",
+      "Necesita «Afectar al movimiento»",
+      "Necesidades de los compañeros",
+      "Siguiente"
+    ]
+  },
+  "_Seed_ConfigMenuNeeds_AutoEat": {
+    "description": "COMER Y BEBER AUTOMÁTICAMENTE\nComerás y beberás automáticamente de tus provisiones cuando tengas hambre y sed.\nVALORES PREDETERMINADOS:\nSolo por diversión: Activado\nReto inmersivo: Desactivado\nSupervivencia extrema: Desactivado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuNeeds_Cannibalism": {
+    "description": "ACTIVAR CANIBALISMO\nTe permite reponer tus necesidades alimentándote de cadáveres. Agáchate junto a un cadáver y actívalo para empezar a alimentarte. Esta opción también funciona para los vampiros.\nPor defecto: Desactivado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuNeeds_DiminishingReturns": {
+    "description": "RENDIMIENTO DECRECIENTE\nSi comes el mismo tipo de comida más de una vez en un breve periodo de tiempo, solo obtendrás la mitad del beneficio habitual de dicha comida.\nVALORES POR DEFECTO:\nSolo por diversión: Desactivado\nReto inmersivo: Activado\nSupervivencia extrema: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuNeeds_Fatigue": {
+    "description": "ACTIVAR FATIGA\nActivar el sistema de fatiga\nPor defecto: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuNeeds_Focus": {
+    "description": "ACTIVAR ENFOQUE\nTus necesidades básicas no aumentarán con el tiempo mientras estés en peligro. Cuando el peligro remita, todo el hambre, la sed y la fatiga que habrías acumulado volverán de golpe.\nPor defecto: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuNeeds_Followers": {
+    "description": "NECESIDADES DE LOS SEGUIDORES\nAjustes para las necesidades de los seguidores\nDesactivado: Los seguidores no tienen necesidades.\nIndividual: Los seguidores tienen necesidades independientes de hambre y sed.\nGrupo: Los seguidores tienen necesidades combinadas de hambre y sed.\nPOR DEFECTO:\nSolo por diversión: Desactivado\nReto inmersivo: Grupo\nSupervivencia extrema: Grupo",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuNeeds_Hunger": {
+    "description": "ACTIVAR EL HAMBRE\nActivar el sistema de hambre\nPor defecto: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuNeeds_Movement": {
+    "description": "LAS NECESIDADES AFECTAN AL MOVIMIENTO",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuNeeds_Portioning": {
+    "description": "PORCIONES GRANDES DE COMIDA\nAlgunos alimentos de gran tamaño (como las ruedas de queso) se dividirán en porciones más pequeñas al consumirlos.\nPor defecto: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuNeeds_PortionsToProvisions": {
+    "description": "AÑADIR RACIONES A LAS PROVISIONES\nCuando recibas raciones de comida, se añadirán a tus provisiones en lugar de a tu inventario.\nEsto funciona mejor si tienes activada la opción de comer automáticamente o si utilizas los poderes «Comer» y «Beber».\nPor defecto: Desactivado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuNeeds_Thirst": {
+    "description": "ACTIVAR SED\nActivar el sistema de sed\nPor defecto: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuNeeds_Vampire": {
+    "description": "vampiro COMPORTAMIENTO\nMortal: Las necesidades te afectan con normalidad, incluso como vampiro.\nSobrenatural: Eres inmune a la sed, te fatigas con normalidad y debes alimentarte para saciar el hambre. Las penalizaciones siguen aplicándose.\nInmortal: No puedes sucumbir a la falta de bienestar. Las penalizaciones siguen aplicándose.\nPredeterminado: Sobrenatural",
+    "buttons": [
+      "Atrás",
+      "1. Mortal",
+      "2. Supernatural",
+      "3. Inmortal"
+    ]
+  },
+  "_Seed_ConfigMenuNeeds_Vitality": {
+    "description": "ACTIVAR VITALIDAD\nActivar el sistema de vitalidad.\nVALORES POR DEFECTO:\nSolo por diversión: Desactivado\nReto inmersivo: Activado\nSupervivencia extrema: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuNeeds_VitalityDeath": {
+    "description": "CON VITALIDAD CERO\nNada: No ocurre nada cuando la vitalidad es cero.\nRescate: Te desmayas y te despiertas en otro lugar. La opción más centrada en la historia.\nMuerte: Tú y tus seguidores perecéis.\nVALORES PREDETERMINADOS:\nDesafío inmersivo: Nada\nSupervivencia extrema: Rescate",
+    "buttons": [
+      "Atrás",
+      "1. Nada",
+      "2. Rescate",
+      "3. Muerte"
+    ]
+  },
+  "_Seed_ConfigMenuOverview": {
+    "description": "RESUMEN",
+    "buttons": [
+      "Menú principal",
+      "Activar / Desactivar Last Seed",
+      "Configuraciones predeterminadas de juego"
+    ]
+  },
+  "_Seed_ConfigMenuOverview_ModEnabled": {
+    "description": "ACTIVAR LAST SEED\nCuando esté activado, Last Seed se iniciará la próxima vez que te acuestes.\nPor defecto: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuOverview_Presets": {
+    "description": "AJUSTES DE JUEGO\n1. Solo por diversión: para aquellos que quieren nuevas funciones y efectos sin demasiados retos adicionales.\n2. Reto inmersivo: una mezcla de funciones y nuevos retos. La comida se puede estropear, la Vitalidad está activada y los seguidores tienen necesidades.\n3. Supervivencia extrema: para los entusiastas más comprometidos del modo de juego de supervivencia. Quedarte sin vitalidad puede matarte, la vitalidad se agota más rápido y se encuentra más comida en mal estado.\nPredeterminado: Desafío inmersivo",
+    "buttons": [
+      "Atrás",
+      "1. Solo por diversión",
+      "2. Desafío inmersivo",
+      "3. Supervivencia extrema"
+    ]
+  },
+  "_Seed_ConfigMenuSpoilage": {
+    "description": "ALIMENTOS EN MAL ESTADO",
+    "buttons": [
+      "Menú principal",
+      "Habilitar el deterioro de los alimentos",
+      "Eliminar la comida en mal estado",
+      "Temperatura de deterioro"
+    ]
+  },
+  "_Seed_ConfigMenuSpoilage_Containers": {
+    "description": "ALIMENTOS EN MAL ESTADO EN LOS RECIPIENTES\nAlgunos de los alimentos que hay en los recipientes ya estarán en mal estado.\nVALORES POR DEFECTO:\nSolo por diversión: nunca\nDesafío inmersivo: 50 %\nSupervivencia extrema: 75 %",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuSpoilage_Food": {
+    "description": "DETERIORO DE LOS ALIMENTOS\nLos alimentos que recojas se estropearán con el tiempo.\nAJUSTES PREDETERMINADOS:\nSolo por diversión: Desactivado\nDesafío inmersivo: Activado\nSupervivencia extrema: Activado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuSpoilage_Remove": {
+    "description": "ELIMINAR ALIMENTOS EN MAL ESTADO\nLos alimentos en mal estado se eliminarán automáticamente de tu inventario.\nPor defecto: Desactivado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConfigMenuSpoilage_TemperatureMulti": {
+    "description": "EL DETERIORO DE LOS ALIMENTOS DEPENDE DE LA TEMPERATURA\nLos alimentos se estropearán más lentamente en zonas más frías (requiere Frostfall).\nPor defecto: desactivado",
+    "buttons": [
+      "Atrás",
+      "1. Desactivar",
+      "2. Habilitar"
+    ]
+  },
+  "_Seed_ConsumeNoDrinkMsg": {
+    "description": "No encuentro provisiones para beber."
+  },
+  "_Seed_ConsumeNoFoodMsg": {
+    "description": "No encuentro nada de comida."
+  },
+  "_Seed_ConvertWineBottleMsg": {
+    "description": "¿Quieres limpiar esta botella vacía y usarla para llevar agua?",
+    "buttons": [
+      "No",
+      "Sí"
+    ]
+  },
+  "_Seed_CriticalError_Campfire": {
+    "description": "Error de Last Seed: Campfire desactualizado\nSe ha detectado Campfire, pero está desactualizado. Last Seed necesita Campfire para funcionar. Actualiza a la última versión de Campfire.\nVersión detectada: %.4f\nVersión esperada: %.4f o superior\nEste mensaje se repetirá. NO GUARDES LA PARTIDA, sal ahora mismo y actualiza Campfire."
+  },
+  "_Seed_CriticalError_SKSE": {
+    "description": "Last Seed y SKSE\nSKSE no está instalado o está desactualizado. Last Seed necesita SKSE para habilitar todas las funciones. Si te parece bien ejecutar Last Seed en modo «Non-SKSE» (con un conjunto reducido de funciones), puedes ignorar este mensaje. En este momento NO PUEDES cambiar a SKSE más adelante, así que considéralo una elección definitiva.\nVersión detectada: %.4f\nVersión esperada: %.4f o superior"
+  },
+  "_Seed_CustomiseFoodMsgAlcohol": {
+    "description": "¿Qué graduación alcohólica tiene esta bebida?\nAlcohol suave: cerveza y hidromiel\nAlcohol suave: vino\nAlcohol fuerte: brandy y licores\nskooma suave: skooma normal, Balmora Blue\nskooma fuerte: skooma de doble destilación, Redwater skooma",
+    "buttons": [
+      "Alcohol de baja graduación",
+      "Consumo moderado de alcohol",
+      "Bebidas alcohólicas fuertes",
+      "Débil skooma",
+      "Strong skooma"
+    ]
+  },
+  "_Seed_CustomiseFoodMsgClassify": {
+    "description": "¿Te gustaría examinar otro alimento?",
+    "buttons": [
+      "Sí",
+      "No"
+    ]
+  },
+  "_Seed_CustomiseFoodMsgCloseInventory": {
+    "description": "Cierra tu inventario y, a continuación, selecciona las raciones que recibes al consumir este alimento.",
+    "buttons": [
+      "Continuar"
+    ]
+  },
+  "_Seed_CustomiseFoodMsgHasPortionAmount": {
+    "description": "¿Cuántas raciones produce este alimento?",
+    "buttons": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ]
+  },
+  "_Seed_CustomiseFoodMsgHasPortions": {
+    "description": "¿Se puede dividir este alimento en porciones más pequeñas (por ejemplo, ruedas de queso)?",
+    "buttons": [
+      "Sí",
+      "No"
+    ]
+  },
+  "_Seed_CustomiseFoodMsgHasPortionsInfo": {
+    "description": "Selecciona las raciones que recibes al consumir este alimento.",
+    "buttons": [
+      "Continuar"
+    ]
+  },
+  "_Seed_CustomiseFoodMsgPreserved": {
+    "description": "¿Es esto un alimento perecedero?",
+    "buttons": [
+      "Sí",
+      "No (natural)",
+      "No (conservado)"
+    ]
+  },
+  "_Seed_CustomiseFoodMsgRestore": {
+    "description": "¿Cuánta hambre repone esta comida?\nComidas ligeras: verduras crudas, caza menor cruda, pescado crudo, marisco crudo y leche\nComidas moderadas: pan, carne de animales grandes cruda, caza menor cocinada, pescado cocinado, marisco cocinado, fruta cruda, verduras cocinadas, golosinas y queso\nComidas sustanciosas: carne de animales grandes cocinada, sopas y guisos sencillos, bollería pequeña y cuencos de queso\nComidas abundantes: guisos elaborados y bollería grande.",
+    "buttons": [
+      "Fácil",
+      "Nivel medio",
+      "Rellenar",
+      "Sincero"
+    ]
+  },
+  "_Seed_CustomiseFoodMsgStart": {
+    "description": "Parece que no estás familiarizado con este alimento. ¿Te gustaría examinarlo para conocer sus propiedades?",
+    "buttons": [
+      "Examinar",
+      "Más adelante",
+      "Esto no es comida"
+    ]
+  },
+  "_Seed_CustomiseFoodMsgStart_ReClassify": {
+    "description": "Ya conoces este alimento. ¿Te gustaría examinarlo de nuevo para volver a aprender sus propiedades?",
+    "buttons": [
+      "Examinar",
+      "Más adelante",
+      "Esto no es comida"
+    ]
+  },
+  "_Seed_CustomiseFoodMsgType1": {
+    "description": "¿Qué tipo de comida o bebida es esta? (1/5)",
+    "buttons": [
+      "Pan",
+      "Carne cruda en trozos grandes",
+      "Carne grande cocinada",
+      "Caza menor sin procesar",
+      "Más"
+    ]
+  },
+  "_Seed_CustomiseFoodMsgType2": {
+    "description": "¿Qué tipo de comida o bebida es esta? (2/5)",
+    "buttons": [
+      "Caza menor cocinada",
+      "Pescado crudo",
+      "Pescado cocido",
+      "Marisco crudo",
+      "Más"
+    ]
+  },
+  "_Seed_CustomiseFoodMsgType3": {
+    "description": "¿Qué tipo de comida o bebida es esta? (3/5)",
+    "buttons": [
+      "Marisco cocido",
+      "Verduras",
+      "Fruta",
+      "Queso",
+      "Más"
+    ]
+  },
+  "_Seed_CustomiseFoodMsgType4": {
+    "description": "¿Qué tipo de comida o bebida es esta? (4/5)",
+    "buttons": [
+      "Dulces y pasteles",
+      "Pasteles",
+      "Guisos y sopas",
+      "Cheesebowls",
+      "Más"
+    ]
+  },
+  "_Seed_CustomiseFoodMsgType5": {
+    "description": "¿Qué tipo de comida o bebida es esta? (5/5)",
+    "buttons": [
+      "Leche",
+      "Alcohol o skooma",
+      "Bebida sin alcohol",
+      "Poción de sangre",
+      "Más"
+    ]
+  },
+  "_Seed_CustomiseFoodReloadGameMsg": {
+    "description": "Cierra y vuelve a abrir Skyrim para aplicar los cambios de coste, peso y nombre."
+  },
+  "_Seed_CustomiseFood_NotClassifiedMsg": {
+    "description": "No puedes añadir este objeto como ración, aún no se ha revisado."
+  },
+  "_Seed_CustomiseFood_NotFoodMsg": {
+    "description": "No puedes examinar este objeto. No es comida."
+  },
+  "_Seed_Dialog_NoGoldMsg": {
+    "description": "No tengo suficiente oro."
+  },
+  "_Seed_Dialog_NoWaterskinsMsg": {
+    "description": "No tengo ninguna cantimplora vacía."
+  },
+  "_Seed_DirtAndBlood_Blood1": {
+    "description": "Tengo unas pequeñas manchas de sangre."
+  },
+  "_Seed_DirtAndBlood_Blood2": {
+    "description": "Tengo unas manchas de sangre bastante grandes."
+  },
+  "_Seed_DirtAndBlood_Blood3": {
+    "description": "Soy bastante sangriento."
+  },
+  "_Seed_DirtAndBlood_Blood4": {
+    "description": "¡Estoy cubierto de sangre!"
+  },
+  "_Seed_DirtAndBlood_Clean": {
+    "description": "Estoy limpio."
+  },
+  "_Seed_DirtAndBlood_Dirt1": {
+    "description": "Estoy un poco sucio."
+  },
+  "_Seed_DirtAndBlood_Dirt2": {
+    "description": "Estoy un poco sucio."
+  },
+  "_Seed_DirtAndBlood_Dirt3": {
+    "description": "Estoy bastante sucio."
+  },
+  "_Seed_DirtAndBlood_Dirt4": {
+    "description": "¡Estoy cubierto de barro!"
+  },
+  "_Seed_DrinkOrFillMsg": {
+    "description": "Usar «Fuente de agua»",
+    "buttons": [
+      "Nada",
+      "Bebida",
+      "Rellenar"
+    ]
+  },
+  "_Seed_DrunkLevel1Msg": {
+    "description": "Me siento sobrio."
+  },
+  "_Seed_DrunkLevel2Msg": {
+    "description": "Me siento relajado."
+  },
+  "_Seed_DrunkLevel3Msg": {
+    "description": "Me siento un poco achispado."
+  },
+  "_Seed_DrunkLevel4Msg": {
+    "description": "Me siento borracho."
+  },
+  "_Seed_DrunkLevel5Msg": {
+    "description": "Me siento muy borracho."
+  },
+  "_Seed_DrunkLevel6Msg": {
+    "description": "Tengo resaca."
+  },
+  "_Seed_ErrorNoMultiPartSlots": {
+    "description": "No se pueden añadir alimentos de varias partes, no quedan espacios libres."
+  },
+  "_Seed_FirstStartup_1": {
+    "description": "Estoy en un sueño. En él, camino por un sendero en un bosque frondoso. El camino da giros y vueltas, pero sigo adelante sin detenerme. Las piedras sueltas y la tierra removida amenazan mi equilibrio. El agotamiento me oprime como un peso físico. Por fin, llego a un claro con un suave arroyo. Me invade una sensación de alivio. En el arroyo me veo a mí mismo, pero he… cambiado. El viaje me ha pasado factura, pero también ha revelado una versión más pura de mí mismo.\nMe despierto inspirado, listo para afrontar los retos que me esperan."
+  },
+  "_Seed_FirstStartup_2": {
+    "description": "Me dispongo a superar tus límites actuales."
+  },
+  "_Seed_FirstStartup_3": {
+    "description": "Utiliza el MCM de Last Seed para personalizar tu experiencia."
+  },
+  "_Seed_FirstStartup_3SE": {
+    "description": "Utiliza el hechizo «Opciones: Last Seed» para personalizar tu experiencia."
+  },
+  "_Seed_FocusOffMsg": {
+    "description": "Ya no estoy concentrado."
+  },
+  "_Seed_FocusOnMsg": {
+    "description": "Estoy concentrado."
+  },
+  "_Seed_FrozenNorthMsg1": {
+    "description": "Sientes calor."
+  },
+  "_Seed_FrozenNorthMsg2": {
+    "description": "Te sientes a gusto."
+  },
+  "_Seed_FrozenNorthMsg3": {
+    "description": "Sientes frío."
+  },
+  "_Seed_FrozenNorthMsg4": {
+    "description": "Tienes frío."
+  },
+  "_Seed_FrozenNorthMsg5": {
+    "description": "Tienes mucho frío."
+  },
+  "_Seed_Help_Alcohol": {
+    "description": "TIPOS DE ALCOHOL\nCuanto más alcohol consumas, más borracho estarás, y algunas bebidas alcohólicas son más fuertes que otras.\nLa cerveza y el hidromiel son bebidas alcohólicas ligeras, el vino es moderado, mientras que el brandy y otros licores son fuertes.\nSi tienes instalado Frostfall, el alcohol también aumentará temporalmente tu sensación de calor, pero sentirás aún más frío cuando el efecto desaparezca."
+  },
+  "_Seed_Help_DangerousFood": {
+    "description": "ALIMENTOS PELIGROSOS\nLa comida que acabas de ingerir te ha dejado un sabor desagradable en la boca. Si consumes carne y marisco crudos, comida en mal estado o agua sucia, existe la posibilidad de que contraigas una enfermedad."
+  },
+  "_Seed_Help_Disease": {
+    "description": "ENFERMEDADES PROGRESIVAS\n¡Has contraído una enfermedad! Si no la tratas, tu enfermedad se agravará con el paso del tiempo. Es posible que puedas curarte viajando a un lugar seguro y descansando lo suficiente. Aumentar tu resistencia a las enfermedades también te ayudará a superarlas.\nHay algunas personas repartidas por todo Skyrim que son expertas en curar enfermedades, como los miembros de Mano de Plata y los sacerdotes de Kynareth en Carrera Blanca."
+  },
+  "_Seed_Help_Focus": {
+    "description": "CONCENTRACIÓN\nCuando te encuentres en un entorno peligroso, como una mazmorra o luchando contra un enemigo, entrarás en estado de «Concentración».\nMientras estés «concentrado», tus necesidades básicas no aumentarán con el paso del tiempo. Cuando el peligro remita, todo el hambre, la sed y la fatiga que habrías acumulado volverán de golpe. Por este motivo, es posible que tengas mucha hambre, sed o cansancio al salir de una mazmorra. Quizás necesites recuperarte antes de seguir adelante."
+  },
+  "_Seed_Help_FocusSKSE": {
+    "description": "CONCENTRACIÓN\nSiempre que estés fabricando, hablando, luchando o en un entorno peligroso, entrarás en estado de Concentración.\nMientras estés «concentrado», tus necesidades básicas no aumentarán con el paso del tiempo. Cuando el peligro remita, todo el hambre, la sed y la fatiga que habrías acumulado volverán de golpe. Por este motivo, es posible que tengas mucha hambre, sed o cansancio al salir de una mazmorra. Quizás necesites recuperarte antes de seguir adelante."
+  },
+  "_Seed_Help_Food": {
+    "description": "TIPOS DE ALIMENTOS\nComida ligera: Verduras crudas, caza menor cruda, pescado crudo, marisco crudo y leche\nComida media: pan, carne cruda, caza menor cocinada, pescado cocinado, marisco cocinado, fruta cruda, verduras cocinadas, golosinas y queso\nComida sustanciosa: carne de gran tamaño cocinada, sopas y guisos sencillos, bollería pequeña y cuencos de queso\nComida abundante: guisos elaborados y bollería grande."
+  },
+  "_Seed_Help_PoorSleep": {
+    "description": "SUEÑO DEFICIENTE\nNo has dormido bien, lo que significa que tu nivel de fatiga no se ha recuperado por completo. La calidad de tu sueño puede verse afectada por tu ubicación y por el grado de hambre y sed que tengas.\nIntenta acostarte completamente saciado y en un lugar seguro para dormir lo mejor posible."
+  },
+  "_Seed_Help_Reset": {
+    "description": "Se han restablecido los tutoriales."
+  },
+  "_Seed_Help_Skooma": {
+    "description": "ADICCIÓN AL SKOOMA\n¡Te has vuelto adicto al skooma! Sufrirás síndrome de abstinencia de skooma durante los próximos tres o cuatro días. Durante ese tiempo, tu abstinencia irá empeorando progresivamente, antes de remitir lentamente.\nPuedes beber más skooma para aliviar temporalmente tus síntomas de abstinencia, pero hacerlo anulará cualquier progreso que hayas logrado para superar tu adicción."
+  },
+  "_Seed_Help_SkoomaDrank": {
+    "description": "TIPOS DE SKOOMA\nSientes que te da vueltas la cabeza mientras el skooma recorre tu cuerpo. Recuerda que te sentirás más colocado cuanto más skooma consumas, ¡pero consumir demasiado puede ser perjudicial para tu salud! A continuación te indicamos la potencia de los diferentes tipos de skooma que puedes encontrar en Skyrim:\nDébil: skooma, Balmora Blue\nFuerte: skooma de doble destilación, Redwater skooma"
+  },
+  "_Seed_Help_Stew": {
+    "description": "SOPAS Y GUISOS\nLa sopa caliente te llena el estómago y te deja con una sensación de frescor.\nAdemás de saciar el hambre, las sopas y los guisos también sacian la sed.\nSi utilizas Frostfall, también te proporcionarán un aumento temporal de calor."
+  },
+  "_Seed_Help_Variety": {
+    "description": "DIETA VARIADA\nPara recuperar la mayor cantidad posible de hambre con la comida, intenta comer una variedad de alimentos diferentes.\nSi comes el mismo tipo de comida más de una vez en un breve lapso de tiempo, solo obtendrás la mitad del beneficio habitual de dicha comida. Podrás volver a obtener el beneficio completo de la comida tras 30 minutos de juego."
+  },
+  "_Seed_Help_Waterskins": {
+    "description": "ODRES VACÍOS\\r\\n\\r\\nCompruebas tu odre, pero parece estar vacío. Puedes llenar tu odre en varios lugares, como grandes masas de agua, cascadas y nieve. También puedes rellenar tus odres bajo la lluvia si utilizas Frostfall, y los posaderos te los rellenarán por un módico precio. \\r\\n\\r\\nPuedes fabricar más odres en un bastidor de curtido, y puedes fabricar barriles de lluvia colocables en la forja de un herrero. Puedes vaciar las cantimploras utilizando el poder «Crear objeto»."
+  },
+  "_Seed_HunterbornSoupsWarning": {
+    "description": "SOPAS Y GUISOS DE HUNTERBORN\nLast Seed ha detectado «Hunterborn Soups and Stews». Este mod incluye muchos alimentos nuevos, por lo que añadirlos a Last Seed puede llevar algo de tiempo. Antes de añadirlos, debes asegurarte de que te encuentras en un lugar seguro y cubierto. ¿Quieres añadirlos ahora o esperar hasta la próxima vez que cargues el juego?",
+    "buttons": [
+      "Añadir más tarde",
+      "Añadir ahora"
+    ]
+  },
+  "_Seed_IceWraithPowderMessage": {
+    "description": "Añadiré «Polvo de espectro de hielo» a mis provisiones."
+  },
+  "_Seed_ImportApothecary": {
+    "description": "Importación de comida de «Apothecary» a «Last Seed»."
+  },
+  "_Seed_ImportApothecary_Done": {
+    "description": "Se ha completado la importación de los alimentos de la botica."
+  },
+  "_Seed_ImportBruma": {
+    "description": "Importación de «Beyond Skyrim - Comida de Bruma» a «Last Seed»."
+  },
+  "_Seed_ImportBruma_Done": {
+    "description": "Se ha completado la importación de Beyond Skyrim - Comida de Bruma."
+  },
+  "_Seed_ImportCACO": {
+    "description": "Importación de alimentos de CACO a Last Seed: %.0f % completado."
+  },
+  "_Seed_ImportCACO_Done": {
+    "description": "Se ha completado la importación de alimentos CACO."
+  },
+  "_Seed_ImportCCFish": {
+    "description": "Importación de «Creation Club - Fishing food» a «Last Seed»."
+  },
+  "_Seed_ImportCCFish_Done": {
+    "description": "Se ha completado la importación de «Creation Club - Fishing food»."
+  },
+  "_Seed_ImportHunterborn": {
+    "description": "Importación de comida de Hunterborn a Last Seed."
+  },
+  "_Seed_ImportHunterbornSoups": {
+    "description": "Importación de «Hunterborn Soups and Stews» a «Last Seed» — %.0f % completado."
+  },
+  "_Seed_ImportHunterbornSoups_Done": {
+    "description": "Se ha completado la importación de «Hunterborn Soups and Stews»."
+  },
+  "_Seed_ImportHunterborn_Done": {
+    "description": "Se ha completado la importación de los alimentos de Hunterborn."
+  },
+  "_Seed_ImportMealtime": {
+    "description": "Importación de alimentos de «Mealtime» a «Last Seed»."
+  },
+  "_Seed_ImportMealtime_Done": {
+    "description": "Se ha completado la importación de los alimentos de «Mealtime»."
+  },
+  "_Seed_ImportNordicCooking": {
+    "description": "Importación de comida de «Nordic Cooking» a «Last Seed»."
+  },
+  "_Seed_ImportNordicCooking_Done": {
+    "description": "Se ha completado la importación de los platos de «Cocina nórdica»."
+  },
+  "_Seed_ImportProjectAho": {
+    "description": "Importación de alimentos del proyecto AHO a Last Seed."
+  },
+  "_Seed_ImportProjectAho_Done": {
+    "description": "Se ha completado la importación de los alimentos del Proyecto AHO."
+  },
+  "_Seed_ImportRequiem": {
+    "description": "Importación de comida de Requiem a Last Seed."
+  },
+  "_Seed_ImportRequiem_Done": {
+    "description": "Se ha completado la importación de los alimentos de Requiem."
+  },
+  "_Seed_ImportSAFO": {
+    "description": "Importación de Skyrim «Alchemy and Food Overhaul» a Last Seed."
+  },
+  "_Seed_ImportSAFO_Done": {
+    "description": "Se ha completado la importación de  Skyrim Alchemy and Food Overhaul: alimentos."
+  },
+  "_Seed_ImportWarmDrinks": {
+    "description": "Importación de bebidas calientes a Last Seed."
+  },
+  "_Seed_ImportWarmDrinks_Done": {
+    "description": "Se ha completado la importación de «Bebidas calientes»."
+  },
+  "_Seed_InnMealMsg": {
+    "description": "Disfrutas de una comida caliente y sustanciosa."
+  },
+  "_Seed_PerkAdvancement": {
+    "description": "Se ha aumentado el progreso de la ventaja «Provisioning»."
+  },
+  "_Seed_PerkEarned": {
+    "description": "Perks de aprovisionamiento disponibles"
+  },
+  "_Seed_ProvisionsOnlyFoodMsg": {
+    "description": "Solo puedo añadir comida y bebida a mis provisiones."
+  },
+  "_Seed_ResettingFormlists_Finish": {
+    "description": "Se han restablecido las listas de alimentos."
+  },
+  "_Seed_ResettingFormlists_Start": {
+    "description": "Restableciendo las listas de alimentos. Por favor, espera..."
+  },
+  "_Seed_SkillLockedMessage": {
+    "description": "El hechizo aún no está desbloqueado."
+  },
+  "_Seed_SkoomaLevel1Msg": {
+    "description": "Me siento con la mente despejada."
+  },
+  "_Seed_SkoomaLevel2Msg": {
+    "description": "Siento un ligero mareo."
+  },
+  "_Seed_SkoomaLevel3Msg": {
+    "description": "Me siento colocado."
+  },
+  "_Seed_SkoomaLevel4Msg": {
+    "description": "Me siento muy colocado."
+  },
+  "_Seed_SkoomaLevel5Msg": {
+    "description": "Me siento delirante."
+  },
+  "_Seed_SkoomaLevel6Msg": {
+    "description": "Soy adicto a skooma."
+  },
+  "_Seed_StartingUpDoneMsg": {
+    "description": "¡Listo! «Last Seed» está activado."
+  },
+  "_Seed_StartingUpMsg": {
+    "description": "Last Seed se está iniciando, por favor, espera..."
+  },
+  "_Seed_Stopping_Begin": {
+    "description": "Last Seed se está cerrando, por favor, espera..."
+  },
+  "_Seed_Stopping_End": {
+    "description": "«Last Seed» está desactivado."
+  },
+  "_Seed_VitalityDeath": {
+    "description": "¡He sucumbido a mi delicada salud!"
+  },
+  "_Seed_WaterskinsNoWaterMsg": {
+    "description": "No encuentro ninguna fuente de agua cercana."
+  },
+  "AlchCureDisease": {
+    "name": "Curar enfermedad",
+    "description": "Ayuda a curar enfermedades."
+  },
+  "AlchCureDisease_Vanilla": {
+    "name": "Curar enfermedad",
+    "description": "Cura todas las enfermedades."
+  },
+  "BYOHRestedAdoptionSkillEffectFemale": {
+    "name": "El amor de madre"
+  },
+  "BYOHRestedAdoptionSkillEffectMale": {
+    "name": "El amor de un padre"
+  },
+  "CureDiseaseEffect": {
+    "name": "Bendito"
+  },
+  "RestedMarriageSkillEffect": {
+    "name": "Consuelo del amante"
+  },
+  "RestedSkillEffect": {
+    "name": "Descansado",
+    "description": "Todas las habilidades mejoran un <5> % más rápido durante <240> segundos."
+  },
+  "RestedWellSkillEffect": {
+    "name": "Bien descansado",
+    "description": "Todas las habilidades mejoran un <10> % más rápido durante <240> segundos."
+  },
+  "_Camp_FollowerRegistrationEffect": {
+    "name": "Efecto de registro de seguidores"
+  },
+  "_Seed_Alcohol": {
+    "name": "Alcohol",
+    "description": "Bebida alcohólica."
+  },
+  "_Seed_AutoDrinkEffect": {
+    "name": "Beber de las provisiones"
+  },
+  "_Seed_AutoEatEffect": {
+    "name": "Comer de las provisiones"
+  },
+  "_Seed_CannibalFeed": {
+    "name": "Alimentación caníbal",
+    "description": "Cannibal Feed."
+  },
+  "_Seed_CheckNeedsEffect": {
+    "name": "Comprobar necesidades"
+  },
+  "_Seed_ConfigMenu": {
+    "name": "Opciones de Semilla Eterna"
+  },
+  "_Seed_CureAshChancreEffect": {
+    "name": "Cura del chancro de ceniza",
+    "description": "Curas para el chancro de ceniza"
+  },
+  "_Seed_CureAshWoeBlightEffect": {
+    "name": "Cura la plaga de Ash Woe",
+    "description": "Cura «Ash Woe Blight»."
+  },
+  "_Seed_CureAstralVaporsEffect": {
+    "name": "Cura los vapores astrales",
+    "description": "Cura los vapores astrales."
+  },
+  "_Seed_CureAtaxiaEffect": {
+    "name": "Curar ataxia",
+    "description": "Cura la ataxia."
+  },
+  "_Seed_CureBlackHeartBlightEffect": {
+    "name": "Cura la plaga del corazón negro",
+    "description": "Cura la plaga del Corazón Negro."
+  },
+  "_Seed_CureBloodLungEffect": {
+    "name": "Cura pulmón sangrante",
+    "description": "Cura el pulmón sangrante."
+  },
+  "_Seed_CureBoneBreakFeverEffect": {
+    "name": "Cura la fiebre por fractura ósea",
+    "description": "Cura la fiebre por fractura ósea."
+  },
+  "_Seed_CureBrainRotEffect": {
+    "name": "Curar podredumbre cerebral",
+    "description": "Cura la «podredumbre cerebral»."
+  },
+  "_Seed_CureBrownRotEffect": {
+    "name": "Cura la podredumbre parda",
+    "description": "Cura la podredumbre parda."
+  },
+  "_Seed_CureChanthraxBlightEffect": {
+    "name": "Cura la plaga de Chanthrax",
+    "description": "Cura la plaga de Chanthrax."
+  },
+  "_Seed_CureChillsEffect": {
+    "name": "Curar escalofríos",
+    "description": "Cura los escalofríos."
+  },
+  "_Seed_CureColliwobblesEffect": {
+    "name": "Cure Colliwobbles",
+    "description": "Cura los retortijones."
+  },
+  "_Seed_CureDampwormEffect": {
+    "name": "Curar lombriz de humedad",
+    "description": "Cura el gusano húmedo."
+  },
+  "_Seed_CureDisease": {
+    "name": "Curar enfermedad",
+    "description": "Ayuda a curar enfermedades."
+  },
+  "_Seed_CureDroopsEffect": {
+    "name": "Curar decaimiento",
+    "description": "Cura la flacidez."
+  },
+  "_Seed_CureFeebleLimbEffect": {
+    "name": "Curar extremidad débil",
+    "description": "Cura «Miembro débil»."
+  },
+  "_Seed_CureGreensporeEffect": {
+    "name": "Curar espora verde",
+    "description": "Cures Greenspore"
+  },
+  "_Seed_CureHelljointEffect": {
+    "name": "Curar articulación infernal",
+    "description": "Cura Helljoint."
+  },
+  "_Seed_CureRattlesEffect": {
+    "name": "Curar traqueteo",
+    "description": "Cura los traqueteos."
+  },
+  "_Seed_CureRedRageEffect": {
+    "name": "Curar rabia roja",
+    "description": "Cura la «Red Rage»."
+  },
+  "_Seed_CureRockjointEffect": {
+    "name": "Curar articulaciones rígidas",
+    "description": "Cura Rockjoint."
+  },
+  "_Seed_CureRotboneEffect": {
+    "name": "Curar hueso podrido",
+    "description": "Cura el hueso putrefacto."
+  },
+  "_Seed_CureRustChancreEffect": {
+    "name": "Rust Chancre",
+    "description": "Cura el chancro del óxido."
+  },
+  "_Seed_CureScalonSunburnEffect": {
+    "name": "Cura la quemadura solar de Scalon",
+    "description": "Cura la quemadura solar de Scalon."
+  },
+  "_Seed_CureSerpiginousDementiaEffect": {
+    "name": "Cura de la demencia serpiginosa",
+    "description": "Cura la demencia serpiginosa."
+  },
+  "_Seed_CureShakesEffect": {
+    "name": "Curar temblores",
+    "description": "Cura los temblores."
+  },
+  "_Seed_CureStomachRotEffect": {
+    "name": "Cura la putrefacción estomacal",
+    "description": "Cura la putrefacción estomacal."
+  },
+  "_Seed_CureSwampFeverEffect": {
+    "name": "Cura la fiebre del pantano",
+    "description": "Cura la fiebre del pantano"
+  },
+  "_Seed_CureTicklebritchEffect": {
+    "name": "Curar comezón",
+    "description": "Soluciona el problema de «Ticklebritch»."
+  },
+  "_Seed_CureTunnelCoughEffect": {
+    "name": "Cura la tos del túnel",
+    "description": "Cura la «tos del túnel»."
+  },
+  "_Seed_CureVampirismEffect": {
+    "name": "Cura para el Sanguinare Vampiris",
+    "description": "Cura el Sanguinare Vampiris."
+  },
+  "_Seed_CureWitbaneEffect": {
+    "name": "Curar demencia lunar",
+    "description": "Cura «Witbane»."
+  },
+  "_Seed_CureWitherEffect": {
+    "name": "Curar marchitez",
+    "description": "Cura el «Wither»."
+  },
+  "_Seed_CureWitlessPoxEffect": {
+    "name": "Cura la viruela tonta",
+    "description": "Cura la «Witless Pox»."
+  },
+  "_Seed_CureYellowTickEffect": {
+    "name": "Curar garrapata amarilla",
+    "description": "Soluciona el problema de la «Yellow Tick»."
+  },
+  "_Seed_DeathGripChokeEffect": {
+    "name": "Death Grip (Capa)"
+  },
+  "_Seed_DeathGripDamageEffect": {
+    "name": "Death Grip (Daño)"
+  },
+  "_Seed_DeathGripDummyEffect": {
+    "name": "Death Grip (Dummy)",
+    "description": "Recupera el hambre y la sed al consumir la esencia vital de un enemigo. Los dragones, los muertos vivientes y los autómatas no se ven afectados."
+  },
+  "_Seed_DeathGripEffect": {
+    "name": "Death Grip (Telequinesis)"
+  },
+  "_Seed_DirtyWaterDesc": {
+    "name": "Reducir la sed",
+    "description": "Alivia la sed, pero puede provocar enfermedades. Se puede hervir para obtener agua potable."
+  },
+  "_Seed_DisAddictionScript": {
+    "name": "skooma Adicción",
+    "description": "Sufres una adicción a skooma."
+  },
+  "_Seed_DiseaseAddiction1": {
+    "name": "Síndrome de abstinencia leve de skooma",
+    "description": "Tu eficacia al hablar se reduce en un <mag>%. La fatiga aumenta un <50> % más rápido."
+  },
+  "_Seed_DiseaseAddiction2": {
+    "name": "Retirada moderada de skooma",
+    "description": "Tu eficacia en la conversación se reduce en un <mag>%. Tu eficacia en el combate, la magia y las habilidades artesanales se reduce en un <5>%. La fatiga aumenta un <50>% más rápido."
+  },
+  "_Seed_DiseaseAddiction3": {
+    "name": "Síndrome de abstinencia grave de skooma",
+    "description": "Tu eficacia al hablar se reduce en un <mag>%. Tu eficacia en combate, magia y habilidades artesanales es de <10>%. La fatiga aumenta un <50>% más rápido."
+  },
+  "_Seed_DiseaseAddiction4": {
+    "name": "Abstinencia incapacitante de skooma",
+    "description": "Tu eficacia al hablar se reduce en un <mag>%. Tu eficacia en combate, magia y habilidades artesanales es inferior al <20>%. La fatiga aumenta un <50>% más rápido."
+  },
+  "_Seed_DiseaseAddiction5": {
+    "name": "Abstinencia mortal de skooma",
+    "description": "Tu eficacia al hablar se reduce en un <mag>%. Tu eficacia en combate, magia y habilidades artesanales es inferior al <50>%. La fatiga aumenta un <50>% más rápido. Sufres ataques leves frecuentes."
+  },
+  "_Seed_DiseaseAddiction_Alchemy": {
+    "name": "skooma Abstinencia"
+  },
+  "_Seed_DiseaseAddiction_Enchanting": {
+    "name": "skooma Abstinencia"
+  },
+  "_Seed_DiseaseAddiction_Move": {
+    "name": "skooma Abstinencia"
+  },
+  "_Seed_DiseaseAddiction_Smithing": {
+    "name": "skooma Abstinencia"
+  },
+  "_Seed_DiseaseAshChancre_EnemyEffect": {
+    "name": "Enfermedad: Ántrax de ceniza",
+    "description": "Tengo el cuerpo cubierto de ronchas que pican, y mi mente se siente fragmentada y desorientada. Los hechizos de alteración son <mag> menos eficaces."
+  },
+  "_Seed_DiseaseAshChancre_EnemyScriptEffect": {
+    "name": "Enfermedad: Ántrax de ceniza"
+  },
+  "_Seed_DiseaseAshChancre_TrapEffect": {
+    "name": "Enfermedad: Ántrax de ceniza",
+    "description": "Tengo el cuerpo cubierto de ronchas que pican, y mi mente se siente fragmentada y desorientada. Los hechizos de alteración son <mag> menos efectivos."
+  },
+  "_Seed_DiseaseAshChancre_TrapScriptEffect": {
+    "name": "Enfermedad: Ántrax de ceniza"
+  },
+  "_Seed_DiseaseAshWoeBlight_EnemyEffect": {
+    "name": "Enfermedad: Plaga de la Ceniza",
+    "description": "El mundo me parece gris y triste, y soy incapaz de sentir la pasión que antes sentías. Los hechizos de destrucción son <mag> menos efectivos."
+  },
+  "_Seed_DiseaseAshWoeBlight_EnemyScriptEffect": {
+    "name": "Enfermedad: Plaga de la Ceniza"
+  },
+  "_Seed_DiseaseAshWoeBlight_TrapEffect": {
+    "name": "Enfermedad: Plaga de la Ceniza",
+    "description": "El mundo me parece gris y triste, y soy incapaz de sentir la pasión que antes sentías. Los hechizos de destrucción son <mag> menos efectivos."
+  },
+  "_Seed_DiseaseAshWoeBlight_TrapScriptEffect": {
+    "name": "Enfermedad: Plaga de la Ceniza"
+  },
+  "_Seed_DiseaseAstralVapors_EnemyEffect": {
+    "name": "Enfermedad: Vapores astrales",
+    "description": "Tengo las manos frías y sudorosas, y siento una inquietud que no acabas de poder explicar. <mag>%: vulnerabilidad a la magia."
+  },
+  "_Seed_DiseaseAstralVapors_EnemyScriptEffect": {
+    "name": "Enfermedad: Vapores astrales"
+  },
+  "_Seed_DiseaseAstralVapors_TrapEffect": {
+    "name": "Enfermedad: Vapores astrales",
+    "description": "Tengo las manos frías y sudorosas, y siento una inquietud que no acabas de poder explicar. <mag>% debilidad a la magia."
+  },
+  "_Seed_DiseaseAstralVapors_TrapScriptEffect": {
+    "name": "Enfermedad: Vapores astrales"
+  },
+  "_Seed_DiseaseAtaxia_EnemyEffect": {
+    "name": "Enfermedad: Ataxia",
+    "description": "Me duele todo el cuerpo y noto las extremidades rígidas y pesadas. Forzar cerraduras y robar carteras es un <mag>% más difícil."
+  },
+  "_Seed_DiseaseAtaxia_EnemyScriptEffect": {
+    "name": "Enfermedad: Ataxia"
+  },
+  "_Seed_DiseaseAtaxia_TrapEffect": {
+    "name": "Enfermedad: Ataxia",
+    "description": "Me duele todo el cuerpo y noto las extremidades rígidas y pesadas. Forzar cerraduras y robar carteras es <mag>% más difícil."
+  },
+  "_Seed_DiseaseAtaxia_TrapScriptEffect": {
+    "name": "Enfermedad: Ataxia"
+  },
+  "_Seed_DiseaseBlackHeartBlight_EnemyEffect": {
+    "name": "Daño Peso transportable",
+    "description": "Me he quedado sin resistencia, e incluso las tareas físicas más ligeras me resultan agotadoras. Restan <mag> puntos de «Capacidad de carga»."
+  },
+  "_Seed_DiseaseBlackHeartBlight_EnemyScriptEffect": {
+    "name": "Enfermedad: Plaga del Corazón Negro"
+  },
+  "_Seed_DiseaseBlackHeartBlight_TrapEffect": {
+    "name": "Daño Peso transportable",
+    "description": "Me he quedado sin resistencia, e incluso las tareas físicas más ligeras me resultan agotadoras. Restan <mag> puntos de «Capacidad de carga»."
+  },
+  "_Seed_DiseaseBlackHeartBlight_TrapScriptEffect": {
+    "name": "Enfermedad: Plaga del Corazón Negro"
+  },
+  "_Seed_DiseaseBloodLung_EnemyEffect": {
+    "name": "Enfermedad: Pulmón sangrante",
+    "description": "Me ha dado una tos seca y terrible, y mi voz se ha reducido a un susurro ronco. Los gritos tardan un <mag>% más en recuperarse."
+  },
+  "_Seed_DiseaseBloodLung_EnemyScriptEffect": {
+    "name": "Enfermedad: Pulmón sangrante"
+  },
+  "_Seed_DiseaseBloodLung_TrapEffect": {
+    "name": "Enfermedad: Pulmón sangrante",
+    "description": "Me ha dado una tos seca y terrible, y mi voz se ha reducido a un susurro ronco. Los gritos tardan un <mag>% más en recuperarse."
+  },
+  "_Seed_DiseaseBloodLung_TrapScriptEffect": {
+    "name": "Enfermedad: Pulmón sangrante"
+  },
+  "_Seed_DiseaseBoneBreakFever_EnemyEffect": {
+    "name": "Enfermedad: Fiebre de la fractura ósea",
+    "description": "Tengo mucha fiebre y me siento agotado. Consume <mag> puntos de Resistencia."
+  },
+  "_Seed_DiseaseBoneBreakFever_EnemyScriptEffect": {
+    "name": "Enfermedad: Fiebre de la fractura ósea"
+  },
+  "_Seed_DiseaseBoneBreakFever_TrapEffect": {
+    "name": "Enfermedad: Fiebre de la fractura ósea",
+    "description": "Tengo mucha fiebre y me siento agotado. Consume <mag> puntos de Resistencia."
+  },
+  "_Seed_DiseaseBoneBreakFever_TrapScriptEffect": {
+    "name": "Enfermedad: Fiebre de la fractura ósea"
+  },
+  "_Seed_DiseaseBrainRot_EnemyEffect": {
+    "name": "Enfermedad: Podredumbre cerebral",
+    "description": "Mi mente está confusa y nublada, y me siento torpe en general. Consume <mag> puntos de Magicka."
+  },
+  "_Seed_DiseaseBrainRot_EnemyScriptEffect": {
+    "name": "Enfermedad: Podredumbre cerebral"
+  },
+  "_Seed_DiseaseBrainRot_TrapEffect": {
+    "name": "Enfermedad: Podredumbre cerebral",
+    "description": "Mi mente está confusa y nublada, y me siento torpe en general. Consume <mag> puntos de Magicka."
+  },
+  "_Seed_DiseaseBrainRot_TrapScriptEffect": {
+    "name": "Enfermedad: Podredumbre cerebral"
+  },
+  "_Seed_DiseaseBrownRot_Effect1": {
+    "name": "Enfermedad: Podredumbre parda",
+    "description": "Mi cuerpo está cubierto de llagas negras y me siento constantemente cansado, por mucho que duerma. La fatiga aumenta un <25> % más rápido."
+  },
+  "_Seed_DiseaseBrownRot_Effect2": {
+    "name": "Enfermedad: Podredumbre parda",
+    "description": "Mi cuerpo está cubierto de llagas negras y me siento constantemente cansado, por mucho que duerma. La fatiga aumenta un <40> % más rápido."
+  },
+  "_Seed_DiseaseBrownRot_Effect3": {
+    "name": "Enfermedad: Podredumbre parda",
+    "description": "Mi cuerpo está cubierto de llagas negras y me siento constantemente cansado, por mucho que duerma. La fatiga aumenta un <50> % más rápido."
+  },
+  "_Seed_DiseaseBrownRot_Effect4": {
+    "name": "Enfermedad: Podredumbre parda",
+    "description": "Mi cuerpo está cubierto de llagas negras y me siento constantemente cansado, por mucho que duerma. La fatiga aumenta un <60> % más rápido."
+  },
+  "_Seed_DiseaseBrownRot_Effect5": {
+    "name": "Enfermedad: Podredumbre parda",
+    "description": "Mi cuerpo está cubierto de llagas negras y me siento constantemente cansado, por mucho que duerma. La fatiga aumenta un <75> % más rápido."
+  },
+  "_Seed_DiseaseBrownRot_EnemyEffect": {
+    "name": "Enfermedad: Podredumbre parda",
+    "description": "Mi cuerpo está cubierto de llagas negras y me siento constantemente cansado, por mucho que duerma. La fatiga aumenta un <25> % más rápido."
+  },
+  "_Seed_DiseaseBrownRot_EnemyScriptEffect": {
+    "name": "Enfermedad: Podredumbre parda"
+  },
+  "_Seed_DiseaseBrownRot_TrapEffect": {
+    "name": "Enfermedad: Podredumbre parda",
+    "description": "Mi cuerpo está cubierto de llagas negras y me siento constantemente cansado, por mucho que duerma. La fatiga aumenta un <25> % más rápido."
+  },
+  "_Seed_DiseaseBrownRot_TrapScriptEffect": {
+    "name": "Enfermedad: Podredumbre parda"
+  },
+  "_Seed_DiseaseChanthraxBlight_EnemyEffect": {
+    "name": "Enfermedad: Plaga de Chanthrax",
+    "description": "Siento las piernas rígidas y pesadas, lo que hace que los movimientos ágiles me resulten cada vez más difíciles. La armadura ligera reduce el daño en un <25> %."
+  },
+  "_Seed_DiseaseChanthraxBlight_EnemyScriptEffect": {
+    "name": "Enfermedad: Plaga de Chanthrax"
+  },
+  "_Seed_DiseaseChanthraxBlight_TrapEffect": {
+    "name": "Enfermedad: Plaga de Chanthrax",
+    "description": "Siento las piernas rígidas y pesadas, lo que hace que los movimientos ágiles me resulten cada vez más difíciles. La armadura ligera reduce el daño en un <25> %."
+  },
+  "_Seed_DiseaseChanthraxBlight_TrapScriptEffect": {
+    "name": "Enfermedad: Plaga de Chanthrax"
+  },
+  "_Seed_DiseaseChills_EnemyEffect": {
+    "name": "Enfermedad: Escalofríos",
+    "description": "Mi piel está helada y tiemblo sin poder controlarlo. Tu resistencia a la escarcha ha disminuido un <mag>%."
+  },
+  "_Seed_DiseaseChills_EnemyScriptEffect": {
+    "name": "Enfermedad: Escalofríos"
+  },
+  "_Seed_DiseaseChills_TrapEffect": {
+    "name": "Enfermedad: Escalofríos",
+    "description": "Mi piel está helada y tiemblo sin poder controlarlo. Tu resistencia a la escarcha ha disminuido en un <mag>%."
+  },
+  "_Seed_DiseaseChills_TrapScriptEffect": {
+    "name": "Enfermedad: Escalofríos"
+  },
+  "_Seed_DiseaseCollywobbles_EnemyEffect": {
+    "name": "Enfermedad: Collywobbles",
+    "description": "Siento las piernas débiles e inestables, y me cuesta mantener el equilibrio cuando me golpean. La armadura pesada reduce el daño en un <25> %."
+  },
+  "_Seed_DiseaseCollywobbles_EnemyScriptEffect": {
+    "name": "Enfermedad: Collywobbles"
+  },
+  "_Seed_DiseaseCollywobbles_TrapEffect": {
+    "name": "Enfermedad: Collywobbles",
+    "description": "Siento las piernas débiles e inestables, y me cuesta mantener el equilibrio cuando me golpean. La armadura pesada reduce el daño en un <25> %."
+  },
+  "_Seed_DiseaseCollywobbles_TrapScriptEffect": {
+    "name": "Enfermedad: Collywobbles"
+  },
+  "_Seed_DiseaseDampworm_EnemyEffect": {
+    "name": "Enfermedad: Gusano húmedo",
+    "description": "Mi cuerpo está cubierto de un sudor pegajoso y mis músculos se contraen sin que pueda controlarlo. Soy un <mag>% más vulnerable a las descargas eléctricas."
+  },
+  "_Seed_DiseaseDampworm_EnemyScriptEffect": {
+    "name": "Enfermedad: Gusano húmedo"
+  },
+  "_Seed_DiseaseDampworm_TrapEffect": {
+    "name": "Enfermedad: Gusano húmedo",
+    "description": "Mi cuerpo está cubierto de un sudor pegajoso y mis músculos se contraen sin que pueda controlarlo. Soy un <mag>% más vulnerable a las descargas eléctricas."
+  },
+  "_Seed_DiseaseDampworm_TrapScriptEffect": {
+    "name": "Enfermedad: Gusano húmedo"
+  },
+  "_Seed_DiseaseDroops_EnemyEffect": {
+    "name": "Enfermedad: Droops",
+    "description": "Mis músculos no tienen fuerza y siento las extremidades flácidas. El daño de las armas de una y dos manos es un <mag> % menor."
+  },
+  "_Seed_DiseaseDroops_EnemyScriptEffect": {
+    "name": "Enfermedad: Droops"
+  },
+  "_Seed_DiseaseDroops_TrapEffect": {
+    "name": "Enfermedad: Droops",
+    "description": "Mis músculos no tienen fuerza y siento las extremidades flácidas. El daño de las armas de una y dos manos es un <mag> % menor."
+  },
+  "_Seed_DiseaseDroops_TrapScriptEffect": {
+    "name": "Enfermedad: Droops"
+  },
+  "_Seed_DiseaseFeebleLimb_EnemyEffect": {
+    "name": "Enfermedad: «Feeble Limb»",
+    "description": "Siento los brazos débiles y temblorosos, y me cuesta levantar objetos pesados. Bloquear es un <mag>% menos eficaz."
+  },
+  "_Seed_DiseaseFeebleLimb_EnemyScriptEffect": {
+    "name": "Enfermedad: «Feeble Limb»"
+  },
+  "_Seed_DiseaseFeebleLimb_TrapEffect": {
+    "name": "Enfermedad: «Feeble Limb»",
+    "description": "Siento los brazos débiles y temblorosos, y me cuesta levantar objetos pesados. Bloquear es un <mag>% menos eficaz."
+  },
+  "_Seed_DiseaseFeebleLimb_TrapScriptEffect": {
+    "name": "Enfermedad: «Feeble Limb»"
+  },
+  "_Seed_DiseaseGreenspore_EnemyEffect": {
+    "name": "Enfermedad: Espora Verde",
+    "description": "Mi estado de ánimo es sombrío, y cada vez estoy más enfadado e irritable. Los precios son un <mag> % más caros. La persuasión y la intimidación son un <mag> % más difíciles."
+  },
+  "_Seed_DiseaseGreenspore_EnemyScriptEffect": {
+    "name": "Enfermedad: Espora Verde"
+  },
+  "_Seed_DiseaseGreenspore_TrapEffect": {
+    "name": "Enfermedad: Espora Verde",
+    "description": "Mi estado de ánimo es sombrío, y cada vez estoy más enfadado e irritable. Los precios son un <mag> % más caros. La persuasión y la intimidación son un <mag> % más difíciles."
+  },
+  "_Seed_DiseaseGreenspore_TrapScriptEffect": {
+    "name": "Enfermedad: Espora Verde"
+  },
+  "_Seed_DiseaseHelljoint_EnemyEffect": {
+    "name": "Enfermedad: Helljoint",
+    "description": "Tengo las articulaciones rígidas e hinchadas, y cualquier movimiento brusco me provoca un dolor ardiente en las extremidades. La herrería es un <mag>% menos eficaz."
+  },
+  "_Seed_DiseaseHelljoint_EnemyScriptEffect": {
+    "name": "Enfermedad: Helljoint"
+  },
+  "_Seed_DiseaseHelljoint_TrapEffect": {
+    "name": "Enfermedad: Helljoint",
+    "description": "Tengo las articulaciones rígidas e hinchadas, y cualquier movimiento brusco me provoca un dolor ardiente en las extremidades. La herrería es un <mag>% menos eficaz."
+  },
+  "_Seed_DiseaseHelljoint_TrapScriptEffect": {
+    "name": "Enfermedad: Helljoint"
+  },
+  "_Seed_DiseaseRattles_EnemyEffect": {
+    "name": "Enfermedad: Rattles",
+    "description": "Mis músculos se contraen de forma incontrolable, y realizar incluso las tareas más sencillas me exige un enorme esfuerzo. La resistencia se regenera un <mag> % más lentamente."
+  },
+  "_Seed_DiseaseRattles_EnemyScriptEffect": {
+    "name": "Enfermedad: Rattles"
+  },
+  "_Seed_DiseaseRattles_TrapEffect": {
+    "name": "Enfermedad: Rattles",
+    "description": "Mis músculos se contraen de forma incontrolable, y realizar incluso las tareas más sencillas me exige un enorme esfuerzo. La resistencia se regenera un <mag> % más lentamente."
+  },
+  "_Seed_DiseaseRattles_TrapScriptEffect": {
+    "name": "Enfermedad: Rattles"
+  },
+  "_Seed_DiseaseRedRage_EnemyEffect": {
+    "name": "Enfermedad: Furia Roja",
+    "description": "Me pongo nervioso cuando la gente se me acerca y me cuesta sentir cualquier tipo de benevolencia hacia los demás. Los hechizos de restauración son <mag> menos efectivos."
+  },
+  "_Seed_DiseaseRedRage_EnemyScriptEffect": {
+    "name": "Enfermedad: Furia Roja"
+  },
+  "_Seed_DiseaseRedRage_TrapEffect": {
+    "name": "Enfermedad: Furia Roja",
+    "description": "Me pongo nervioso cuando la gente se me acerca y me cuesta sentir cualquier tipo de benevolencia hacia los demás. Los hechizos de restauración son <mag> menos eficaces."
+  },
+  "_Seed_DiseaseRedRage_TrapScriptEffect": {
+    "name": "Enfermedad: Furia Roja"
+  },
+  "_Seed_DiseaseRockjoint_EnemyEffect": {
+    "name": "Enfermedad: Rockjoint",
+    "description": "Tengo las articulaciones hinchadas y rígidas, lo que me provoca un dolor crónico. Tu eficacia con las armas cuerpo a cuerpo se reduce en un <mag>%."
+  },
+  "_Seed_DiseaseRockjoint_EnemyScriptEffect": {
+    "name": "Enfermedad: Rockjoint"
+  },
+  "_Seed_DiseaseRockjoint_TrapEffect": {
+    "name": "Enfermedad: Rockjoint",
+    "description": "Tengo las articulaciones hinchadas y rígidas, lo que me provoca un dolor crónico. Tu eficacia con las armas cuerpo a cuerpo se reduce en un <mag>%."
+  },
+  "_Seed_DiseaseRockjoint_TrapScriptEffect": {
+    "name": "Enfermedad: Rockjoint"
+  },
+  "_Seed_DiseaseRotbone_EnemyEffect": {
+    "name": "Enfermedad: Huesos podridos",
+    "description": "Siento un dolor punzante en los huesos, e incluso los golpes más leves me resultan increíblemente dolorosos. Los ataques sin armas infligen <mag> menos daño."
+  },
+  "_Seed_DiseaseRotbone_EnemyScriptEffect": {
+    "name": "Enfermedad: Huesos podridos"
+  },
+  "_Seed_DiseaseRotbone_TrapEffect": {
+    "name": "Enfermedad: Huesos podridos",
+    "description": "Siento un dolor punzante en los huesos, e incluso los golpes más leves me resultan increíblemente dolorosos. Los ataques sin armas infligen <mag> menos daño."
+  },
+  "_Seed_DiseaseRotbone_TrapScriptEffect": {
+    "name": "Enfermedad: Huesos podridos"
+  },
+  "_Seed_DiseaseRustChancre_EnemyEffect": {
+    "name": "Enfermedad: Cancro de la roya",
+    "description": "Tengo la piel hinchada y cubierta de llagas abiertas, y los músculos me dan espasmos dolorosos. Soy un <mag>% más vulnerable al veneno."
+  },
+  "_Seed_DiseaseRustChancre_EnemyScriptEffect": {
+    "name": "Enfermedad: Cancro de la roya"
+  },
+  "_Seed_DiseaseRustChancre_TrapEffect": {
+    "name": "Enfermedad: Cancro de la roya",
+    "description": "Tengo la piel hinchada y cubierta de llagas abiertas, y los músculos me dan espasmos dolorosos. Soy un <mag>% más vulnerable al veneno."
+  },
+  "_Seed_DiseaseRustChancre_TrapScriptEffect": {
+    "name": "Enfermedad: Cancro de la roya"
+  },
+  "_Seed_DiseaseScalonSunburn_EnemyEffect": {
+    "name": "Enfermedad: Quemadura solar de Scalon",
+    "description": "Mi piel se ha puesto de un rojo intenso y me arde como el fuego del infierno. Soy un <mag>% más vulnerable al fuego."
+  },
+  "_Seed_DiseaseScalonSunburn_EnemyScriptEffect": {
+    "name": "Enfermedad: Quemadura solar de Scalon"
+  },
+  "_Seed_DiseaseScalonSunburn_TrapEffect": {
+    "name": "Enfermedad: Quemadura solar de Scalon",
+    "description": "Mi piel se ha puesto de un rojo intenso y me arde como el fuego del infierno. Soy un <mag>% más vulnerable al fuego."
+  },
+  "_Seed_DiseaseScalonSunburn_TrapScriptEffect": {
+    "name": "Enfermedad: Quemadura solar de Scalon"
+  },
+  "_Seed_DiseaseSerpiginousDementia_EnemyEffect": {
+    "name": "Enfermedad: Demencia serpiginosa",
+    "description": "Tengo la mente aturdida y confusa, y estoy cubierto de un sarpullido que pica y parece piel de serpiente. El encantamiento es un <mag>% menos eficaz."
+  },
+  "_Seed_DiseaseSerpiginousDementia_EnemyScriptEffect": {
+    "name": "Enfermedad: Demencia serpiginosa"
+  },
+  "_Seed_DiseaseSerpiginousDementia_TrapEffect": {
+    "name": "Enfermedad: Demencia serpiginosa",
+    "description": "Tengo la mente aturdida y confusa, y estoy cubierto de un sarpullido que pica y que parece piel de serpiente. El encantamiento es un <mag>% menos eficaz."
+  },
+  "_Seed_DiseaseSerpiginousDementia_TrapScriptEffect": {
+    "name": "Enfermedad: Demencia serpiginosa"
+  },
+  "_Seed_DiseaseShakes_EnemyEffect": {
+    "name": "Enfermedad: Temblores",
+    "description": "Siento un dolor sordo en las manos y las muñecas, y empiezan a temblar sin control. El tiro con arco es un <mag>% menos eficaz."
+  },
+  "_Seed_DiseaseShakes_EnemyScriptEffect": {
+    "name": "Enfermedad: Temblores"
+  },
+  "_Seed_DiseaseShakes_TrapEffect": {
+    "name": "Enfermedad: Temblores",
+    "description": "Siento un dolor sordo en las manos y las muñecas, y empiezan a temblar sin control. El tiro con arco es un <mag>% menos eficaz."
+  },
+  "_Seed_DiseaseShakes_TrapScriptEffect": {
+    "name": "Enfermedad: Temblores"
+  },
+  "_Seed_DiseaseStomachRot_Effect1": {
+    "name": "Enfermedad: Podredumbre estomacal",
+    "description": "Siento un dolor punzante en el estómago y tengo hambre constantemente, por mucho que coma. El hambre aumenta un <25> % más rápido."
+  },
+  "_Seed_DiseaseStomachRot_Effect2": {
+    "name": "Enfermedad: Podredumbre estomacal",
+    "description": "Siento un dolor punzante en el estómago y tengo hambre constantemente, por mucho que coma. El hambre aumenta un <40> % más rápido."
+  },
+  "_Seed_DiseaseStomachRot_Effect3": {
+    "name": "Enfermedad: Podredumbre estomacal",
+    "description": "Siento un dolor punzante en el estómago y tengo hambre constantemente, por mucho que coma. El hambre aumenta un <50> % más rápido."
+  },
+  "_Seed_DiseaseStomachRot_Effect4": {
+    "name": "Enfermedad: Podredumbre estomacal",
+    "description": "Siento un dolor punzante en el estómago y tengo hambre constantemente, por mucho que coma. El hambre aumenta un <60> % más rápido."
+  },
+  "_Seed_DiseaseStomachRot_Effect5": {
+    "name": "Enfermedad: Podredumbre estomacal",
+    "description": "Siento un dolor punzante en el estómago y tengo hambre constantemente, por mucho que coma. El hambre aumenta un <75> % más rápido."
+  },
+  "_Seed_DiseaseStomachRot_EnemyEffect": {
+    "name": "Enfermedad: Podredumbre estomacal",
+    "description": "Siento un dolor punzante en el estómago y tengo hambre constantemente, por mucho que coma. El hambre aumenta un <25> % más rápido."
+  },
+  "_Seed_DiseaseStomachRot_EnemyScriptEffect": {
+    "name": "Enfermedad: Podredumbre estomacal"
+  },
+  "_Seed_DiseaseStomachRot_TrapEffect": {
+    "name": "Enfermedad: Podredumbre estomacal",
+    "description": "Siento un dolor punzante en el estómago y tengo hambre constantemente, por mucho que coma. El hambre aumenta un <25> % más rápido."
+  },
+  "_Seed_DiseaseStomachRot_TrapScriptEffect": {
+    "name": "Enfermedad: Podredumbre estomacal"
+  },
+  "_Seed_DiseaseSwampFever_Effect1": {
+    "name": "Enfermedad: Fiebre del pantano",
+    "description": "Mi temperatura corporal se está disparando y estoy sudando profusamente. La sed aumenta un <25> % más rápido."
+  },
+  "_Seed_DiseaseSwampFever_Effect2": {
+    "name": "Enfermedad: Fiebre del pantano",
+    "description": "Mi temperatura corporal se está disparando y estoy sudando profusamente. La sed aumenta un <40> % más rápido."
+  },
+  "_Seed_DiseaseSwampFever_Effect3": {
+    "name": "Enfermedad: Fiebre del pantano",
+    "description": "Mi temperatura corporal se está disparando y estoy sudando profusamente. La sed aumenta un <50> % más rápido."
+  },
+  "_Seed_DiseaseSwampFever_Effect4": {
+    "name": "Enfermedad: Fiebre del pantano",
+    "description": "Mi temperatura corporal se está disparando y estoy sudando profusamente. La sed aumenta un <60> % más rápido."
+  },
+  "_Seed_DiseaseSwampFever_Effect5": {
+    "name": "Enfermedad: Fiebre del pantano",
+    "description": "Mi temperatura corporal se está disparando y estoy sudando profusamente. La sed aumenta un <75> % más rápido."
+  },
+  "_Seed_DiseaseSwampFever_EnemyEffect": {
+    "name": "Enfermedad: Fiebre del pantano",
+    "description": "Mi temperatura corporal se está disparando y estoy sudando profusamente. La sed aumenta un <25> % más rápido."
+  },
+  "_Seed_DiseaseSwampFever_EnemyScriptEffect": {
+    "name": "Enfermedad: Fiebre del pantano"
+  },
+  "_Seed_DiseaseSwampFever_TrapEffect": {
+    "name": "Enfermedad: Fiebre del pantano",
+    "description": "Mi temperatura corporal se está disparando y estoy sudando profusamente. La sed aumenta un <25> % más rápido."
+  },
+  "_Seed_DiseaseSwampFever_TrapScriptEffect": {
+    "name": "Enfermedad: Fiebre del pantano"
+  },
+  "_Seed_DiseaseTicklebritch_EnemyEffect": {
+    "name": "Enfermedad: Ticklebritch",
+    "description": "Tengo las piernas cubiertas de un sarpullido que pica, y me siento irracionalmente inseguro de mí mismo y de tus habilidades. Los hechizos de ilusión son <mag> menos efectivos."
+  },
+  "_Seed_DiseaseTicklebritch_EnemyScriptEffect": {
+    "name": "Enfermedad: Ticklebritch"
+  },
+  "_Seed_DiseaseTicklebritch_TrapEffect": {
+    "name": "Enfermedad: Ticklebritch",
+    "description": "Tengo las piernas cubiertas de un sarpullido que pica, y me siento irracionalmente inseguro de mí mismo y de tus habilidades. Los hechizos de ilusión son <mag> menos efectivos."
+  },
+  "_Seed_DiseaseTicklebritch_TrapScriptEffect": {
+    "name": "Enfermedad: Ticklebritch"
+  },
+  "_Seed_DiseaseTunnelCough_EnemyEffect": {
+    "name": "Enfermedad: Tos del túnel",
+    "description": "Siento la garganta en llamas y tengo una tos seca incontrolable. Moverse a escondidas es un <mag>% menos eficaz."
+  },
+  "_Seed_DiseaseTunnelCough_EnemyScriptEffect": {
+    "name": "Enfermedad: Tos del túnel"
+  },
+  "_Seed_DiseaseTunnelCough_TrapEffect": {
+    "name": "Enfermedad: Tos del túnel",
+    "description": "Siento la garganta en llamas y tengo una tos seca incontrolable. Moverse a hurtadillas es un <mag>% menos eficaz."
+  },
+  "_Seed_DiseaseTunnelCough_TrapScriptEffect": {
+    "name": "Enfermedad: Tos del túnel"
+  },
+  "_Seed_DiseaseWitbane_EnemyEffect": {
+    "name": "Enfermedad: Witbane",
+    "description": "Me siento desorientado y me cuesta recordar cosas. La Magicka se regenera un <mag> % más lentamente."
+  },
+  "_Seed_DiseaseWitbane_EnemyScriptEffect": {
+    "name": "Enfermedad: Witbane"
+  },
+  "_Seed_DiseaseWitbane_TrapEffect": {
+    "name": "Enfermedad: Witbane",
+    "description": "Me siento desorientado y me cuesta recordar cosas. La Magicka se regenera un <mag>% más lentamente."
+  },
+  "_Seed_DiseaseWitbane_TrapScriptEffect": {
+    "name": "Enfermedad: Witbane"
+  },
+  "_Seed_DiseaseWither_EnemyEffect": {
+    "name": "Enfermedad: Wither",
+    "description": "Me siento débil y letárgico, e incluso las tareas más sencillas me dejan agotado. Me resta <mag> puntos de salud."
+  },
+  "_Seed_DiseaseWither_EnemyScriptEffect": {
+    "name": "Enfermedad: Wither"
+  },
+  "_Seed_DiseaseWither_TrapEffect": {
+    "name": "Enfermedad: Wither",
+    "description": "Me siento débil y letárgico, e incluso las tareas más sencillas me dejan agotado. Me resta <mag> puntos de salud."
+  },
+  "_Seed_DiseaseWither_TrapScriptEffect": {
+    "name": "Enfermedad: Wither"
+  },
+  "_Seed_DiseaseWitlessPox_EnemyEffect": {
+    "name": "Enfermedad: Viruela estúpida",
+    "description": "Mi mente está aturdida y me cuesta recordar incluso la información más básica. La alquimia es un <mag>% menos eficaz."
+  },
+  "_Seed_DiseaseWitlessPox_EnemyScriptEffect": {
+    "name": "Enfermedad: Viruela estúpida"
+  },
+  "_Seed_DiseaseWitlessPox_TrapEffect": {
+    "name": "Enfermedad: Viruela estúpida",
+    "description": "Mi mente está aturdida y te cuesta recordar incluso la información más básica. La alquimia es un <mag>% menos eficaz."
+  },
+  "_Seed_DiseaseWitlessPox_TrapScriptEffect": {
+    "name": "Enfermedad: Viruela estúpida"
+  },
+  "_Seed_DiseaseYellowTick_EnemyEffect": {
+    "name": "Enfermedad: Niguilla amarilla",
+    "description": "Me siento débil y tengo el cuerpo cubierto de marcas oscuras parecidas a moratones. La salud se regenera un <mag> % más lentamente."
+  },
+  "_Seed_DiseaseYellowTick_EnemyScriptEffect": {
+    "name": "Enfermedad: Niguilla amarilla"
+  },
+  "_Seed_DiseaseYellowTick_TrapEffect": {
+    "name": "Enfermedad: Niguilla amarilla",
+    "description": "Me siento débil y tengo el cuerpo cubierto de marcas oscuras parecidas a moratones. La salud se regenera un <mag> % más lentamente."
+  },
+  "_Seed_DiseaseYellowTick_TrapScriptEffect": {
+    "name": "Enfermedad: Niguilla amarilla"
+  },
+  "_Seed_DrinkFromStream": {
+    "name": "Beber del arroyo"
+  },
+  "_Seed_DrinkFromStreamNoWater": {
+    "name": "Beber de una cascada"
+  },
+  "_Seed_DrunkEffect1": {
+    "name": "Alcohol: Relajado",
+    "description": "Eres un <mag>% más eficaz al hablar."
+  },
+  "_Seed_DrunkEffect2": {
+    "name": "Alcohol: Achispado",
+    "description": "Tu eficacia al hablar se reduce en un <mag>%. La fatiga aumenta un <10> % más rápido."
+  },
+  "_Seed_DrunkEffect3": {
+    "name": "Alcohol: Borracho",
+    "description": "Tu eficacia con las habilidades de Oratoria, Carterismo, Apertura de cerraduras, Combate y Magia se reduce en un <mag>%. La fatiga aumenta un <25> % más rápido. Tropezones esporádicos."
+  },
+  "_Seed_DrunkEffect3_Desc": {
+    "name": "Alcohol: Borracho",
+    "description": "Tu eficacia en las habilidades de Oratoria, Carterismo, Apertura de cerraduras, Combate y Magia se reduce en un <mag>%. La fatiga aumenta un <25> % más rápido. Tropezones esporádicos."
+  },
+  "_Seed_DrunkEffect3_DescBrawler": {
+    "name": "Alcohol: Borracho",
+    "description": "Tu eficacia con las habilidades de Oratoria, Carterismo, Apertura de cerraduras, Combate y Magia se reduce en un <mag>%. La fatiga aumenta un <25> % más rápido. Tropiezos esporádicos. Los golpes sin armas infligen <10> de daño adicional y recibes <10> de daño menos."
+  },
+  "_Seed_DrunkEffect4": {
+    "name": "Alcohol: Muy borracho",
+    "description": "Tu eficacia en las habilidades de Oratoria, Carterismo, Apertura de cerraduras, Combate y Magia se reduce en un <mag>%. La fatiga aumenta un <50>% más rápido. Tropiezos frecuentes."
+  },
+  "_Seed_DrunkEffect4_Desc": {
+    "name": "Alcohol: Muy borracho",
+    "description": "Tu eficacia en las habilidades de Oratoria, Carterismo, Apertura de cerraduras, Combate y Magia se reduce en un <mag>%. La fatiga aumenta un <50> % más rápido. Tropiezos frecuentes."
+  },
+  "_Seed_DrunkEffect4_DescBrawler": {
+    "name": "Alcohol: Muy borracho",
+    "description": "Tu eficacia en las habilidades de Oratoria, Carterismo, Apertura de cerraduras, Combate y Magia se reduce en un <mag>%. La fatiga aumenta un <50> % más rápido. Tropiezos frecuentes. Los golpes sin armas infligen <20> de daño adicional y recibes <20> de daño menos."
+  },
+  "_Seed_DrunkEffect5": {
+    "name": "Alcohol: Resaca",
+    "description": "Durante <6> horas, tu eficacia se reduce en un <mag>% y todas tus habilidades y tu sed aumentan un <25>% más rápido."
+  },
+  "_Seed_DrunkEffectAlchemy": {
+    "name": "Alcohol: Alquimia"
+  },
+  "_Seed_DrunkEffectAlteration": {
+    "name": "Alcohol: Alteración"
+  },
+  "_Seed_DrunkEffectArchery": {
+    "name": "Alcohol: Tiro con arco"
+  },
+  "_Seed_DrunkEffectBlock": {
+    "name": "Alcohol: Bloqueo"
+  },
+  "_Seed_DrunkEffectConjuration": {
+    "name": "Alcohol: Conjuración"
+  },
+  "_Seed_DrunkEffectDamageResist": {
+    "name": "Alcohol: Resistencia al daño"
+  },
+  "_Seed_DrunkEffectDestruction": {
+    "name": "Alcohol: Destrucción"
+  },
+  "_Seed_DrunkEffectEnchanting": {
+    "name": "Alcohol: Encantamiento"
+  },
+  "_Seed_DrunkEffectHeavyArmour": {
+    "name": "Alcohol: Armadura pesada"
+  },
+  "_Seed_DrunkEffectIllusion": {
+    "name": "Alcohol: Ilusión"
+  },
+  "_Seed_DrunkEffectIsHungover": {
+    "name": "Alcohol: Resaca"
+  },
+  "_Seed_DrunkEffectLightArmour": {
+    "name": "Alcohol: Armadura ligera"
+  },
+  "_Seed_DrunkEffectLockpick": {
+    "name": "Alcohol: Apertura de cerraduras"
+  },
+  "_Seed_DrunkEffectOneHanded": {
+    "name": "Alcohol: Una mano"
+  },
+  "_Seed_DrunkEffectPickpocket": {
+    "name": "Alcohol: Carterismo"
+  },
+  "_Seed_DrunkEffectRestoration": {
+    "name": "Alcohol: Restauración"
+  },
+  "_Seed_DrunkEffectSmithing": {
+    "name": "Alcohol: Herrería"
+  },
+  "_Seed_DrunkEffectSneak": {
+    "name": "Alcohol: Sigilo"
+  },
+  "_Seed_DrunkEffectTwoHanded": {
+    "name": "Alcohol: A dos manos"
+  },
+  "_Seed_DrunkEffectUnarmedDamage": {
+    "name": "Alcohol: Peleón borracho",
+    "description": "Los golpes sin armas infligen <mag> de daño adicional. Recibes <mag> menos daño."
+  },
+  "_Seed_ExamineFoodEffect": {
+    "name": "Examinar comida"
+  },
+  "_Seed_FocusDungeonEffect": {
+    "name": "En Dungeon"
+  },
+  "_Seed_FocusEffect": {
+    "name": "Centrado",
+    "description": "Mientras te encuentres en esta zona, seguirás «concentrado». El hambre, la sed y la fatiga seguirán aumentando, pero no se aplicarán nuevos efectos hasta que salgas de la zona."
+  },
+  "_Seed_FoodDesc_Alcohol_Moderate": {
+    "name": "Alcohol moderado",
+    "description": "Una bebida alcohólica de graduación moderada."
+  },
+  "_Seed_FoodDesc_Alcohol_Strong": {
+    "name": "Alcohol fuerte",
+    "description": "Una bebida alcohólica fuerte."
+  },
+  "_Seed_FoodDesc_Alcohol_Weak": {
+    "name": "Alcohol débil",
+    "description": "Una bebida alcohólica de baja graduación."
+  },
+  "_Seed_FoodDesc_DecayedFood": {
+    "name": "Descripción de la comida en mal estado",
+    "description": "Deteriorado."
+  },
+  "_Seed_FoodDesc_IncreasesThirst": {
+    "name": "Aumenta la sed",
+    "description": "No se estropea. Aumenta la sed."
+  },
+  "_Seed_FoodDesc_Ingredient": {
+    "name": "Ingrediente",
+    "description": "Ingrediente culinario."
+  },
+  "_Seed_FoodDesc_RawMeat": {
+    "name": "Descripción de «Raw Meat»",
+    "description": "Carne cruda."
+  },
+  "_Seed_FoodDesc_RestoreHunger_Filling": {
+    "name": "Comida saciante",
+    "description": "Una comida sustanciosa."
+  },
+  "_Seed_FoodDesc_RestoreHunger_Hearty": {
+    "name": "Comida sustanciosa",
+    "description": "Una comida sustanciosa."
+  },
+  "_Seed_FoodDesc_RestoreHunger_Light": {
+    "name": "Aperitivo ligero",
+    "description": "Un tentempié ligero."
+  },
+  "_Seed_FoodDesc_RestoreHunger_Medium": {
+    "name": "Comida media",
+    "description": "Una comida moderada."
+  },
+  "_Seed_FoodDesc_Saltwater": {
+    "name": "Agua salada",
+    "description": "No es apto para beber. Se puede hervir para obtener sal."
+  },
+  "_Seed_FoodDesc_Snow": {
+    "name": "Nieve",
+    "description": "Se puede hervir para obtener agua."
+  },
+  "_Seed_FoodDesc_Spoil1": {
+    "name": "Se desvela muy rápido",
+    "description": "Se agota muy rápido."
+  },
+  "_Seed_FoodDesc_Spoil2": {
+    "name": "Se estropea rápido",
+    "description": "Se estropea rápidamente."
+  },
+  "_Seed_FoodDesc_Spoil3": {
+    "name": "Se estropea despacio",
+    "description": "Se deteriora lentamente."
+  },
+  "_Seed_FoodDesc_Spoil4": {
+    "name": "Revelar la trama muy poco a poco",
+    "description": "Se deteriora muy lentamente."
+  },
+  "_Seed_FoodDesc_SpoiledFood": {
+    "name": "Descripción de la comida en mal estado",
+    "description": "Comida en mal estado."
+  },
+  "_Seed_FoodDesc_SpoilNon": {
+    "name": "No perecedero",
+    "description": "No caduca."
+  },
+  "_Seed_FoodPortionsWaterskin1": {
+    "name": "Beber de la cantimplora, casi vacía",
+    "description": "1 ración."
+  },
+  "_Seed_FoodPortionsWaterskin2": {
+    "name": "Beber de la cantimplora, casi llena",
+    "description": "2 raciones."
+  },
+  "_Seed_FoodPortionsWaterskin3": {
+    "name": "Beber de la cantimplora, llena",
+    "description": "3 raciones."
+  },
+  "_Seed_FoodPortionsWaterskinClean2": {
+    "name": "Beber de la cantimplora, casi llena",
+    "description": "2 raciones."
+  },
+  "_Seed_FoodPortionsWaterskinClean3": {
+    "name": "Beber de la cantimplora, llena",
+    "description": "3 raciones."
+  },
+  "_Seed_FortifyFatigue": {
+    "name": "Fortificar la fatiga",
+    "description": "Reduce la fatiga en <20> durante <540> segundos. Ganarás <25> de fatiga cuando el efecto desaparezca."
+  },
+  "_Seed_IceWraithTeethEffect": {
+    "name": "Alimentos refrigerados",
+    "description": "El deterioro de los alimentos se ralentiza en un <30> % durante <3> días."
+  },
+  "_Seed_IntensityDamageEffect": {
+    "name": "Intensidad sin límites"
+  },
+  "_Seed_IntensityPlayerEffect": {
+    "name": "Intensidad sin límites"
+  },
+  "_Seed_IntensitySlowTime": {
+    "name": "Intensidad sin límites"
+  },
+  "_Seed_IntensitySpeedEffect": {
+    "name": "Intensidad Velocidad"
+  },
+  "_Seed_OpenProvisionsEffect": {
+    "name": "Abrir provisiones"
+  },
+  "_Seed_ReduceThirst": {
+    "name": "Reducir la sed",
+    "description": "Restablece la sed."
+  },
+  "_Seed_RefillWaterBottle": {
+    "name": "Rellenar botella vacía",
+    "description": "Úsalo en el agua para rellenarlo."
+  },
+  "_Seed_RefillWaterBottleNoWater": {
+    "name": "Rellenar la cascada de botellas vacías"
+  },
+  "_Seed_RefillWaterskin": {
+    "name": "Rellenar la cantimplora vacía",
+    "description": "Úsalo en el agua para rellenarlo."
+  },
+  "_Seed_RefillWaterskinNoWater": {
+    "name": "Llenar la cantimplora vacía en la cascada"
+  },
+  "_Seed_ResistDiseaseEffect": {
+    "name": "Resistir a la enfermedad",
+    "description": "La resistencia a las enfermedades ha aumentado un <mag> %."
+  },
+  "_Seed_RestoreHunger": {
+    "name": "Reducir el hambre",
+    "description": "Recarga el nivel de hambre."
+  },
+  "_Seed_RestoreStamina": {
+    "name": "Restaurar resistencia",
+    "description": "Restaurar la resistencia de <mag>."
+  },
+  "_Seed_SkoomaEffect1": {
+    "name": "skooma: Buzz",
+    "description": "La resistencia se regenera un <10> % más rápido."
+  },
+  "_Seed_SkoomaEffect2": {
+    "name": "skooma: Alto",
+    "description": "La resistencia se regenera un <20> % más rápido. La velocidad de movimiento aumenta un <10> %. La capacidad de carga aumenta en <10>."
+  },
+  "_Seed_SkoomaEffect3": {
+    "name": "skooma: Muy alto",
+    "description": "La resistencia se regenera un <30> % más rápido. La velocidad de movimiento aumenta un <20> %. La capacidad de carga aumenta en <20>."
+  },
+  "_Seed_SkoomaEffect4": {
+    "name": "skooma: Delirious",
+    "description": "La resistencia se regenera un <40> % más rápido. La velocidad de movimiento ha aumentado un <30> %. La capacidad de carga ha aumentado en <30>."
+  },
+  "_Seed_SkoomaEffectCarryWeight": {
+    "name": "skooma"
+  },
+  "_Seed_SkoomaEffectMovement": {
+    "name": "skooma"
+  },
+  "_Seed_Skooma_Strong": {
+    "name": "skooma - Fuerte",
+    "description": "Narcótico muy adictivo."
+  },
+  "_Seed_Skooma_Weak": {
+    "name": "skooma",
+    "description": "Narcótico adictivo."
+  },
+  "_Seed_StrongBackEffect": {
+    "name": "Espalda fuerte"
+  },
+  "_Seed_StumbleSpellEffect": {
+    "name": "Tropezar"
+  },
+  "_Seed_VitalityBonus_AlchemyLightArmor": {
+    "name": "Efecto de bonificación de vitalidad 7"
+  },
+  "_Seed_VitalityBonus_AlterationConjuration": {
+    "name": "Efecto de bonificación de vitalidad 1"
+  },
+  "_Seed_VitalityBonus_ArcheryBlock": {
+    "name": "Efecto de bonificación de vitalidad 4"
+  },
+  "_Seed_VitalityBonus_DestructionEnchanting": {
+    "name": "Efecto de bonificación de vitalidad 2"
+  },
+  "_Seed_VitalityBonus_Disease": {
+    "name": "Bonificación de vitalidad Enfermedad"
+  },
+  "_Seed_VitalityBonus_HeavyArmorOneHanded": {
+    "name": "Efecto de bonificación de vitalidad 5"
+  },
+  "_Seed_VitalityBonus_IllusionRestoration": {
+    "name": "Efecto de bonificación de vitalidad 3"
+  },
+  "_Seed_VitalityBonus_LockpickingPickpocket": {
+    "name": "Efecto de bonificación de vitalidad 8"
+  },
+  "_Seed_VitalityBonus_SmithingTwoHanded": {
+    "name": "⟦Vitality Bonus Effect 6⟧"
+  },
+  "_Seed_VitalityBonus_SneakSpeech": {
+    "name": "Efecto de bonificación de vitalidad 9"
+  },
+  "_Seed_VitalityPenalty_AlchemyLightArmor": {
+    "name": "Efecto de penalización de vitalidad 7"
+  },
+  "_Seed_VitalityPenalty_AlterationConjuration": {
+    "name": "Efecto de penalización de vitalidad 1"
+  },
+  "_Seed_VitalityPenalty_ArcheryBlock": {
+    "name": "Efecto de penalización de vitalidad 4"
+  },
+  "_Seed_VitalityPenalty_AttackSpeed": {
+    "name": "Efecto de penalización de vitalidad 11"
+  },
+  "_Seed_VitalityPenalty_DestructionEnchanting": {
+    "name": "Efecto de penalización de vitalidad 2"
+  },
+  "_Seed_VitalityPenalty_Disease": {
+    "name": "Enfermedad con penalización de vitalidad"
+  },
+  "_Seed_VitalityPenalty_HeavyArmorOneHanded": {
+    "name": "Efecto de penalización de vitalidad 5"
+  },
+  "_Seed_VitalityPenalty_IllusionRestoration": {
+    "name": "Efecto de penalización de vitalidad 3"
+  },
+  "_Seed_VitalityPenalty_LockpickingPickpocket": {
+    "name": "Efecto de penalización de vitalidad 8"
+  },
+  "_Seed_VitalityPenalty_Move": {
+    "name": "Efecto de penalización de vitalidad 10"
+  },
+  "_Seed_VitalityPenalty_SmithingTwoHanded": {
+    "name": "Efecto de penalización de vitalidad 6"
+  },
+  "_Seed_VitalityPenalty_SneakSpeech": {
+    "name": "Efecto de penalización de vitalidad 9"
+  },
+  "_Seed_WerewolfFeed": {
+    "name": "hombre lobo Feed",
+    "description": "hombre lobo Feed."
+  },
+  "DA11CannibalismAbility": {
+    "name": "La bendición de Namira"
+  },
+  "DiseaseAtaxia": {
+    "name": "Ataxia"
+  },
+  "DiseaseBoneBreakFever": {
+    "name": "Fiebre de la fractura ósea"
+  },
+  "DiseaseBrainRot": {
+    "name": "Brain Rot"
+  },
+  "DiseaseRattles": {
+    "name": "Sonajeros"
+  },
+  "DiseaseRockjoint": {
+    "name": "Rockjoint"
+  },
+  "DiseaseWitbane": {
+    "name": "Witbane"
+  },
+  "DLC2DiseaseBlackHeartBlight": {
+    "name": "Plaga de corazón negro"
+  },
+  "DLC2DiseaseDroops": {
+    "name": "Decaimiento"
+  },
+  "DLC2TrapDiseaseBlackHeartBlight": {
+    "name": "Plaga de corazón negro"
+  },
+  "DLC2TrapDiseaseDroops": {
+    "name": "Decaimiento"
+  },
+  "TrapDiseaseAtaxia": {
+    "name": "Ataxia"
+  },
+  "TrapDiseaseBoneBreakFever": {
+    "name": "Fiebre de la fractura ósea"
+  },
+  "TrapDiseaseBrainRot": {
+    "name": "Brain Rot"
+  },
+  "TrapDiseaseRattles": {
+    "name": "Sonajeros"
+  },
+  "TrapDiseaseRockjoint": {
+    "name": "Rockjoint"
+  },
+  "TrapDiseaseWitbane": {
+    "name": "Witbane"
+  },
+  "VampireCureDisease": {
+    "name": "Cura todas las enfermedades antes de realizar cambios"
+  },
+  "WerewolfCureDisease": {
+    "name": "Cura todas las enfermedades antes de realizar cambios"
+  },
+  "WerewolfFeed": {
+    "name": "hombre lobo Feed"
+  },
+  "_Seed_AutoDrink": {
+    "name": "Provisiones: Bebida"
+  },
+  "_Seed_AutoEat": {
+    "name": "Provisiones: Comer"
+  },
+  "_Seed_BlessedSpell": {
+    "name": "Bendito"
+  },
+  "_Seed_CheckNeedsSpell": {
+    "name": "Bienestar"
+  },
+  "_Seed_ConfigMenuDUPLICATE001": {
+    "name": "Opciones: Last Seed"
+  },
+  "_Seed_CureDiseasePotionSpell": {
+    "name": "Poción para curar enfermedades"
+  },
+  "_Seed_CureDiseasePotionSpell_Original": {
+    "name": "Poción para curar enfermedades"
+  },
+  "_Seed_DiseaseAddictionDUPLICATE002": {
+    "name": "Síndrome de abstinencia leve de skooma"
+  },
+  "_Seed_DiseaseAddictionDUPLICATE003": {
+    "name": "Retirada moderada de skooma"
+  },
+  "_Seed_DiseaseAddictionDUPLICATE004": {
+    "name": "Síndrome de abstinencia grave de skooma"
+  },
+  "_Seed_DiseaseAddictionDUPLICATE005": {
+    "name": "skooma: síndrome de abstinencia incapacitante"
+  },
+  "_Seed_DiseaseAddictionDUPLICATE006": {
+    "name": "Abstinencia mortal de skooma"
+  },
+  "_Seed_DiseaseAshChancreTrap": {
+    "name": "Ash-Chancre"
+  },
+  "_Seed_DiseaseAshWoeBlightTrap": {
+    "name": "Ash Woe Blight"
+  },
+  "_Seed_DiseaseAstralVaporsTrap": {
+    "name": "Vapores Astrales"
+  },
+  "_Seed_DiseaseBloodLungTrap": {
+    "name": "Blood Lung"
+  },
+  "_Seed_DiseaseBrownRotTrap": {
+    "name": "Brown Rot"
+  },
+  "_Seed_DiseaseChanthraxBlightTrap": {
+    "name": "Chanthrax Blight"
+  },
+  "_Seed_DiseaseChillsTrap": {
+    "name": "Escalofríos"
+  },
+  "_Seed_DiseaseCollywobblesTrap": {
+    "name": "Collywobbles"
+  },
+  "_Seed_DiseaseDampwormTrap": {
+    "name": "Dampworm"
+  },
+  "_Seed_DiseaseFeebleLimbTrap": {
+    "name": "Feeble Limb"
+  },
+  "_Seed_DiseaseGreensporeTrap": {
+    "name": "Greenspore"
+  },
+  "_Seed_DiseaseHelljointTrap": {
+    "name": "Helljoint"
+  },
+  "_Seed_DiseaseRedRageTrap": {
+    "name": "Red Rage"
+  },
+  "_Seed_DiseaseRotboneTrap": {
+    "name": "Rotbone"
+  },
+  "_Seed_DiseaseRustChancreTrap": {
+    "name": "Rust Chancre"
+  },
+  "_Seed_DiseaseScalonSunburnTrap": {
+    "name": "Scalon Sunburn"
+  },
+  "_Seed_DiseaseSerpiginousDementiaTrap": {
+    "name": "Demencia serpiginosa"
+  },
+  "_Seed_DiseaseShakesTrap": {
+    "name": "Shakes"
+  },
+  "_Seed_DiseaseStomachRotTrap": {
+    "name": "*Gastroenteritis*"
+  },
+  "_Seed_DiseaseSwampFeverTrap": {
+    "name": "Fiebre del pantano"
+  },
+  "_Seed_DiseaseTicklebritchTrap": {
+    "name": "Ticklebritch"
+  },
+  "_Seed_DiseaseTunnelCoughTrap": {
+    "name": "Tos del túnel"
+  },
+  "_Seed_DiseaseWitherTrap": {
+    "name": "Wither"
+  },
+  "_Seed_DiseaseWitlessPoxTrap": {
+    "name": "Witless Pox"
+  },
+  "_Seed_DiseaseYellowTickTrap": {
+    "name": "Marca amarilla"
+  },
+  "_Seed_DLC2DiseaseDroops1": {
+    "name": "Decaimiento leve"
+  },
+  "_Seed_DLC2DiseaseDroops2": {
+    "name": "Moderado Droops"
+  },
+  "_Seed_DLC2DiseaseDroops3": {
+    "name": "Caídas severas"
+  },
+  "_Seed_DLC2DiseaseDroops4": {
+    "name": "Decaimiento incapacitante"
+  },
+  "_Seed_DLC2DiseaseDroops5": {
+    "name": "Decaimiento mortal"
+  },
+  "_Seed_DrinkFromStreamSpell": {
+    "name": "Llenar botellas o beber"
+  },
+  "_Seed_DrunkSpell1": {
+    "name": "Relajado"
+  },
+  "_Seed_DrunkSpell2": {
+    "name": "Achispado"
+  },
+  "_Seed_DrunkSpell3": {
+    "name": "Borracho"
+  },
+  "_Seed_DrunkSpell4": {
+    "name": "Muy borracho"
+  },
+  "_Seed_DrunkSpellHungOver": {
+    "name": "Resaca"
+  },
+  "_Seed_ExamineFood": {
+    "name": "Examinar alimentos"
+  },
+  "_Seed_FocusDungeonSpell": {
+    "name": "En Dungeon"
+  },
+  "_Seed_FocusSpell": {
+    "name": "Centrado"
+  },
+  "_Seed_Intensity": {
+    "name": "Intensidad sin límites"
+  },
+  "_Seed_IntensityPlayerSpell": {
+    "name": "Intensidad sin límites"
+  },
+  "_Seed_LichDeathGrip": {
+    "name": "Consume vida"
+  },
+  "_Seed_LichDeathGripDamage": {
+    "name": "Death Grip (Daño)"
+  },
+  "_Seed_ProvisionsSpell": {
+    "name": "Provisiones: Gestionar"
+  },
+  "_Seed_SkoomaSpell1": {
+    "name": "Colocón"
+  },
+  "_Seed_SkoomaSpell2": {
+    "name": "Alto"
+  },
+  "_Seed_SkoomaSpell3": {
+    "name": "Muy alto"
+  },
+  "_Seed_SkoomaSpell4": {
+    "name": "Delirante"
+  },
+  "_Seed_StrongBackSpell": {
+    "name": "Espalda fuerte"
+  },
+  "_Seed_StumbleSpell": {
+    "name": "Errores ortográficos"
+  },
+  "BYOHFoodButter": {
+    "name": "Mantequilla"
+  },
+  "BYOHFoodFlour": {
+    "name": "Saco de harina"
+  },
+  "BYOHFoodGarlicBread01": {
+    "name": "Pan de ajo"
+  },
+  "CureDisease": {
+    "name": "Poción para curar enfermedades"
+  },
+  "DLC1RedwaterDenSkooma": {
+    "name": "Skooma de Redwater"
+  },
+  "FoodBread01A": {
+    "name": "Hogaza de pan"
+  },
+  "FoodCheeseWheel01A": {
+    "name": "Rueda de queso de cabra"
+  },
+  "FoodCheeseWheel01B": {
+    "name": "Queso de cabra en lonchas"
+  },
+  "FoodCheeseWheel02A": {
+    "name": "Rueda de queso Eidar"
+  },
+  "FoodCheeseWheel02B": {
+    "name": "Queso Eidar en lonchas"
+  },
+  "FoodHoney": {
+    "name": "Miel"
+  },
+  "FoodLongTaffyTreat": {
+    "name": "Golosina de caramelo largo"
+  },
+  "FreeformAngasMillKordirsSkooma": {
+    "name": "Skooma de Kordir"
+  },
+  "Skooma": {
+    "name": "skooma"
+  },
+  "TGTQ02BalmoraBlue": {
+    "name": "Balmora Blue"
+  },
+  "WindhelmDoubleDistilledSkooma": {
+    "name": "Skooma doblemente destilado"
+  },
+  "_Seed_CanisRootTea": {
+    "name": "Té de raíz de Canis"
+  },
+  "_Seed_CookingWater": {
+    "name": "Agua hervida"
+  },
+  "_Seed_CureAshChancre": {
+    "name": "Poción de cura: Chancro de ceniza"
+  },
+  "_Seed_CureAshWoeBlight": {
+    "name": "Poción de cura: Plaga de aflicción de ceniza"
+  },
+  "_Seed_CureAstralVapors": {
+    "name": "Poción de cura: Vapores astrales"
+  },
+  "_Seed_CureAtaxia": {
+    "name": "Poción de cura: Ataxia"
+  },
+  "_Seed_CureBlackHeartBlight": {
+    "name": "Poción de cura: Plaga de corazón negro"
+  },
+  "_Seed_CureBloodLung": {
+    "name": "Poción de cura: Pulmón de sangre"
+  },
+  "_Seed_CureBoneBreakFever": {
+    "name": "Poción de cura: Fiebre de hueso roto"
+  },
+  "_Seed_CureBrainRot": {
+    "name": "Poción de cura: Podredumbre cerebral"
+  },
+  "_Seed_CureBrownRot": {
+    "name": "Poción de cura: Podredumbre parda"
+  },
+  "_Seed_CureChanthraxBlight": {
+    "name": "Poción de Plaga de chanthrax"
+  },
+  "_Seed_CureChills": {
+    "name": "Poción de cura: Escalofríos"
+  },
+  "_Seed_CureColliwobbles": {
+    "name": "Poción para curar el malestar estomacal"
+  },
+  "_Seed_CureDampworm": {
+    "name": "Poción de cura: Gusano de humedad"
+  },
+  "_Seed_CureDiseaseSetting": {
+    "name": "Poción para curar enfermedades"
+  },
+  "_Seed_CureDroops": {
+    "name": "Poción de cura: Decaimiento"
+  },
+  "_Seed_CureFeebleLimb": {
+    "name": "Poción de cura: Extremidad débil"
+  },
+  "_Seed_CureGreenspore": {
+    "name": "Poción de cura: Espora verde"
+  },
+  "_Seed_CureHelljoint": {
+    "name": "Poción de cura: Articulación infernal"
+  },
+  "_Seed_CureRattles": {
+    "name": "Poción de cura: Traqueteo"
+  },
+  "_Seed_CureRedRage": {
+    "name": "Poción de cura: Rabia roja"
+  },
+  "_Seed_CureRockjoint": {
+    "name": "Poción de cura: Articulaciones rígidas"
+  },
+  "_Seed_CureRotbone": {
+    "name": "Poción de cura: Hueso podrido"
+  },
+  "_Seed_CureRustChancre": {
+    "name": "Poción de cura: Chancro de óxido"
+  },
+  "_Seed_CureScalonSunburn": {
+    "name": "Poción de cura: Quemadura solar de Scalon"
+  },
+  "_Seed_CureSerpiginousDementia": {
+    "name": "Poción de cura: Demencia serpiginosa"
+  },
+  "_Seed_CureShakes": {
+    "name": "Poción de cura: Temblores"
+  },
+  "_Seed_CureStomachRot": {
+    "name": "Poción de cura: Podredumbre estomacal"
+  },
+  "_Seed_CureSwampFever": {
+    "name": "Poción de cura: Fiebre del pantano"
+  },
+  "_Seed_CureTicklebritch": {
+    "name": "Poción de cura: Comezón"
+  },
+  "_Seed_CureTunnelCough": {
+    "name": "Poción de cura: Tos de túnel"
+  },
+  "_Seed_CureVampirism": {
+    "name": "Poción de cura para Sanguinare Vampiris"
+  },
+  "_Seed_CureWitbane": {
+    "name": "Poción de cura: Demencia lunar"
+  },
+  "_Seed_CureWither": {
+    "name": "Poción de cura: Marchitez"
+  },
+  "_Seed_CureWitlessPox": {
+    "name": "Poción de cura: Viruela de la insensatez"
+  },
+  "_Seed_CureYellowTick": {
+    "name": "Poción de cura: Garrapata amarilla"
+  },
+  "_Seed_EmptyBottleMead": {
+    "name": "Botella de hidromiel vacía"
+  },
+  "_Seed_EmptyBottleSujamma": {
+    "name": "Botella de Sujamma vacía"
+  },
+  "_Seed_EmptyBottleWine1": {
+    "name": "Botella de vino vacía"
+  },
+  "_Seed_EmptyBottleWine2": {
+    "name": "Botella de vino vacía"
+  },
+  "_Seed_IceWraithTeeth": {
+    "name": "Polvo de espectro de hielo"
+  },
+  "_Seed_JarEmpty": {
+    "name": "Frasco vacío"
+  },
+  "_Seed_PreservedApple": {
+    "name": "Conserva de manzana"
+  },
+  "_Seed_PreservedCabbage": {
+    "name": "Col encurtida"
+  },
+  "_Seed_PreservedCarrot": {
+    "name": "Zanahoria en escabeche"
+  },
+  "_Seed_PreservedGourd": {
+    "name": "Calabaza en escabeche"
+  },
+  "_Seed_PreservedPotato": {
+    "name": "Patata en escabeche"
+  },
+  "_Seed_PreservedTomato": {
+    "name": "Conserva de tomate"
+  },
+  "_Seed_RiverWater": {
+    "name": "Agua del río"
+  },
+  "_Seed_SaltedBeef": {
+    "name": "Carne de vacuno salada"
+  },
+  "_Seed_SaltedGoatMeat": {
+    "name": "Carne de cabra salada"
+  },
+  "_Seed_SaltedHorkerMeat": {
+    "name": "Horker salado"
+  },
+  "_Seed_SaltedHorseMeat": {
+    "name": "Carne de caballo salada"
+  },
+  "_Seed_SaltedMammothMeat": {
+    "name": "Mamut salado"
+  },
+  "_Seed_SaltedRabbit": {
+    "name": "Conejo en salazón"
+  },
+  "_Seed_SaltedSalmon": {
+    "name": "Salmón salado"
+  },
+  "_Seed_SaltedVenison": {
+    "name": "Carne de ciervo salada"
+  },
+  "_Seed_Salted_BoarMeat": {
+    "name": "Carne de jabalí salada"
+  },
+  "_Seed_Spoiled_Bread": {
+    "name": "Pan mohoso"
+  },
+  "_Seed_Spoiled_Cheese": {
+    "name": "Queso mohoso"
+  },
+  "_Seed_Spoiled_CheeseBowl": {
+    "name": "Cuenco de queso mohoso"
+  },
+  "_Seed_Spoiled_FishCooked": {
+    "name": "Pescado pasado"
+  },
+  "_Seed_Spoiled_FishRaw": {
+    "name": "Pescado crudo pasado"
+  },
+  "_Seed_Spoiled_Fruit": {
+    "name": "Fruta podrida"
+  },
+  "_Seed_Spoiled_MeatCooked": {
+    "name": "Carne en mal estado"
+  },
+  "_Seed_Spoiled_MeatRaw": {
+    "name": "Carne cruda en mal estado"
+  },
+  "_Seed_Spoiled_Milk": {
+    "name": "Jarra de leche en mal estado"
+  },
+  "_Seed_Spoiled_Pastry": {
+    "name": "Pastelito mohoso"
+  },
+  "_Seed_Spoiled_SeafoodCooked": {
+    "name": "Marisco pasado"
+  },
+  "_Seed_Spoiled_SeafoodRaw": {
+    "name": "Marisco crudo pasado"
+  },
+  "_Seed_Spoiled_SmallGameCooked": {
+    "name": "Caza menor en mal estado"
+  },
+  "_Seed_Spoiled_SmallGameRaw": {
+    "name": "Caza menor en estado crudo y en mal estado"
+  },
+  "_Seed_Spoiled_Stew": {
+    "name": "Guiso en ruinas"
+  },
+  "_Seed_Spoiled_Treat": {
+    "name": "Golosina mohosa"
+  },
+  "_Seed_Spoiled_Vegetable": {
+    "name": "Verdura vieja"
+  },
+  "_Seed_TestFood": {
+    "name": "Comida Ficticia"
+  },
+  "_Seed_WaterBottle": {
+    "name": "Botella de agua sucia"
+  },
+  "_Seed_WaterBottleClean": {
+    "name": "Botella de agua limpia"
+  },
+  "_Seed_WaterBottleEmpty": {
+    "name": "Botella, vacía"
+  },
+  "_Seed_WaterBottleSea": {
+    "name": "Botella de agua de mar"
+  },
+  "_Seed_WaterBottleSnow": {
+    "name": "Botella de nieve"
+  },
+  "_Seed_Waterskin1": {
+    "name": "Orejera de agua sucia, casi vacía"
+  },
+  "_Seed_Waterskin1Clean": {
+    "name": "Odre de agua limpia, casi vacío"
+  },
+  "_Seed_WaterSkin2": {
+    "name": "Odre de agua sucia, casi lleno"
+  },
+  "_Seed_WaterSkin2Clean": {
+    "name": "Odre de agua limpia, casi lleno"
+  },
+  "_Seed_Waterskin3": {
+    "name": "Odre de agua sucia, lleno"
+  },
+  "_Seed_Waterskin3Clean": {
+    "name": "Odre de agua limpia, lleno"
+  },
+  "_Seed_WaterskinEmpty": {
+    "name": "Odre, vacío"
+  },
+  "_Seed_WaterskinSea": {
+    "name": "Odre de agua de mar"
+  },
+  "_Seed_WaterskinSnow": {
+    "name": "Odre de nieve"
+  },
+  "WineBottle01AEmpty": {
+    "name": "Botella de vino vacía"
+  },
+  "WineBottle01BEmpty": {
+    "name": "Botella de vino vacía"
+  },
+  "WineBottle02AEmpty": {
+    "name": "Botella de vino vacía"
+  },
+  "WineBottle02BEmpty": {
+    "name": "Botella de vino vacía"
+  },
+  "WineSolitudeSpicedBottleEmpty": {
+    "name": "Botella de vino vacía"
+  },
+  "_Seed_CoDoLS_WaterKegKit": {
+    "name": "Barril de agua"
+  },
+  "_Seed_IceWraithTeethOld": {
+    "name": "Polvo de espectro de hielo inerte"
+  },
+  "_Seed_Oven_MiscItem": {
+    "name": "Horno"
+  },
+  "_Seed_PerishedFood": {
+    "name": "Comida pasada"
+  },
+  "_Seed_RainBarrel_MiscItem": {
+    "name": "Barril de lluvia"
+  },
+  "_Seed_SaltwaterToken": {
+    "name": "Montón de sal"
+  },
+  "_Seed_SaltwaterTokenBottle": {
+    "name": "Montón de sal"
+  },
+  "_Seed_WashWater": {
+    "name": "Agua de baño"
+  },
+  "_Seed_WashWaterToken": {
+    "name": "Agua de baño"
+  },
+  "_Seed_WaterToken01": {
+    "name": "Agua hervida"
+  },
+  "_Seed_WaterToken02": {
+    "name": "Agua hervida"
+  },
+  "_Seed_WaterToken03": {
+    "name": "Agua hervida"
+  },
+  "_Seed_WaterTokenBottle": {
+    "name": "Agua hervida"
+  },
+  "_Seed_WellBucket_MiscItem": {
+    "name": "Cubo de pozo"
+  },
+  "_Seed_CoDoLS_WaterKeg": {
+    "name": "Barril de agua"
+  },
+  "_Seed_PN_Provisioning_1_StrongBack": {
+    "name": "Espalda fuerte"
+  },
+  "_Seed_PN_Provisioning_2_IronStomach": {
+    "name": "Peleón borracho"
+  },
+  "_Seed_PN_Provisioning_3_SkoomaFiend": {
+    "name": "skooma Fiend"
+  },
+  "_Seed_PN_Provisioning_4_Preservationist": {
+    "name": "Conservacionista"
+  },
+  "_Seed_PN_Provisioning_5_Outdoorsman": {
+    "name": "Amante de la naturaleza"
+  },
+  "_Seed_PN_Provisioning_6_UnboundIntensity": {
+    "name": "Intensidad sin límites"
+  },
+  "_Seed_RainBarrel_Placed": {
+    "name": "Barril de lluvia"
+  },
+  "_Seed_RainBarrel_Real": {
+    "name": "Barril de lluvia"
+  },
+  "_Seed_WellBucket_Placed": {
+    "name": "Bien"
+  },
+  "_Seed_WellBucket_Real": {
+    "name": "Bien"
+  },
+  "_Seed_CustomiseFoodContainer": {
+    "name": "Elige «Alimentos»"
+  },
+  "_Seed_ProvisionsContainer": {
+    "name": "Provisiones"
+  },
+  "_Seed_SpoiledFoodSystemContainer": {
+    "name": "Barril"
+  },
+  "_Seed_RescueLetterSettlement": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te encontró medio muerto mientras cabalgaba. Tenía un asunto urgente que atender, así que, aunque no pude llevarte al pueblo más cercano, pensé que lo mejor era llevarte conmigo. Si los dioses consideran oportuno que vuelvas a levantarte algún día, espero que te acuerdes de ayudar a otra persona cuando lo necesite.\n\n\nQue la suerte te sonría."
+  },
+  "_Seed_RescueLetterSpouse": {
+    "name": "Nota del vagabundo",
+    "bookText": "<font face=\"$HandwrittenFont\">Te encontró tirado en el suelo, medio muerto. Mi conciencia no me permitía dejarte morir, así que te subí a la carreta junto con el resto de mis provisiones.\n\n\nAl poco tiempo de iniciar el viaje, empezaste a pronunciar un nombre, una y otra vez, llamándolos. Mientras hacíamos una parada en un pueblo cercano, empecé a preguntar por ahí. No tardé mucho en averiguar a quién pertenecía ese nombre y dónde vivían, y como no estaba muy lejos de donde me dirigía, decidí llevarte hasta ellos.\n\n\nAhora que te has reunido con tu ser querido, espero que dejes de lado esa misión absurda en la que te embarcaste al principio y que aprecies las cosas que tienes aquí, en casa."
+  },
+  "_Seed_RobLetterOther": {
+    "name": "Nota del peregrino",
+    "bookText": "<font face=\"$HandwrittenFont\">Viajero,\n\n\nTe encontramos medio muerto mientras pasábamos por esta zona. Aunque los demás miembros de mi grupo sugirieron que te dejáramos a tu suerte, yo vi un campamento desocupado cerca e insistí en que te lleváramos allí. Por tu gran suerte, estuvieron de acuerdo.\n\n\nMe duele admitirlo, pero hemos cogido unas cuantas monedas de tu mochila. No suele ser nuestra costumbre, pero sin los suministros adecuados, quizá nunca lleguemos a nuestro destino. Quizá haya sido el destino lo que nos ha hecho encontrarnos en estas circunstancias tan peculiares.\n\n\nEstás empezando a despertarte, así que supongo que esto es un adiós. Sea lo que sea lo que busques, espero que lo encuentres.\n\n\nAtentamente,\n\n\nUn compañero de viaje"
+  },
+  "_Seed_RobLetterSettlement_Dawnstar": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Lucero del Alba. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Seed_RobLetterSettlement_DragonBridge": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un buen trecho de la carretera mientras cabalgábamos de camino al Puente Dragón. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en la carreta. En cuanto lleguemos allí, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Seed_RobLetterSettlement_Falkreath": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Falkreath. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Seed_RobLetterSettlement_Ivarstead": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras cabalgábamos de camino a Ivarstead. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Seed_RobLetterSettlement_Kynesgrove": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Arboleda de Kynes. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Seed_RobLetterSettlement_Markarth": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Marcarth. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Seed_RobLetterSettlement_Morthal": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras cabalgábamos de camino a Morthal. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Seed_RobLetterSettlement_NightgateInn": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un buen trecho de la carretera mientras íbamos de camino a Posada Puerta Nocturna. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en la carreta. En cuanto lleguemos allí, te dejaremos allí. A partir de ese momento, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Seed_RobLetterSettlement_Riften": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras cabalgábamos de camino a Riften. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, ya serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Seed_RobLetterSettlement_Riverwood": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras cabalgábamos de camino a Cauce Boscoso. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Seed_RobLetterSettlement_Rorikstead": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Rorikstead. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Seed_RobLetterSettlement_Solitude": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Soledad. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Seed_RobLetterSettlement_Whiterun": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Carrera Blanca. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Seed_RobLetterSettlement_Windhelm": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Ventalia. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Seed_RobLetterSettlement_Winterhold": {
+    "name": "Nota del jinete",
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Hibernalia. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
   }
 }
