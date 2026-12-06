@@ -14,10 +14,15 @@ if (!source || !mapFile) {
 }
 
 const map = JSON.parse(fs.readFileSync(mapFile, 'utf8'));
-const folders = ['Messages', 'MagicEffects', 'Spells', 'Books', 'Ingestibles', 'MiscItems'];
 
 function quote(value) {
   return `'${String(value).replace(/'/g, "''")}'`;
+}
+
+function render(value) {
+  const text = String(value);
+  if (!text.includes('\n')) return quote(text);
+  return `|-\n${text.split('\n').map((line) => (line ? `    ${line}` : '')).join('\n')}`;
 }
 
 function replaceField(text, field, value) {
@@ -43,42 +48,69 @@ function replaceField(text, field, value) {
     break;
   }
   if (/^[|>][-+]?\s*$/.test(valueText) || end > valueIndex + 1) {
-    lines.splice(valueIndex, end - valueIndex, `  Value: ${JSON.stringify(value)}`);
+    lines.splice(valueIndex, end - valueIndex, `  Value: ${render(value)}`);
   } else {
-    lines[valueIndex] = `  Value: ${quote(value)}`;
+    lines[valueIndex] = `  Value: ${render(value)}`;
   }
   return { text: lines.join('\n'), replaced: true };
 }
 
+function replaceButtons(text, buttons) {
+  if (!Array.isArray(buttons) || buttons.length === 0) return { text, replaced: 0 };
+  const lines = text.split(/\r?\n/);
+  const start = lines.findIndex((line) => line === 'MenuButtons:');
+  if (start < 0) return { text, replaced: 0 };
+  let end = lines.length;
+  for (let i = start + 1; i < lines.length; i++) {
+    if (/^\S/.test(lines[i])) { end = i; break; }
+  }
+  const indexes = [];
+  for (let i = start + 1; i < end; i++) {
+    if (/^\s+Value:/.test(lines[i])) indexes.push(i);
+  }
+  let replaced = 0;
+  for (let i = 0; i < Math.min(indexes.length, buttons.length); i++) {
+    const line = lines[indexes[i]];
+    const indent = line.match(/^\s*/)[0];
+    lines[indexes[i]] = `${indent}Value: ${quote(buttons[i])}`;
+    replaced++;
+  }
+  return { text: lines.join('\n'), replaced };
+}
+
+function yamlFiles(dir, out = []) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) yamlFiles(full, out);
+    else if (entry.isFile() && entry.name.endsWith('.yaml')) out.push(full);
+  }
+  return out;
+}
+
 let files = 0;
 let fields = 0;
-for (const folder of folders) {
-  const dir = path.join(source, folder);
-  if (!fs.existsSync(dir)) continue;
-  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (!entry.isFile() || !entry.name.endsWith('.yaml')) continue;
-    const file = path.join(dir, entry.name);
-    let text = fs.readFileSync(file, 'utf8');
-    const editorId = /^EditorID:\s*(.+)$/m.exec(text)?.[1]?.trim();
-    if (!editorId || !map[editorId]) continue;
-    const fieldsForRecord = map[editorId];
-    let touched = false;
-    if (fieldsForRecord.name) {
-      const result = replaceField(text, 'Name', fieldsForRecord.name);
-      text = result.text;
-      touched ||= result.replaced;
-      fields += result.replaced ? 1 : 0;
-    }
-    if (fieldsForRecord.description) {
-      const result = replaceField(text, 'Description', fieldsForRecord.description);
-      text = result.text;
-      touched ||= result.replaced;
-      fields += result.replaced ? 1 : 0;
-    }
-    if (touched) {
-      fs.writeFileSync(file, text, 'utf8');
-      files++;
-    }
+for (const file of yamlFiles(source)) {
+  let text = fs.readFileSync(file, 'utf8');
+  const editorId = /^EditorID:\s*(.+)$/m.exec(text)?.[1]?.trim();
+  if (!editorId || !map[editorId]) continue;
+  const entry = map[editorId];
+  let touched = false;
+  for (const [field, key] of [['Name', 'name'], ['Description', 'description'], ['BookText', 'bookText']]) {
+    if (!entry[key]) continue;
+    const result = replaceField(text, field, entry[key]);
+    text = result.text;
+    touched ||= result.replaced;
+    fields += result.replaced ? 1 : 0;
+  }
+  if (entry.buttons?.length) {
+    const result = replaceButtons(text, entry.buttons);
+    text = result.text;
+    touched ||= result.replaced > 0;
+    fields += result.replaced;
+  }
+  if (touched) {
+    fs.writeFileSync(file, text, 'utf8');
+    files++;
   }
 }
 
