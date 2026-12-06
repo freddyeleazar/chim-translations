@@ -937,5 +937,243 @@
   },
   "_Seed_RescueMsg_LastSleepLocation": {
     "description": "Te despiertas y te encuentras en una cama calentita. No sabes muy bien cómo has llegado hasta allí, pero, aun así, te alegras de estar vivo."
+  },
+  "_Seed_FatigueEffect1": {
+    "name": "Fatiga: Descansado",
+    "description": "La magia se regenera un <mag>% más rápido."
+  },
+  "_Seed_FatigueEffect1SkillsOnly": {
+    "name": "Fatiga: Descansado",
+    "description": "Todas las habilidades mejoran un <5>% más rápido."
+  },
+  "_Seed_FatigueEffect1_AdoptionFemale": {
+    "name": "Fatiga: Amor de madre",
+    "description": "Los hechizos y pociones de curación restauran un <25>% más de salud durante <240> segundos."
+  },
+  "_Seed_FatigueEffect1_AdoptionMale": {
+    "name": "Fatiga: Amor de padre",
+    "description": "Los hechizos y pociones de curación restauran un <25>% más de salud durante <240> segundos."
+  },
+  "_Seed_FatigueEffect1_Marriage": {
+    "name": "Fatiga: Consuelo de amante",
+    "description": "Todas las habilidades mejoran un <15>% más rápido durante <240> segundos."
+  },
+  "_Seed_FatigueEffect1_Rested": {
+    "name": "Fatiga: Descansado",
+    "description": "Todas las habilidades mejoran un <5>% más rápido durante <240> segundos."
+  },
+  "_Seed_FatigueEffect1_WellRested": {
+    "name": "Fatiga: Bien descansado",
+    "description": "Todas las habilidades mejoran un <10>% más rápido durante <240> segundos."
+  },
+  "_Seed_FatigueEffect2": {
+    "name": "Fatiga: Despejado",
+    "description": "Te sientes despejado."
+  },
+  "_Seed_FatigueEffect2SkillsOnly": {
+    "name": "Fatiga: Despejado",
+    "description": "Te sientes despejado."
+  },
+  "_Seed_FatigueEffect3": {
+    "name": "Fatiga: Cansado",
+    "description": "La magia se regenera un <mag>% más lentamente."
+  },
+  "_Seed_FatigueEffect3SkillsOnly": {
+    "name": "Fatiga: Cansado"
+  },
+  "_Seed_FatigueEffect4": {
+    "name": "Fatiga: Muy cansado",
+    "description": "La magia se regenera un <mag>% más lentamente. Tu eficacia con los hechizos, el tiro con arco, la apertura de cerraduras y el hurto es un <10>% menor."
+  },
+  "_Seed_FatigueEffect4SkillsOnly": {
+    "name": "Fatiga: Muy cansado",
+    "description": "Eres un <10>% menos eficaz con los hechizos, el tiro con arco, la apertura de cerraduras y el hurto."
+  },
+  "_Seed_FatigueEffect5": {
+    "name": "Fatiga: Agotado",
+    "description": "La magia se regenera un <mag>% más lentamente. Tu eficacia con los hechizos, el tiro con arco, la apertura de cerraduras y el hurto es un <25>% menor."
+  },
+  "_Seed_FatigueEffect5SkillsOnly": {
+    "name": "Fatiga: Agotado",
+    "description": "Eres un <25>% menos eficaz con los hechizos, el tiro con arco, la apertura de cerraduras y el hurto."
+  },
+  "_Seed_FatigueEffect6": {
+    "name": "Fatiga: Extremadamente agotado",
+    "description": "La magia se regenera un <mag>% más lentamente. Tu eficacia con los hechizos, el tiro con arco, la apertura de cerraduras y el hurto es un <50>% menor."
+  },
+  "_Seed_FatigueEffect6SkillsOnly": {
+    "name": "Fatiga: Extremadamente agotado",
+    "description": "Eres un <50>% menos eficaz con los hechizos, el tiro con arco, la apertura de cerraduras y el hurto."
+  },
+  "_Seed_FatigueEffect_Alteration": {
+    "name": "Fatiga: Alteración"
+  },
+  "_Seed_FatigueEffect_Archery": {
+    "name": "Fatiga: Tiro con arco"
+  },
+  "_Seed_FatigueEffect_Conjuration": {
+    "name": "Fatiga: Conjuración"
+  },
+  "_Seed_FatigueEffect_Destruction": {
+    "name": "Fatiga: Destrucción"
+  },
+  "_Seed_FatigueEffect_Illusion": {
+    "name": "Fatiga: Ilusión"
+  },
+  "_Seed_FatigueEffect_Lockpicking": {
+    "name": "Fatiga: Forzar cerraduras"
+  },
+  "_Seed_FatigueEffect_Pickpocketing": {
+    "name": "Fatiga: Robar bolsillos"
+  },
+  "_Seed_FatigueEffect_Restoration": {
+    "name": "Fatiga: Restauración"
+  },
+  "_Seed_HungerEffect1": {
+    "name": "Hambre: Saciado",
+    "description": "La salud se regenera un <mag>% más rápido."
+  },
+  "_Seed_HungerEffect1SkillsOnly": {
+    "name": "Hambre: Saciado",
+    "description": "Te sientes satisfecho."
+  },
+  "_Seed_HungerEffect2": {
+    "name": "Hambre: Satisfecho",
+    "description": "Te sientes satisfecho."
+  },
+  "_Seed_HungerEffect2SkillsOnly": {
+    "name": "Hambre: Satisfecho",
+    "description": "Te sientes satisfecho."
+  },
+  "_Seed_HungerEffect3": {
+    "name": "Hambre: Hambriento",
+    "description": "La salud se regenera un <mag>% más lentamente."
+  },
+  "_Seed_HungerEffect3SkillsOnly": {
+    "name": "Hambre: Hambriento"
+  },
+  "_Seed_HungerEffect4": {
+    "name": "Hambre: Muy hambriento",
+    "description": "La salud se regenera un <mag>% más lentamente. Eres un <10>% menos eficaz con las armas cuerpo a cuerpo. Tu escudo bloquea un <10>% menos de daño."
+  },
+  "_Seed_HungerEffect4SkillsOnly": {
+    "name": "Hambre: Muy hambriento",
+    "description": "Eres un <10>% menos eficaz con las armas cuerpo a cuerpo. Tu escudo bloquea un <10>% menos de daño."
+  },
+  "_Seed_HungerEffect5": {
+    "name": "Hambre: Voraz",
+    "description": "La salud se regenera un <mag>% más lentamente. Eres un <25>% menos eficaz con las armas cuerpo a cuerpo. Tu escudo bloquea un <25>% menos de daño."
+  },
+  "_Seed_HungerEffect5SkillsOnly": {
+    "name": "Hambre: Voraz",
+    "description": "Eres un <25>% menos eficaz con las armas cuerpo a cuerpo. Tu escudo bloquea un <25>% menos de daño."
+  },
+  "_Seed_HungerEffect6": {
+    "name": "Hambre: Famélico",
+    "description": "La salud se regenera un <mag>% más lentamente. Eres un <50>% menos eficaz con las armas cuerpo a cuerpo. Tu escudo bloquea un <50>% menos de daño."
+  },
+  "_Seed_HungerEffect6SkillsOnly": {
+    "name": "Hambre: Famélico",
+    "description": "Eres un <50>% menos eficaz con las armas cuerpo a cuerpo. Tu escudo bloquea un <50>% menos de daño."
+  },
+  "_Seed_HungerEffect_Block": {
+    "name": "Hambre: Bloqueo"
+  },
+  "_Seed_HungerEffect_OneHanded": {
+    "name": "Hambre: Una mano"
+  },
+  "_Seed_HungerEffect_TwoHanded": {
+    "name": "Hambre: Dos manos"
+  },
+  "_Seed_ThirstEffect1": {
+    "name": "Sed: Saciado",
+    "description": "El aguante se regenera un <mag>% más rápido."
+  },
+  "_Seed_ThirstEffect1SkillsOnly": {
+    "name": "Sed: Saciado",
+    "description": "Te sientes refrescado."
+  },
+  "_Seed_ThirstEffect2": {
+    "name": "Sed: Refrescado",
+    "description": "Te sientes refrescado."
+  },
+  "_Seed_ThirstEffect2SkillsOnly": {
+    "name": "Sed: Refrescado",
+    "description": "Te sientes refrescado."
+  },
+  "_Seed_ThirstEffect3": {
+    "name": "Sed: Sediento",
+    "description": "El aguante se regenera un <mag>% más lentamente."
+  },
+  "_Seed_ThirstEffect3SkillsOnly": {
+    "name": "Sed: Sediento"
+  },
+  "_Seed_ThirstEffect4": {
+    "name": "Sed: Muy sediento",
+    "description": "El aguante se regenera un <mag>% más lentamente. El tiempo de recarga de los gritos dura un <10>% más. Eres un <10>% menos eficaz con armaduras ligeras y pesadas."
+  },
+  "_Seed_ThirstEffect4SkillsOnly": {
+    "name": "Sed: Muy sediento",
+    "description": "El tiempo de recarga de los gritos dura un <10>% más. Eres un <10>% menos eficaz con armaduras ligeras y pesadas."
+  },
+  "_Seed_ThirstEffect5": {
+    "name": "Sed: Reseco",
+    "description": "El aguante se regenera un <mag>% más lentamente. El tiempo de recarga de los gritos dura un <25>% más. Eres un <25>% menos eficaz con armaduras ligeras y pesadas."
+  },
+  "_Seed_ThirstEffect5SkillsOnly": {
+    "name": "Sed: Reseco",
+    "description": "El tiempo de recarga de los gritos dura un <25>% más. Eres un <25>% menos eficaz con armaduras ligeras y pesadas."
+  },
+  "_Seed_ThirstEffect6": {
+    "name": "Sed: Extremadamente reseco",
+    "description": "El aguante se regenera un <mag>% más lentamente. El tiempo de recarga de los gritos dura un <50>% más. Eres un <50>% menos eficaz con armaduras ligeras y pesadas."
+  },
+  "_Seed_ThirstEffect6SkillsOnly": {
+    "name": "Sed: Extremadamente reseco",
+    "description": "El tiempo de recarga de los gritos dura un <50>% más. Eres un <50>% menos eficaz con armaduras ligeras y pesadas."
+  },
+  "_Seed_ThirstEffect_HeavyArmor": {
+    "name": "Sed: Armadura pesada"
+  },
+  "_Seed_ThirstEffect_LightArmor": {
+    "name": "Sed: Armadura ligera"
+  },
+  "_Seed_ThirstEffect_Movement": {
+    "name": "Sed: Movimiento"
+  },
+  "_Seed_ThirstEffect_ShoutCooldown": {
+    "name": "Aumento del tiempo de recarga de gritos"
+  },
+  "_Seed_VitalityEffect1": {
+    "name": "Vitalidad: Muriendo",
+    "description": "Todas las habilidades son un <75>% menos efectivas. Un <50>% menos resistente a las enfermedades. El movimiento y los ataques son un <40>% más lentos."
+  },
+  "_Seed_VitalityEffect2": {
+    "name": "Vitalidad: Destrozado",
+    "description": "Todas las habilidades son un <50>% menos efectivas. Un <25>% menos resistente a las enfermedades. El movimiento y los ataques son un <20>% más lentos."
+  },
+  "_Seed_VitalityEffect3": {
+    "name": "Vitalidad: Debilitado",
+    "description": "Todas las habilidades son un <25>% menos efectivas. Un <10>% menos resistente a las enfermedades. El movimiento y los ataques son un <10>% más lentos."
+  },
+  "_Seed_VitalityEffect4": {
+    "name": "Vitalidad: Agotado",
+    "description": "Todas las habilidades son un <10>% menos efectivas."
+  },
+  "_Seed_VitalityEffect5": {
+    "name": "Vitalidad: Sano",
+    "description": "Estás sano."
+  },
+  "_Seed_VitalityEffect6": {
+    "name": "Vitalidad: Muy sano",
+    "description": "Todas las habilidades son un <10>% más efectivas. Un <10>% más resistente a las enfermedades."
+  },
+  "_Seed_VitalityEffect7": {
+    "name": "Vitalidad: Vigoroso",
+    "description": "Todas las habilidades son un <15>% más efectivas. Un <20>% más resistente a las enfermedades."
+  },
+  "_Seed_VitalityEffect8": {
+    "name": "Vitalidad: En plena forma",
+    "description": "Todas las habilidades son un <20>% más efectivas. Un <30>% más resistente a las enfermedades."
   }
 }
