@@ -26,10 +26,10 @@ jobs:
       - name: Deserialize ESP
         shell: pwsh
         run: |
-          Get-ChildItem src/esp/LastSeed -Force | Select-Object Name
+          Get-ChildItem src/src/esp/LastSeed -Force | Select-Object Name
           $exe = (Get-ChildItem spriggit -Recurse -Filter Spriggit.CLI.exe | Select-Object -First 1).FullName
           New-Item -ItemType Directory -Force -Path out | Out-Null
-          & $exe deserialize --InputPath src/esp/LastSeed --OutputPath out/LastSeed.esp --PackageName Spriggit.Yaml.Skyrim --PackageVersion 0.41.0
+          & $exe deserialize --InputPath src/src/esp/LastSeed --OutputPath out/LastSeed.esp --PackageName Spriggit.Yaml.Skyrim --PackageVersion 0.41.0
           if (!(Test-Path out/LastSeed.esp)) { throw "LastSeed.esp was not produced" }
           Get-Item out/LastSeed.esp | Select-Object FullName, Length
 
