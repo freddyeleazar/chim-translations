@@ -108,6 +108,25 @@ for (const file of yamlFiles(source)) {
     touched ||= result.replaced > 0;
     fields += result.replaced;
   }
+  if (entry.values && typeof entry.values === 'object') {
+    const lines = text.split(/\r?\n/);
+    let replaced = 0;
+    for (let i = 0; i < lines.length; i++) {
+      const m = /^(\s+)Value:\s*(.*)$/.exec(lines[i]);
+      if (!m) continue;
+      let value = m[2];
+      if (/^'.*'$/.test(value)) value = value.slice(1, -1).replace(/''/g, "'");
+      else if (/^".*"$/.test(value)) value = value.slice(1, -1).replace(/\\"/g, '"');
+      if (!Object.prototype.hasOwnProperty.call(entry.values, value)) continue;
+      lines[i] = `${m[1]}Value: ${render(entry.values[value])}`;
+      replaced++;
+    }
+    if (replaced) {
+      text = lines.join('\n');
+      touched = true;
+      fields += replaced;
+    }
+  }
   if (touched) {
     fs.writeFileSync(file, text, 'utf8');
     files++;
