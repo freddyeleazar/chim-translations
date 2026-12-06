@@ -4078,11 +4078,11 @@
   },
   "_Seed_RescueLetterSettlement": {
     "name": "Nota del jinete",
-    "bookText": "<font face=\"$HandwrittenFont\">Te encontró medio muerto mientras cabalgaba. Tenía un asunto urgente que atender, así que, aunque no pude llevarte al pueblo más cercano, pensé que lo mejor era llevarte conmigo. Si los dioses consideran oportuno que vuelvas a levantarte algún día, espero que te acuerdes de ayudar a otra persona cuando lo necesite.\n\n\nQue la suerte te sonría."
+    "bookText": "<font face=\"$HandwrittenFont\">Te encontré medio muerto mientras cabalgaba. Tenía un asunto urgente que atender, así que, aunque no pude llevarte al pueblo más cercano, pensé que lo mejor era llevarte conmigo. Si los dioses consideran oportuno que vuelvas a levantarte algún día, espero que te acuerdes de ayudar a otra persona cuando lo necesite.\n\n\nQue la suerte te sonría."
   },
   "_Seed_RescueLetterSpouse": {
     "name": "Nota del vagabundo",
-    "bookText": "<font face=\"$HandwrittenFont\">Te encontró tirado en el suelo, medio muerto. Mi conciencia no me permitía dejarte morir, así que te subí a la carreta junto con el resto de mis provisiones.\n\n\nAl poco tiempo de iniciar el viaje, empezaste a pronunciar un nombre, una y otra vez, llamándolos. Mientras hacíamos una parada en un pueblo cercano, empecé a preguntar por ahí. No tardé mucho en averiguar a quién pertenecía ese nombre y dónde vivían, y como no estaba muy lejos de donde me dirigía, decidí llevarte hasta ellos.\n\n\nAhora que te has reunido con tu ser querido, espero que dejes de lado esa misión absurda en la que te embarcaste al principio y que aprecies las cosas que tienes aquí, en casa."
+    "bookText": "<font face=\"$HandwrittenFont\">Te encontré tirado en el suelo, medio muerto. Mi conciencia no me permitía dejarte morir, así que te subí a la carreta junto con el resto de mis provisiones.\n\n\nAl poco tiempo de iniciar el viaje, empezaste a pronunciar un nombre, una y otra vez, llamándolos. Mientras hacíamos una parada en un pueblo cercano, empecé a preguntar por ahí. No tardé mucho en averiguar a quién pertenecía ese nombre y dónde vivían, y como no estaba muy lejos de donde me dirigía, decidí llevarte hasta ellos.\n\n\nAhora que te has reunido con tu ser querido, espero que dejes de lado esa misión absurda en la que te embarcaste al principio y que aprecies las cosas que tienes aquí, en casa."
   },
   "_Seed_RobLetterOther": {
     "name": "Nota del peregrino",
@@ -4118,7 +4118,7 @@
   },
   "_Seed_RobLetterSettlement_NightgateInn": {
     "name": "Nota del jinete",
-    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un buen trecho de la carretera mientras íbamos de camino a Posada Puerta Nocturna. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en la carreta. En cuanto lleguemos allí, te dejaremos allí. A partir de ese momento, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+    "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un buen trecho de la carretera mientras íbamos de camino a Posada Puerta Nocturna. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en la carreta. En cuanto lleguemos, te dejaremos en la posada local. A partir de ese momento, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
   },
   "_Seed_RobLetterSettlement_Riften": {
     "name": "Nota del jinete",
