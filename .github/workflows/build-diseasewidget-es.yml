@@ -1,0 +1,60 @@
+name: build-diseasewidget-es
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    env:
+      COMMONLIB_SSE_FOLDER: ${{ github.workspace }}/commonlib
+      VCPKG_OVERLAY_PORTS: ${{ github.workspace }}/src/cmake/ports
+    steps:
+      - name: Checkout translation project
+        uses: actions/checkout@v4
+
+      - name: Checkout Disease Widget source
+        uses: actions/checkout@v4
+        with:
+          repository: CageTV/Disease-Widget
+          ref: main
+          path: src
+
+      - name: Checkout CommonLibSSE-NG
+        uses: actions/checkout@v4
+        with:
+          repository: alandtse/CommonLibSSE-NG
+          ref: ng
+          path: commonlib
+          submodules: recursive
+
+      - uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: x64
+
+      - uses: lukka/run-vcpkg@v11
+        with:
+          vcpkgJsonGlob: src/vcpkg.json
+
+      - name: Apply UI translation
+        run: node scripts/apply-es.mjs --source src --translation translations/diseasewidget/es.json --files src/MCP.cpp --cmake CMakeLists.txt
+
+      - name: Translate combo values
+        run: node scripts/apply-diseasewidget-combos.mjs --file src/src/MCP.cpp
+
+      - name: Validate translations
+        run: node scripts/validate-es.mjs --translation translations/diseasewidget/es.json
+
+      - name: Configure
+        working-directory: src
+        run: cmake --preset release
+
+      - name: Build
+        working-directory: src
+        run: cmake --build --preset release
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: diseasewidget-es
+          path: src/build/release/DiseaseWidget.dll
