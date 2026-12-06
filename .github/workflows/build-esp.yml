@@ -7,6 +7,9 @@ jobs:
   build:
     runs-on: windows-latest
     steps:
+      - name: Checkout translation project
+        uses: actions/checkout@v4
+
       - name: Checkout Last Seed source
         uses: actions/checkout@v4
         with:
@@ -22,6 +25,9 @@ jobs:
           $exe = Get-ChildItem spriggit -Recurse -Filter Spriggit.CLI.exe | Select-Object -First 1
           Write-Host "Spriggit: $($exe.FullName)"
           dotnet --info
+
+      - name: Apply ESP translation
+        run: node scripts/apply-esp-es.mjs --source src/src/esp/LastSeed --map translations/lastseed/esp-es.json
 
       - name: Deserialize ESP
         shell: pwsh
