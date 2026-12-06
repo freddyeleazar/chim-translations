@@ -8,7 +8,7 @@ if (!file) {
 }
 
 const map = JSON.parse(fs.readFileSync(file, 'utf8'));
-const format = /%(?:%|[-+ 0#]*\d*(?:\.\d+)?[diuoxXfFeEgGaAcCsSp])/g;
+const format = /%(?:%|[-+0#]*\d*(?:\.\d+)?[diuoxXfFeEgGaAcCsSp])/g;
 let bad = 0;
 
 for (const [en, es] of Object.entries(map)) {
