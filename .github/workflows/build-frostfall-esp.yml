@@ -1,0 +1,44 @@
+name: build-frostfall-esp
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout translation project
+        uses: actions/checkout@v4
+
+      - name: Checkout Frostfall source
+        uses: actions/checkout@v4
+        with:
+          repository: CageTV/Frostfall-2026
+          ref: v4.5.0
+          path: src
+
+      - name: Download Spriggit CLI
+        shell: pwsh
+        run: |
+          Invoke-WebRequest -Uri "https://github.com/Mutagen-Modding/Spriggit/releases/download/0.41.0/SpriggitCLI.zip" -OutFile spriggit.zip
+          Expand-Archive spriggit.zip -DestinationPath spriggit
+          $exe = Get-ChildItem spriggit -Recurse -Filter Spriggit.CLI.exe | Select-Object -First 1
+          Write-Host "Spriggit: $($exe.FullName)"
+
+      - name: Apply ESP translation
+        run: node scripts/apply-esp-es.mjs --source src/src/plugin/Frostfall --map translations/frostfall/esp-es.json
+
+      - name: Deserialize ESP
+        shell: pwsh
+        run: |
+          $exe = (Get-ChildItem spriggit -Recurse -Filter Spriggit.CLI.exe | Select-Object -First 1).FullName
+          New-Item -ItemType Directory -Force -Path out | Out-Null
+          & $exe deserialize --InputPath src/src/plugin/Frostfall --OutputPath out/Frostfall.esp --PackageName Spriggit.Yaml.Skyrim --PackageVersion 0.41.0
+          if (!(Test-Path out/Frostfall.esp)) { throw "Frostfall.esp was not produced" }
+          Get-Item out/Frostfall.esp | Select-Object FullName, Length
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: frostfall-esp
+          path: out/Frostfall.esp
