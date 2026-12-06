@@ -51,7 +51,7 @@ jobs:
 
       - name: Build
         working-directory: src
-        run: cmake --build --preset release
+        run: cmake --build build/release
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
