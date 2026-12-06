@@ -1,0 +1,1533 @@
+{
+  "_FrostLeather_Camp_Menu": {
+    "description": "Tienes tu saco de dormir y lo necesario para construir un refugio. Un campamento de cuero (4 ramas, 1 envoltura de lino, 2 piezas de cuero) protege mejor del frío que uno sencillo. ¿Acampas aquí?"
+  },
+  "_Frost_BoundCloakRemovedMsg": {
+    "description": "La capa vinculada se ha disipado."
+  },
+  "_Frost_Calm2Msg": {
+    "description": "No sientes ni el viento ni el frío, solo la quietud."
+  },
+  "_Frost_CalmMsg": {
+    "description": "Una extraña calma inunda este lugar."
+  },
+  "_Frost_CriticalError_Campfire": {
+    "description": ">-"
+  },
+  "_Frost_CriticalError_JSONReadWrite": {
+    "description": ">-"
+  },
+  "_Frost_CriticalError_SKSE": {
+    "description": ">-"
+  },
+  "_Frost_CriticalError_SkyUIInterfacePackage": {
+    "description": ">-"
+  },
+  "_Frost_CriticalError_SkyUIInterfacePackageOld": {
+    "description": ">-"
+  },
+  "_Frost_Error_WearableLanterns": {
+    "description": ">-"
+  },
+  "_Frost_ExposureCap_Warm": {
+    "description": "Parece que no consigues entrar en calor."
+  },
+  "_Frost_ExposureDeathMsg": {
+    "description": "Sucumbes a la exposición."
+  },
+  "_Frost_FirstStartup_1": {
+    "description": "Absorto en tus pensamientos, reflexionas sobre todo lo que la naturaleza te ha enseñado sobre ti mismo durante los últimos días. Recuerdas un libro que una vez perdiste y que estaba lleno de sabiduría sobre la supervivencia en campo abierto. Por capricho, abres tu mochila y te encuentras con el Guía del superviviente a Skyrim mirándote fijamente. ¿Siempre había estado ahí, o solo el hecho de pensar en él lo había hecho aparecer...? Apartas ese pensamiento mientras hojeas sus páginas y luego lo vuelves a guardar con cuidado, sabiendo que algunas cosas nunca se pierden del todo."
+  },
+  "_Frost_FirstStartup_2": {
+    "description": "Ya estás preparado para enfrentarte a un Skyrim más frío y hostil."
+  },
+  "_Frost_FirstStartup_3": {
+    "description": "Utiliza el MCM Frostfall para personalizar tu experiencia."
+  },
+  "_Frost_FirstStartup_3SE": {
+    "description": "Utiliza el hechizo «Opciones: Frostfall» para personalizar tu experiencia."
+  },
+  "_Frost_FrostbiteMessage_Body": {
+    "description": "Tu cuerpo padece congelación."
+  },
+  "_Frost_FrostbiteMessage_Feet": {
+    "description": "Tus pies sufren congelación."
+  },
+  "_Frost_FrostbiteMessage_Hands": {
+    "description": "Tus manos sufren congelación."
+  },
+  "_Frost_FrostbiteMessage_Head": {
+    "description": "Tu cabeza sufre congelación."
+  },
+  "_Frost_Help_Cold": {
+    "name": "Frío",
+    "description": ">-"
+  },
+  "_Frost_Help_ColdSE": {
+    "name": "Frío",
+    "description": ">-"
+  },
+  "_Frost_Help_Exposure": {
+    "name": "Exposición ha aumentado",
+    "description": ">-"
+  },
+  "_Frost_Help_Shelter": {
+    "name": "Wet",
+    "description": ">-"
+  },
+  "_Frost_Help_Warmth": {
+    "name": "Calor y Cobertura",
+    "description": ">-"
+  },
+  "_Frost_Help_Warmth2": {
+    "name": "Calor y Cobertura",
+    "description": ">-"
+  },
+  "_Frost_Help_Wet": {
+    "name": "Wet",
+    "description": ">-"
+  },
+  "_Frost_HypoState_0": {
+    "description": "Sientes calor."
+  },
+  "_Frost_HypoState_0_Min": {
+    "description": "Te sientes completamente caliente."
+  },
+  "_Frost_HypoState_1": {
+    "description": "Te sientes a gusto."
+  },
+  "_Frost_HypoState_2": {
+    "description": "Sientes frío."
+  },
+  "_Frost_HypoState_3": {
+    "description": "Tienes mucho frío."
+  },
+  "_Frost_HypoState_4": {
+    "description": "Te estás congelando."
+  },
+  "_Frost_HypoState_5": {
+    "description": "¡Te estás muriendo de frío!"
+  },
+  "_Frost_InspectEquipmentMsg_body": {
+    "description": ">-"
+  },
+  "_Frost_InspectEquipmentMsg_cloak": {
+    "description": ">-"
+  },
+  "_Frost_InspectEquipmentMsg_defaultall": {
+    "description": ">-"
+  },
+  "_Frost_InspectEquipmentMsg_defaultallconfirm": {
+    "description": "Se ha restablecido la protección predeterminada de todo el equipamiento del juego."
+  },
+  "_Frost_InspectEquipmentMsg_defaultsingle": {
+    "description": "¿Quieres restablecer la protección predeterminada de este tipo de equipamiento?"
+  },
+  "_Frost_InspectEquipmentMsg_defaultsingleconfirm": {
+    "description": "Se ha restablecido la protección predeterminada de este tipo de equipamiento."
+  },
+  "_Frost_InspectEquipmentMsg_defaultworn": {
+    "description": "¿Quieres restablecer la protección predeterminada de todo el equipo que llevas puesto actualmente?"
+  },
+  "_Frost_InspectEquipmentMsg_defaultwornconfirm": {
+    "description": "Se ha restablecido la protección predeterminada de todo el equipamiento que se lleva puesto actualmente."
+  },
+  "_Frost_InspectEquipmentMsg_feet": {
+    "description": ">-"
+  },
+  "_Frost_InspectEquipmentMsg_hands": {
+    "description": ">-"
+  },
+  "_Frost_InspectEquipmentMsg_head": {
+    "description": ">-"
+  },
+  "_Frost_InspectEquipmentMsg_inspectconfirm": {
+    "description": "Se ha modificado la protección de este tipo de equipamiento."
+  },
+  "_Frost_InspectEquipmentMsg_inspectcoverage_body": {
+    "description": ">-"
+  },
+  "_Frost_InspectEquipmentMsg_inspectcoverage_feet": {
+    "description": ">-"
+  },
+  "_Frost_InspectEquipmentMsg_inspectcoverage_hands": {
+    "description": ">-"
+  },
+  "_Frost_InspectEquipmentMsg_inspectcoverage_head": {
+    "description": ">-"
+  },
+  "_Frost_InspectEquipmentMsg_inspectextrascloak": {
+    "description": "¿Este equipo también incluye una capa?"
+  },
+  "_Frost_InspectEquipmentMsg_inspectextrascloakconfirm": {
+    "description": "Ahora configurarás la protección de la capa incluida."
+  },
+  "_Frost_InspectEquipmentMsg_inspectextrashead": {
+    "description": "¿Este equipo incluye también algún tipo de protección para la cabeza, como una capucha que forme parte del mismo?"
+  },
+  "_Frost_InspectEquipmentMsg_inspectextrasheadconfirm": {
+    "description": "Ahora configurarás la protección del casco incluido."
+  },
+  "_Frost_InspectEquipmentMsg_inspectwarmth_body": {
+    "description": ">-"
+  },
+  "_Frost_InspectEquipmentMsg_inspectwarmth_feet": {
+    "description": ">-"
+  },
+  "_Frost_InspectEquipmentMsg_inspectwarmth_hands": {
+    "description": ">-"
+  },
+  "_Frost_InspectEquipmentMsg_inspectwarmth_head": {
+    "description": ">-"
+  },
+  "_Frost_InspectEquipmentMsg_inspect_cloak": {
+    "description": ">-"
+  },
+  "_Frost_InspectEquipmentMsg_root": {
+    "description": ">-"
+  },
+  "_Frost_InspectEquipmentMsg_select": {
+    "description": "Selecciona una pieza del equipo que lleves puesto actualmente y que te gustaría modificar."
+  },
+  "_Frost_KindleWoodError": {
+    "description": "No dispones de los materiales necesarios para lanzar este hechizo."
+  },
+  "_Frost_legacyconfig_activate_disabled": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_activate_donedisabled": {
+    "description": "Frostfall se ha desactivado. Sal del menú para que el ajuste surta efecto."
+  },
+  "_Frost_legacyconfig_activate_doneenabled": {
+    "description": "Se ha activado Frostfall. Sal del menú para que el ajuste surta efecto."
+  },
+  "_Frost_legacyconfig_activate_enabled": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_activate_error": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_effects": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_effects2": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_effects3": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_enduranceskill": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_enduranceskillrespec": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_enduranceskillrestore": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_enduranceskillrestoredone": {
+    "description": "Puntos de habilidad restaurados correctamente."
+  },
+  "_Frost_legacyconfig_expcombat_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_expcombat_on": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_expdialogue_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_expdialogue_on": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_explethality_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_explethality_on": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_explethality_rescue": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_expmovement_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_expmovement_on": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_exposure": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_exposure2": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_exposurerate": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_expvampirism_immortal": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_expvampirism_mortal": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_expvampirism_supernatural": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_expwater_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_expwater_on": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_fasttravel_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_fasttravel_on": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_firsttime": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_fxfolloweranim_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_fxfolloweranim_on": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_fxforcefeedback_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_fxforcefeedback_on": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_fxfrost_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_fxfrost_on": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_fxISM_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_fxISM_on": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_fxplayeranim_auto": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_fxplayeranim_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_fxplayeranim_prompt": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_fxsound_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_fxsound_on": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_fxwet_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_fxwet_on": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_msgattributevalues_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_msgattributevalues_on": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_msgcondition_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_msgcondition_on": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_msgequipsummary_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_msgequipsummary_on": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_msgequipvalues_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_msgequipvalues_on": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_msgweather_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_msgweather_on": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_notifications": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_notifications2": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_options": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_options2": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_preset": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_presetapplied": {
+    "description": "La configuración preestablecida se ha aplicado correctamente y tus ajustes se han modificado."
+  },
+  "_Frost_legacyconfig_preset_hardcore": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_preset_immersive": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_preset_standard": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_root": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_travelwaiting": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_tutorials_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_tutorials_on": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_tutorials_resetconfirm": {
+    "description": "¿Restablecer todos los tutoriales?"
+  },
+  "_Frost_legacyconfig_tutorials_resetdone": {
+    "description": "Se han restablecido los tutoriales."
+  },
+  "_Frost_legacyconfig_waiting_off": {
+    "description": ">-"
+  },
+  "_Frost_legacyconfig_waiting_on": {
+    "description": ">-"
+  },
+  "_Frost_MakeshiftCamp_Menu": {
+    "description": "Tienes tu saco de dormir y suficientes ramas y ropa de cama para construir un refugio sencillo. ¿Acampamos aquí?"
+  },
+  "_Frost_PerkAdvancement": {
+    "description": "Aumento del progreso de la ventaja Resistencia"
+  },
+  "_Frost_PerkDesc_Adaptation": {
+    "description": ">-"
+  },
+  "_Frost_PerkDesc_FrostWarding": {
+    "description": ">-"
+  },
+  "_Frost_PerkDesc_GlacialSwimmer": {
+    "description": ">-"
+  },
+  "_Frost_PerkDesc_InnerFire": {
+    "description": ">-"
+  },
+  "_Frost_PerkDesc_WellInsulated": {
+    "description": ">-"
+  },
+  "_Frost_PerkDesc_Windbreaker": {
+    "description": ">-"
+  },
+  "_Frost_PerkEarned": {
+    "description": "Ventaja Resistencia disponible"
+  },
+  "_Frost_ProtArmor_Excellent_Excellent": {
+    "description": "Ofrece un excelente Calor (%.0f) y un excelente Cobertura (%.0f)."
+  },
+  "_Frost_ProtArmor_Excellent_Fair": {
+    "description": "Ofrece un excelente Calor (%.0f) y un Cobertura (%.0f) aceptable."
+  },
+  "_Frost_ProtArmor_Excellent_Good": {
+    "description": "Ofrece un excelente Calor (%.0f) y un buen Cobertura (%.0f)."
+  },
+  "_Frost_ProtArmor_Excellent_Max": {
+    "description": "Ofrece un excelente Calor (%.0f) y un Cobertura (%.0f) completo."
+  },
+  "_Frost_ProtArmor_Excellent_Poor": {
+    "description": "Ofrece un excelente Calor (%.0f) y un Cobertura (%.0f) deficiente."
+  },
+  "_Frost_ProtArmor_Fair_Excellent": {
+    "description": "Ofrece un Calor (%.0f) aceptable y un Cobertura (%.0f) excelente."
+  },
+  "_Frost_ProtArmor_Fair_Fair": {
+    "description": "Proporciona un Calor (%.0f) y un Cobertura (%.0f) correctos."
+  },
+  "_Frost_ProtArmor_Fair_Good": {
+    "description": "Ofrece un Calor (%.0f) aceptable y un buen Cobertura (%.0f)."
+  },
+  "_Frost_ProtArmor_Fair_Max": {
+    "description": "Ofrece Calor (%.0f) adecuado y Cobertura (%.0f) completo."
+  },
+  "_Frost_ProtArmor_Fair_Poor": {
+    "description": "Ofrece un resultado aceptable en Calor (%.0f) y deficiente en Cobertura (%.0f)."
+  },
+  "_Frost_ProtArmor_Good_Excellent": {
+    "description": "Ofrece un buen Calor (%.0f) y un excelente Cobertura (%.0f)."
+  },
+  "_Frost_ProtArmor_Good_Fair": {
+    "description": "Ofrece un buen Calor (%.0f) y un Cobertura (%.0f) aceptable."
+  },
+  "_Frost_ProtArmor_Good_Good": {
+    "description": "Ofrece un buen Calor (%.0f) y un buen Cobertura (%.0f)."
+  },
+  "_Frost_ProtArmor_Good_Max": {
+    "description": "Ofrece un buen Calor (%.0f) y un Cobertura (%.0f) completo."
+  },
+  "_Frost_ProtArmor_Good_Poor": {
+    "description": "Ofrece un buen Calor (%.0f) y un Cobertura (%.0f) deficiente."
+  },
+  "_Frost_ProtArmor_Max_Excellent": {
+    "description": "Ofrece un Calor (%.0f) completo y un excelente Cobertura (%.0f)."
+  },
+  "_Frost_ProtArmor_Max_Fair": {
+    "description": "Ofrece Calor (%.0f) completo y Cobertura (%.0f) adecuado."
+  },
+  "_Frost_ProtArmor_Max_Good": {
+    "description": "Ofrece compatibilidad completa con Calor (%.0f) y buena compatibilidad con Cobertura (%.0f)."
+  },
+  "_Frost_ProtArmor_Max_Max": {
+    "description": "Incluye Calor (%.0f) completo y Cobertura (%.0f) completo."
+  },
+  "_Frost_ProtArmor_Max_Poor": {
+    "description": "Ofrece compatibilidad completa con Calor (%.0f) y compatibilidad limitada con Cobertura (%.0f)."
+  },
+  "_Frost_ProtArmor_Poor_Excellent": {
+    "description": "Ofrece un Calor (%.0f) deficiente y un Cobertura (%.0f) excelente."
+  },
+  "_Frost_ProtArmor_Poor_Fair": {
+    "description": "Ofrece un Calor (%.0f) deficiente y un Cobertura (%.0f) aceptable."
+  },
+  "_Frost_ProtArmor_Poor_Good": {
+    "description": "Ofrece un Calor (%.0f) deficiente y un Cobertura (%.0f) adecuado."
+  },
+  "_Frost_ProtArmor_Poor_Max": {
+    "description": "Ofrece un Calor (%.0f) deficiente y un Cobertura (%.0f) completo."
+  },
+  "_Frost_ProtArmor_Poor_Poor": {
+    "description": "Ofrece un Calor (%.0f) deficiente y un Cobertura (%.0f) deficiente."
+  },
+  "_Frost_ProtectionTotalsMsg": {
+    "description": "Total Calor: %.0f, Total Cobertura: %.0f"
+  },
+  "_Frost_ReleaseNotes_3_3_1": {
+    "description": ">-"
+  },
+  "_Frost_ReleaseNotes_3_4": {
+    "description": ">-"
+  },
+  "_Frost_RescueMsg_A_1": {
+    "description": "Antes de sucumbir por completo a Exposición, un cazador cercano te descubre mientras te aventuras en busca de presas. Te despiertas y te encuentras en su campamento, con congelaciones, pero por lo demás ileso."
+  },
+  "_Frost_RescueMsg_A_2": {
+    "description": "Mientras das un paseo, un transeúnte descubre tu cuerpo temblando de frío. Sientes que te llevan a algún lugar cercano. Te despiertas en un entorno desconocido, con el calor de las llamas de una hoguera en la cara."
+  },
+  "_Frost_RescueMsg_D_1": {
+    "description": "La oscuridad te envuelve. Pasa el tiempo. Para tu sorpresa, no estás muerto. Tu compañero animal parece haberte arrastrado de la pierna hasta un campamento abandonado. Te palpas para comprobar si tienes alguna herida. Satisfecho, empiezas a levantarte lentamente."
+  },
+  "_Frost_RescueMsg_D_2": {
+    "description": "Tras desmayarte, el ruido que hace tu animal alerta a un transeúnte, que rápidamente te arrastra a un lugar seguro. Te despiertas sobresaltado y empiezas a frotarte las manos heladas."
+  },
+  "_Frost_RescueMsg_D_3": {
+    "description": "Mientras tu cuerpo cae hacia delante, los sonidos de tu animal llaman la atención de un cazador cercano. Te despiertas poco después junto a un fuego ardiente y con el olor a carne asada, con tu fiel compañero a tu lado."
+  },
+  "_Frost_RescueMsg_D_4": {
+    "description": "Tu animal te arrastra obedientemente de la pierna por un terreno accidentado hasta que un aldeano cercano se fija en ti. El sonido de los platos, las tazas y una chimenea crepitante te llena los oídos."
+  },
+  "_Frost_RescueMsg_Failsafe": {
+    "description": "Te despiertas y te encuentras en una taberna lejana. No sabes muy bien cómo has llegado hasta allí, pero, aun así, te alegras de estar vivo."
+  },
+  "_Frost_RescueMsg_F_1": {
+    "description": "Incapaz de seguir adelante, te desplomas sobre la fría tierra. Las horas pasan en segundos. De repente, te despiertas con las imágenes y los sonidos de una taberna, con tu compañero de pie a tu lado. Este esboza una amplia sonrisa mientras empiezas a levantarte."
+  },
+  "_Frost_RescueMsg_F_2": {
+    "description": "Al divisar el campamento de un cazador parpadeando en el horizonte, tu compañero empieza a empujarte para que sigas adelante. Al ver tu estado, un cazador os guía a ti y a tu compañero hasta el campamento. Te despiertas poco después, entumecido pero vivo."
+  },
+  "_Frost_RescueMsg_F_3": {
+    "description": "Tu compañero te lleva hasta un campamento abandonado cercano. Al empezar a levantarte, te preguntas qué destino habrá corrido el de quienes cuidaban de este campamento antes de que tú llegaras."
+  },
+  "_Frost_RescueMsg_F_4": {
+    "description": "Mientras te desmayas, sientes que tu compañero empieza a empujarte hacia delante. Un transeúnte se fija en ti y, junto con tu compañero, te lleva a un lugar seguro."
+  },
+  "_Frost_RescueMsg_F_5": {
+    "description": "Tu compañero no pierde tiempo en construir un Campfire con las ramas y los troncos caídos que hay cerca. Te despiertas a solo unos pies del lugar donde te desmayaste. Una expresión de alivio se dibuja en el rostro de tu compañero cuando empiezas a moverte."
+  },
+  "_Frost_StartingUpDoneMsg": {
+    "description": "(¡Hecho! Frostfall está activado.)"
+  },
+  "_Frost_StartingUpMsg": {
+    "description": "(Frostfall se está iniciando, por favor, espera.)"
+  },
+  "_Frost_StartStarsMsg": {
+    "description": "¿Empezar por Frostfall?"
+  },
+  "_Frost_StartUpPopulatingData": {
+    "description": "(Frostfall está generando los datos necesarios, por favor, espera...)"
+  },
+  "_Frost_StartUpPopulatingDataDone": {
+    "description": "(¡Hecho! Frostfall ha terminado de crear los datos necesarios.)"
+  },
+  "_Frost_StatusCnd_E1W1": {
+    "description": "Estás calentito. (Exposición: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E1W1_NoValue": {
+    "description": "Estás calentito."
+  },
+  "_Frost_StatusCnd_E1W2": {
+    "description": "Estás caliente y húmedo. (Exposición: %.0f%%, Mojado: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E1W2_NoValue": {
+    "description": "Estás caliente y sudado."
+  },
+  "_Frost_StatusCnd_E1W3": {
+    "description": "Tienes calor y estás mojado. (Exposición: %.0f%%, Mojado: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E1W3_NoValue": {
+    "description": "Estás caliente y mojado."
+  },
+  "_Frost_StatusCnd_E1W4": {
+    "description": "Tienes calor y estás empapado. (Exposición: %.0f%%, Mojado: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E1W4_NoValue": {
+    "description": "Estás caliente y empapado."
+  },
+  "_Frost_StatusCnd_E2W1": {
+    "description": "Te sientes cómodo. (Exposición: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E2W1_NoValue": {
+    "description": "Te sientes cómodo."
+  },
+  "_Frost_StatusCnd_E2W2": {
+    "description": "Te sientes cómodo y húmedo. (Exposición: %.0f%%, Mojado: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E2W2_NoValue": {
+    "description": "Te sientes cómodo y húmedo."
+  },
+  "_Frost_StatusCnd_E2W3": {
+    "description": "Te sientes cómodo y mojado. (Exposición: %.0f%%, Mojado: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E2W3_NoValue": {
+    "description": "Estás cómodo y mojado."
+  },
+  "_Frost_StatusCnd_E2W4": {
+    "description": "Estás cómodo y empapado. (Exposición: %.0f%%, Mojado: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E2W4_NoValue": {
+    "description": "Te sientes cómodo y empapado."
+  },
+  "_Frost_StatusCnd_E3W1": {
+    "description": "Tienes frío. (Exposición: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E3W1_NoValue": {
+    "description": "Tienes frío."
+  },
+  "_Frost_StatusCnd_E3W2": {
+    "description": "Tienes frío y estás mojado. (Exposición: %.0f%%, Mojado: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E3W2_NoValue": {
+    "description": "Tienes frío y estás mojado."
+  },
+  "_Frost_StatusCnd_E3W3": {
+    "description": "Tienes frío y estás mojado. (Exposición: %.0f%%, Mojado: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E3W3_NoValue": {
+    "description": "Tienes frío y estás mojado."
+  },
+  "_Frost_StatusCnd_E3W4": {
+    "description": "Tienes frío y estás empapado. (Exposición: %.0f%%, Mojado: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E3W4_NoValue": {
+    "description": "Tienes frío y estás empapado."
+  },
+  "_Frost_StatusCnd_E4W1": {
+    "description": "Tienes mucho frío. (Exposición: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E4W1_NoValue": {
+    "description": "Tienes mucho frío."
+  },
+  "_Frost_StatusCnd_E4W2": {
+    "description": "Tienes mucho frío y estás muy mojado. (Exposición: %.0f%%, Mojado: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E4W2_NoValue": {
+    "description": "Tienes mucho frío y estás empapado."
+  },
+  "_Frost_StatusCnd_E4W3": {
+    "description": "Tienes mucho frío y estás empapado. (Exposición: %.0f%%, Empapado: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E4W3_NoValue": {
+    "description": "Tienes mucho frío y estás empapado."
+  },
+  "_Frost_StatusCnd_E4W4": {
+    "description": "Tienes mucho frío y estás empapado. (Exposición: %.0f%%, Mojado: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E4W4_NoValue": {
+    "description": "Tienes mucho frío y estás empapado."
+  },
+  "_Frost_StatusCnd_E5W1": {
+    "description": "Te estás congelando. (Exposición: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E5W1_NoValue": {
+    "description": "Te estás congelando."
+  },
+  "_Frost_StatusCnd_E5W2": {
+    "description": "Tienes frío y estás mojado. (Exposición: %.0f%%, Mojado: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E5W2_NoValue": {
+    "description": "Estás helado y mojado."
+  },
+  "_Frost_StatusCnd_E5W3": {
+    "description": "Estás helado y mojado. (Exposición: %.0f%%, Mojado: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E5W3_NoValue": {
+    "description": "Estás helado y mojado."
+  },
+  "_Frost_StatusCnd_E5W4": {
+    "description": "Estás helado y empapado. (Exposición: %.0f%%, Mojado: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E5W4_NoValue": {
+    "description": "Estás helado y empapado."
+  },
+  "_Frost_StatusCnd_E6W1": {
+    "description": "Te estás muriendo de frío. (Exposición: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E6W1_NoValue": {
+    "description": "Te estás muriendo de frío."
+  },
+  "_Frost_StatusCnd_E6W2": {
+    "description": "Te estás muriendo de frío y estás empapado. (Exposición: %.0f%%, Mojado: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E6W2_NoValue": {
+    "description": "Te estás muriendo de frío y estás empapado."
+  },
+  "_Frost_StatusCnd_E6W3": {
+    "description": "Te estás muriendo de frío y estás mojado. (Exposición: %.0f%%, Mojado: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E6W3_NoValue": {
+    "description": "Te estás muriendo de frío y estás empapado."
+  },
+  "_Frost_StatusCnd_E6W4": {
+    "description": "Te estás muriendo de frío y estás empapado. (Exposición: %.0f%%, Mojado: %.0f%%)"
+  },
+  "_Frost_StatusCnd_E6W4_NoValue": {
+    "description": "Te estás muriendo de frío y estás empapado."
+  },
+  "_frost_StatusTemp_Colder_FireLevel1": {
+    "description": "Sin refugio, el calor parece lejano. Cada vez hace más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_FireLevel1_NoValue": {
+    "description": "Sin refugio, el calor parece lejano. Cada vez hace más frío."
+  },
+  "_frost_StatusTemp_Colder_FireLevel2": {
+    "description": "Sin refugio, el calor parece lejano. Cada vez hace más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_FireLevel2_NoValue": {
+    "description": "Sin refugio, el calor parece lejano. Cada vez hace más frío."
+  },
+  "_frost_StatusTemp_Colder_FireLevel3": {
+    "description": "Sin refugio, el calor parece lejano. Cada vez hace más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_FireLevel3_NoValue": {
+    "description": "Sin refugio, el calor parece lejano. Cada vez hace más frío."
+  },
+  "_frost_StatusTemp_Colder_FireShelterLevel1": {
+    "description": "Tiemblas junto a la tenue luz del fuego. Cada vez hace más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_FireShelterLevel1_NoValue": {
+    "description": "Tiemblas junto a la tenue luz del fuego. Cada vez tienes más frío."
+  },
+  "_frost_StatusTemp_Colder_FireShelterLevel2": {
+    "description": "El frío disminuye el Calor de la llama. Cada vez hace más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_FireShelterLevel2_NoValue": {
+    "description": "El frío atenúa el Calor de la llama. Cada vez tienes más frío."
+  },
+  "_frost_StatusTemp_Colder_FireShelterLevel3": {
+    "description": "El aire gélido atraviesa el calor. Cada vez hace más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_FireShelterLevel3_NoValue": {
+    "description": "El aire gélido atraviesa el calor. Cada vez tienes más frío."
+  },
+  "_frost_StatusTemp_Colder_Indoors": {
+    "description": "No puedes percibir el tiempo que hace fuera. Cada vez tienes más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_Indoors_NoValue": {
+    "description": "No puedes percibir el tiempo que hace fuera. Cada vez tienes más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_Level1": {
+    "description": "El aire es gélido y letal. Cada vez tienes más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_Level10": {
+    "description": "El sol brilla con intensidad. Empiezas a tener más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_Level10_NoValue": {
+    "description": "El sol brilla con intensidad. Cada vez tienes más frío."
+  },
+  "_frost_StatusTemp_Colder_Level1_NoValue": {
+    "description": "El aire es gélido y letal. Cada vez tienes más frío."
+  },
+  "_frost_StatusTemp_Colder_Level2": {
+    "description": "El aire es gélido. Cada vez tienes más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_Level2_NoValue": {
+    "description": "El aire es gélido. Cada vez tienes más frío."
+  },
+  "_frost_StatusTemp_Colder_Level3": {
+    "description": "El aire es gélido. Cada vez tienes más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_Level3_NoValue": {
+    "description": "El aire es gélido. Cada vez tienes más frío."
+  },
+  "_frost_StatusTemp_Colder_Level4": {
+    "description": "El aire está frío. Cada vez tienes más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_Level4_NoValue": {
+    "description": "El aire está frío. Cada vez tienes más frío."
+  },
+  "_frost_StatusTemp_Colder_Level5": {
+    "description": "El aire es frío. Cada vez tienes más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_Level5_NoValue": {
+    "description": "El aire es frío. Cada vez tienes más frío."
+  },
+  "_frost_StatusTemp_Colder_Level6": {
+    "description": "El aire es fresco. Cada vez tienes más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_Level6_NoValue": {
+    "description": "El aire es fresco. Cada vez tienes más frío."
+  },
+  "_frost_StatusTemp_Colder_Level7": {
+    "description": "El aire es templado. Empiezas a tener más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_Level7_NoValue": {
+    "description": "El aire es templado. Empiezas a tener más frío."
+  },
+  "_frost_StatusTemp_Colder_Level8": {
+    "description": "El aire es agradable. Empiezas a tener más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_Level8_NoValue": {
+    "description": "El aire es agradable. Empiezas a tener más frío."
+  },
+  "_frost_StatusTemp_Colder_Level9": {
+    "description": "El aire está cálido. Cada vez tienes más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_Level9_NoValue": {
+    "description": "El aire está cálido. Tienes cada vez más frío."
+  },
+  "_frost_StatusTemp_Colder_Oblivion": {
+    "description": "Este plano de Oblivion es cálido. Cada vez tienes más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_Oblivion_NoValue": {
+    "description": "Este plano de Oblivion es cálido. Cada vez tienes más frío."
+  },
+  "_frost_StatusTemp_Colder_Shelter": {
+    "description": "El refugio protege del viento, pero el aire está frío. Cada vez hace más frío. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Colder_Shelter_NoValue": {
+    "description": "El refugio protege del viento, pero el aire está frío. Cada vez hace más frío."
+  },
+  "_frost_StatusTemp_Steady_FireLevel1": {
+    "description": "El calor es leve, pero constante."
+  },
+  "_frost_StatusTemp_Steady_FireLevel2": {
+    "description": "El fuego es relajante."
+  },
+  "_frost_StatusTemp_Steady_FireLevel3": {
+    "description": "Las llamas te levantan el ánimo."
+  },
+  "_frost_StatusTemp_Steady_FireShelter_Chilly": {
+    "description": "El fuego y el refugio evitan que te enfríes más."
+  },
+  "_frost_StatusTemp_Steady_FireShelter_Warm": {
+    "description": "Tu refugio está calentito junto al fuego."
+  },
+  "_frost_StatusTemp_Steady_Fire_Chilly": {
+    "description": "El fuego evita que te enfríes más."
+  },
+  "_frost_StatusTemp_Steady_Indoors": {
+    "description": "No puedes percibir el tiempo que hace fuera."
+  },
+  "_frost_StatusTemp_Steady_Level1": {
+    "description": "El aire es gélido y letal."
+  },
+  "_frost_StatusTemp_Steady_Level10": {
+    "description": "El sol brilla con intensidad."
+  },
+  "_frost_StatusTemp_Steady_Level2": {
+    "description": "El aire es gélido."
+  },
+  "_frost_StatusTemp_Steady_Level3": {
+    "description": "El aire es gélido."
+  },
+  "_frost_StatusTemp_Steady_Level4": {
+    "description": "El aire es frío."
+  },
+  "_frost_StatusTemp_Steady_Level5": {
+    "description": "El aire es frío."
+  },
+  "_frost_StatusTemp_Steady_Level6": {
+    "description": "El aire es fresco."
+  },
+  "_frost_StatusTemp_Steady_Level7": {
+    "description": "El aire es templado."
+  },
+  "_frost_StatusTemp_Steady_Level8": {
+    "description": "El aire es agradable."
+  },
+  "_frost_StatusTemp_Steady_Level9": {
+    "description": "El aire es cálido."
+  },
+  "_frost_StatusTemp_Steady_Oblivion": {
+    "description": "Este plano de Oblivion es cálido."
+  },
+  "_frost_StatusTemp_Steady_Shelter_Chilly": {
+    "description": "Tu refugio evita que te enfríes más."
+  },
+  "_frost_StatusTemp_Steady_Shelter_Warm": {
+    "description": "El refugio protege del viento."
+  },
+  "_frost_StatusTemp_Warmer_FireLevel1": {
+    "description": "El calor es leve pero constante. Cada vez hace más calor. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_FireLevel1_NoValue": {
+    "description": "El calor es leve pero constante. Te estás calentando."
+  },
+  "_frost_StatusTemp_Warmer_FireLevel2": {
+    "description": "El fuego es relajante. Empiezo a entrar en calor. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_FireLevel2_NoValue": {
+    "description": "El fuego es relajante. Empiezas a entrar en calor."
+  },
+  "_frost_StatusTemp_Warmer_FireLevel3": {
+    "description": "Las llamas te animan. Empiezas a entrar en calor. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_FireLevel3_NoValue": {
+    "description": "Las llamas te animan. Cada vez tienes más calor."
+  },
+  "_frost_StatusTemp_Warmer_FireShelterLevel1": {
+    "description": "Tu refugio retiene el débil calor. Empiezas a entrar en calor. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_FireShelterLevel1_NoValue": {
+    "description": "Tu refugio retiene el débil calor. Empiezas a entrar en calor."
+  },
+  "_frost_StatusTemp_Warmer_FireShelterLevel2": {
+    "description": "Tu refugio está calentito junto al fuego. Cada vez hace más calor. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_FireShelterLevel2_NoValue": {
+    "description": "Tu refugio está calentito junto al fuego. Empiezas a entrar en calor."
+  },
+  "_frost_StatusTemp_Warmer_FireShelterLevel3": {
+    "description": "Tu refugio está lleno de Calor. Cada vez más cerca. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_FireShelterLevel3_NoValue": {
+    "description": "Tu refugio está lleno de Calor. Te estás acercando."
+  },
+  "_frost_StatusTemp_Warmer_Indoors": {
+    "description": "No puedes percibir el tiempo que hace fuera. Empieza a hacer más calor. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_Indoors_NoValue": {
+    "description": "No puedes percibir el tiempo que hace fuera. Empieza a hacer más calor."
+  },
+  "_frost_StatusTemp_Warmer_Level1": {
+    "description": "El aire es gélido y letal. Te estás acercando. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_Level10": {
+    "description": "El sol brilla con intensidad. Empiezas a entrar en calor. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_Level10_NoValue": {
+    "description": "El sol brilla con intensidad. Empiezas a entrar en calor."
+  },
+  "_frost_StatusTemp_Warmer_Level1_NoValue": {
+    "description": "El aire es gélido y letal. Te estás acercando."
+  },
+  "_frost_StatusTemp_Warmer_Level2": {
+    "description": "El aire es gélido. Te estás calentando. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_Level2_NoValue": {
+    "description": "El aire es gélido. Te estás calentando."
+  },
+  "_frost_StatusTemp_Warmer_Level3": {
+    "description": "El aire es gélido. Empiezas a entrar en calor. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_Level3_NoValue": {
+    "description": "El aire es gélido. Te estás calentando."
+  },
+  "_frost_StatusTemp_Warmer_Level4": {
+    "description": "El aire está frío. Te estás calentando. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_Level4_NoValue": {
+    "description": "El aire está frío. Te estás calentando."
+  },
+  "_frost_StatusTemp_Warmer_Level5": {
+    "description": "El aire es frío. Te estás calentando. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_Level5_NoValue": {
+    "description": "El aire es frío. Te estás calentando."
+  },
+  "_frost_StatusTemp_Warmer_Level6": {
+    "description": "El aire es fresco. Te estás calentando. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_Level6_NoValue": {
+    "description": "El aire es fresco. Te estás calentando."
+  },
+  "_frost_StatusTemp_Warmer_Level7": {
+    "description": "El aire es templado. Empiezas a entrar en calor. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_Level7_NoValue": {
+    "description": "El aire es templado. Empiezas a entrar en calor."
+  },
+  "_frost_StatusTemp_Warmer_Level8": {
+    "description": "El aire es agradable. Empiezas a entrar en calor. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_Level8_NoValue": {
+    "description": "El aire es agradable. Empiezas a entrar en calor."
+  },
+  "_frost_StatusTemp_Warmer_Level9": {
+    "description": "El aire está cálido. Te estás acercando. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_Level9_NoValue": {
+    "description": "El aire está cálido. Te estás acercando."
+  },
+  "_frost_StatusTemp_Warmer_Oblivion": {
+    "description": "Este plano de Oblivion es cálido. Te estás acercando. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_Oblivion_NoValue": {
+    "description": "Este plano de Oblivion es cálido. Te estás acercando."
+  },
+  "_frost_StatusTemp_Warmer_Shelter": {
+    "description": "El refugio protege del viento. Empieza a hacer más calor. (Máx.: %.0f%%)"
+  },
+  "_frost_StatusTemp_Warmer_Shelter_NoValue": {
+    "description": "El refugio protege del viento. Empieza a hacer más calor."
+  },
+  "_Frost_TransmuteWoodFailureMSG": {
+    "description": "No tienes madera que se pueda transmutar."
+  },
+  "_Frost_VaporBlastError_Dry": {
+    "description": "Debes estar mojado para lanzar este hechizo."
+  },
+  "_Frost_VaporBlastError_Swimming": {
+    "description": "No puedes lanzar este hechizo mientras nadas."
+  },
+  "_Frost_WarmUpMessage": {
+    "description": "Empiezas a entrar en calor."
+  },
+  "_Frost_WaterTemp0Msg": {
+    "description": "Esta agua está fresca y es refrescante."
+  },
+  "_Frost_WaterTemp1Msg": {
+    "description": "Esta agua está fría."
+  },
+  "_Frost_WaterTemp2Msg": {
+    "description": "Esta agua está extremadamente fría."
+  },
+  "_Frost_WaterTemp3aMsg": {
+    "description": "Empiezas a notar entumecimiento en las extremidades."
+  },
+  "_Frost_WaterTemp3bMsg": {
+    "description": "Sientes que tu conciencia se desvanece."
+  },
+  "_Frost_WaterTemp3cMsg": {
+    "description": "La oscuridad envuelve tu mente."
+  },
+  "_Frost_WaterTemp3Msg": {
+    "description": "¡Esta agua está helada!"
+  },
+  "_Frost_WearOffExp_Alcohol": {
+    "description": "El efecto de Calor de tu bebida se ha desvanecido."
+  },
+  "_Frost_WearOffExp_Spell": {
+    "description": "El efecto Calor de tu hechizo ha desaparecido."
+  },
+  "_Frost_WeatherTempLevelIndoors": {
+    "description": "No puedes percibir el tiempo que hace fuera."
+  },
+  "_Frost_WeatherTempLevelOblivion": {
+    "description": "Este plano de Oblivion es cálido."
+  },
+  "_Frost_WeatherTransMsg_BlizzardToClear": {
+    "description": "La tormenta de nieve empieza a amainar."
+  },
+  "_Frost_WeatherTransMsg_ClearToFog1": {
+    "description": "Una niebla se extiende en silencio."
+  },
+  "_Frost_WeatherTransMsg_ClearToFog2": {
+    "description": "Una bruma envuelve los pinos de los alrededores."
+  },
+  "_Frost_WeatherTransMsg_ClearToFog3": {
+    "description": "El vapor caliente empieza a flotar en el aire."
+  },
+  "_Frost_WeatherTransMsg_ClearToFog4": {
+    "description": "Una niebla envuelve el bosque."
+  },
+  "_Frost_WeatherTransMsg_ClearToFog5": {
+    "description": "Una espesa niebla desciende por el valle de la Cuenca."
+  },
+  "_Frost_WeatherTransMsg_ClearToFog6": {
+    "description": "Una niebla gélida se extiende por las marismas."
+  },
+  "_Frost_WeatherTransMsg_ClearToFog7": {
+    "description": "Una bruma helada se adentra lentamente desde el Mar de los Fantasmas."
+  },
+  "_Frost_WeatherTransMsg_ClearToRain": {
+    "description": "Cielos grises se ciernen sobre el horizonte."
+  },
+  "_Frost_WeatherTransMsg_ClearToSnow": {
+    "description": "Empieza a caer una ligera nevada."
+  },
+  "_Frost_WeatherTransMsg_ClearToSnowMountain": {
+    "description": "Un vendaval aúlla a través del puerto de montaña."
+  },
+  "_Frost_WeatherTransMsg_ClearToSnowSevere": {
+    "description": "Se acerca una furiosa tormenta de nieve."
+  },
+  "_Frost_WeatherTransMsg_ClearToStorm": {
+    "description": "Nubes oscuras y truenos amenazan el camino que tenemos por delante."
+  },
+  "_Frost_WeatherTransMsg_FogToRain": {
+    "description": "Se oye el sonido de la lluvia cerca."
+  },
+  "_Frost_WeatherTransMsg_FogToStorm": {
+    "description": "La niebla se oscurece a medida que se acerca una tormenta."
+  },
+  "_Frost_WeatherTransMsg_RainToClear": {
+    "description": "Las nubes se disipan a medida que la lluvia amaina."
+  },
+  "_Frost_WeatherTransMsg_RainToFog": {
+    "description": "El suelo empieza a echar vapor al pasar la lluvia."
+  },
+  "_Frost_WeatherTransMsg_RainToSnow": {
+    "description": "Empiezan a formarse copos de nieve en la lluvia helada."
+  },
+  "_Frost_WeatherTransMsg_RainToSnowSevere": {
+    "description": "La lluvia se convierte en ventisca y viento."
+  },
+  "_Frost_WeatherTransMsg_SnowToClear": {
+    "description": "El cielo se despeja mientras la nieve empieza a asentarse."
+  },
+  "_Frost_WeatherTransMsg_SnowToRain": {
+    "description": "La nieve se convierte en lluvia a medida que el aire se calienta."
+  },
+  "_Frost_WeatherTransMsg_StormToClear": {
+    "description": "La tormenta empieza a amainar."
+  },
+  "_Frost_WetStateMsg_Dry": {
+    "description": "Estás completamente seco."
+  },
+  "_Frost_WetStateMsg_LeakingWater": {
+    "description": "El agua gotea lentamente desde arriba. Sigues estando húmedo."
+  },
+  "_Frost_WetStateMsg_Wet1": {
+    "description": "Estás mojado."
+  },
+  "_Frost_WetStateMsg_Wet2": {
+    "description": "Estás mojado."
+  },
+  "_Frost_WetStateMsg_Wet3": {
+    "description": "Estás empapado."
+  },
+  "_Frost_BeastEffect": {
+    "name": "Fortify Calor",
+    "description": "Tu naturaleza bestial mejora tu índice Calor en <500> puntos."
+  },
+  "_Frost_BoundCloakFX": {
+    "name": "Efecto de llama de la Capa Encantada"
+  },
+  "_Frost_CloakState_Spell_BoundGreater": {
+    "name": "Fortificar Calor y Cobertura",
+    "description": "Crea una capa mágica de gran calidad durante <dur> segundos."
+  },
+  "_Frost_CloakState_Spell_BoundLesser": {
+    "name": "Fortificar Calor y Cobertura",
+    "description": "Crea una capa mágica durante <dur> segundos."
+  },
+  "_Frost_ColdWater_Effect0": {
+    "name": "Agua fría"
+  },
+  "_Frost_ColdWater_Effect1": {
+    "name": "Agua fría"
+  },
+  "_Frost_ColdWater_Effect2": {
+    "name": "Agua fría"
+  },
+  "_Frost_ColdWater_Effect3": {
+    "name": "Agua fría"
+  },
+  "_Frost_ColdWater_Effect3_NoStamina": {
+    "name": "Agua fría"
+  },
+  "_Frost_ColdWater_Effect4_Death": {
+    "name": "Agua fría"
+  },
+  "_Frost_ConjureShelterEffect_Greater": {
+    "name": "Conjurar refugio, mayor",
+    "description": "Crea un campo mágico con provisiones abundantes que repele el frío y la lluvia durante <24> horas."
+  },
+  "_Frost_ConjureShelterEffect_GreaterScroll": {
+    "name": "Conjurar refugio, mayor",
+    "description": "Crea un campo mágico con provisiones abundantes que repele el frío y la lluvia durante <24> horas."
+  },
+  "_Frost_ConjureShelterEffect_Lesser": {
+    "name": "Conjurar refugio, menor",
+    "description": "Crea un campo mágico con provisiones básicas que repele el frío y la lluvia durante <24> horas."
+  },
+  "_Frost_ConjureShelterEffect_LesserScroll": {
+    "name": "Conjurar refugio, menor",
+    "description": "Crea un campo mágico con provisiones básicas que repele el frío y la lluvia durante <24> horas."
+  },
+  "_Frost_DrinkEffect1": {
+    "name": "Reducir Exposición",
+    "description": "Tu bebida reduce Exposición en <10> durante <3> minutos. Obtendrás <15> Exposición cuando el efecto desaparezca."
+  },
+  "_Frost_DrinkEffect2": {
+    "name": "Reducir Exposición",
+    "description": "Tu bebida reduce Exposición en <15> durante <3> minutos. Obtendrás <20> Exposición cuando el efecto desaparezca."
+  },
+  "_Frost_DrinkEffect3": {
+    "name": "Reducir Exposición",
+    "description": "Tu bebida reduce Exposición en <20> durante <3> minutos. Obtendrás <25> Exposición cuando el efecto desaparezca."
+  },
+  "_Frost_ExposureArmorFFSelf_1": {
+    "name": "Fortify Calor",
+    "description": "Mejora la puntuación Calor del lanzador en <10> puntos durante <dur> segundos."
+  },
+  "_Frost_ExposureArmorFFSelf_2": {
+    "name": "Fortify Calor",
+    "description": "Mejora la puntuación Calor del lanzador en <20> puntos durante <dur> segundos."
+  },
+  "_Frost_ExposureArmorFFSelf_3": {
+    "name": "Fortify Calor",
+    "description": "Mejora la puntuación Calor del lanzador en <30> puntos durante <dur> segundos."
+  },
+  "_Frost_FoodBuff": {
+    "name": "Fortify Calor",
+    "description": "Tu comida mejora tu índice Calor en <25> puntos."
+  },
+  "_Frost_FrostbiteBodyEffect": {
+    "name": "Congelación (Cuerpo)",
+    "description": "<-25>% Regeneración de salud, magicka y resistencia."
+  },
+  "_Frost_FrostbiteFeetEffect": {
+    "name": "Congelación (pies)",
+    "description": "<-10> Sigilo; <-20>% velocidad de movimiento."
+  },
+  "_Frost_FrostbiteHandsEffect": {
+    "name": "Congelación (Hands)",
+    "description": "<-10> Tiro con arco, Bloqueo, Armas de una mano y Armas de dos manos; <-30> Carterismo y Apertura de cerraduras."
+  },
+  "_Frost_FrostbiteHeadEffect": {
+    "name": "Congelación (Jefe)",
+    "description": "<-10> Habla, Alteración, Restauración, Conjuración, Destrucción e Ilusión."
+  },
+  "_Frost_Frostbite_MovementPenalty": {
+    "name": "Congelación: Movimiento reducido"
+  },
+  "_Frost_Frostbite_SneakPenalty": {
+    "name": "Congelación: Se ha reducido la habilidad «Sigilo»"
+  },
+  "_Frost_FrostResistBonusEffect": {
+    "name": "Fortify Calor",
+    "description": "Tu resistencia a la escarcha mejora tu Calor en <mag> puntos."
+  },
+  "_Frost_HandWarmingEffect": {
+    "name": "Calentar las manos"
+  },
+  "_Frost_Hypothermia_Alteration": {
+    "name": "Exposición: Alteración reducida"
+  },
+  "_Frost_Hypothermia_AlterationFrostbite": {
+    "name": "Congelación: Alteración reducida"
+  },
+  "_Frost_Hypothermia_Archery": {
+    "name": "Exposición: Reducción de la puntería con el arco"
+  },
+  "_Frost_Hypothermia_ArcheryFrostbite": {
+    "name": "Congelación: Reducción de la puntería con el arco"
+  },
+  "_Frost_Hypothermia_Block": {
+    "name": "Exposición: Bloqueo reducido"
+  },
+  "_Frost_Hypothermia_BlockFrostbite": {
+    "name": "Congelación: Bloqueo reducido"
+  },
+  "_Frost_Hypothermia_Conjuration": {
+    "name": "Exposición: Conjuración reducida"
+  },
+  "_Frost_Hypothermia_ConjurationFrostbite": {
+    "name": "Congelación: Conjuración reducida"
+  },
+  "_Frost_Hypothermia_Destruction": {
+    "name": "Exposición: Destrucción reducida"
+  },
+  "_Frost_Hypothermia_DestructionFrostbite": {
+    "name": "Congelación: Destrucción reducida"
+  },
+  "_Frost_Hypothermia_Effect_Comfortable": {
+    "name": "Exposición: Cómodo"
+  },
+  "_Frost_Hypothermia_HealRateMult": {
+    "name": "Exposición: Regeneración de salud reducida"
+  },
+  "_Frost_Hypothermia_HealRateMultFrostbite": {
+    "name": "Congelación: Regeneración de salud reducida"
+  },
+  "_Frost_Hypothermia_Illusion": {
+    "name": "Exposición: Ilusión reducida"
+  },
+  "_Frost_Hypothermia_IllusionFrostbite": {
+    "name": "Congelación: Ilusión reducida"
+  },
+  "_Frost_Hypothermia_Lockpicking": {
+    "name": "Exposición: Se ha reducido la habilidad de forzar cerraduras"
+  },
+  "_Frost_Hypothermia_LockpickingFrostbite": {
+    "name": "Congelación: Se ha reducido la habilidad de forzar cerraduras"
+  },
+  "_Frost_Hypothermia_MagickaRateMult": {
+    "name": "Exposición: Regeneración de Magicka reducida"
+  },
+  "_Frost_Hypothermia_MagickaRateMultFrostbite": {
+    "name": "Congelación: Regeneración de Magicka reducida"
+  },
+  "_Frost_Hypothermia_OneHanded": {
+    "name": "Exposición: Reducción de armas de una mano"
+  },
+  "_Frost_Hypothermia_OneHandedFrostbite": {
+    "name": "Congelación: Reducción de armas de una mano"
+  },
+  "_Frost_Hypothermia_Pickpocket": {
+    "name": "Exposición: Se ha reducido la habilidad de «Carterista»"
+  },
+  "_Frost_Hypothermia_PickpocketFrostbite": {
+    "name": "Congelación: Se ha reducido la habilidad de «Carterista»"
+  },
+  "_Frost_Hypothermia_Restoration": {
+    "name": "Exposición: Restablecimiento reducido"
+  },
+  "_Frost_Hypothermia_RestorationFrostbite": {
+    "name": "Congelación: Restablecimiento reducido"
+  },
+  "_Frost_Hypothermia_Sneak": {
+    "name": "Exposición: Se ha reducido la habilidad «Sigilo»"
+  },
+  "_Frost_Hypothermia_SneakFrostbite": {
+    "name": "Congelación: Se ha reducido la habilidad «Sigilo»"
+  },
+  "_Frost_Hypothermia_Speech": {
+    "name": "Exposición: Diálogo reducido"
+  },
+  "_Frost_Hypothermia_SpeechFrostbite": {
+    "name": "Congelación: Diálogo reducido"
+  },
+  "_Frost_Hypothermia_StaminaRateMultFrostbite": {
+    "name": "Congelación: Regeneración de resistencia reducida"
+  },
+  "_Frost_Hypothermia_StaminaRateMult_2": {
+    "name": "Exposición: Frío",
+    "description": "Puntuación: 2."
+  },
+  "_Frost_Hypothermia_StaminaRateMult_3": {
+    "name": "Exposición: Mucho frío",
+    "description": "Puntuación: 3."
+  },
+  "_Frost_Hypothermia_StaminaRateMult_4": {
+    "name": "Exposición: Congelación",
+    "description": "Puntuación: 4."
+  },
+  "_Frost_Hypothermia_StaminaRateMult_4_NoFrost": {
+    "name": "Exposición: Congelación",
+    "description": "Puntuación: 4."
+  },
+  "_Frost_Hypothermia_StaminaRateMult_5": {
+    "name": "Exposición: Morir de frío",
+    "description": "Puntuación: 5."
+  },
+  "_Frost_Hypothermia_StaminaRateMult_5_NoFrost": {
+    "name": "Exposición: Morir de frío",
+    "description": "Puntuación: 5."
+  },
+  "_Frost_Hypothermia_TwoHanded": {
+    "name": "Exposición: Reducción de armas a dos manos"
+  },
+  "_Frost_Hypothermia_TwoHandedFrostbite": {
+    "name": "Congelación: Reducción de armas a dos manos"
+  },
+  "_Frost_Hypothermia_WarmHealth": {
+    "name": "Exposición: Aumento de la salud"
+  },
+  "_Frost_Hypothermia_WarmMagicka": {
+    "name": "Exposición: Aumento de Magicka"
+  },
+  "_Frost_Hypothermia_WarmStamina": {
+    "name": "Exposición: Cálido"
+  },
+  "_Frost_ImmuneEffect": {
+    "name": "Exposición Inmunidad",
+    "description": "Tu raza te hace completamente inmune a Exposición."
+  },
+  "_Frost_InnerFire_Effect": {
+    "name": "Fuego interior"
+  },
+  "_Frost_InspectEquipment_Effect": {
+    "name": "Comprobar estado y equipo equipado"
+  },
+  "_Frost_KindleEffect": {
+    "name": "Kindle",
+    "description": "Consume una leña del lanzador para restaurar <20> puntos de Exposición."
+  },
+  "_Frost_KindleEffectScroll": {
+    "name": "Kindle",
+    "description": "Consume una leña del lanzador para restaurar <20> puntos de Exposición."
+  },
+  "_Frost_LegacyConfig_Effect": {
+    "name": "Frostfall Config",
+    "description": "Configurar Frostfall."
+  },
+  "_Frost_MovementPenalty": {
+    "name": "Exposición: Movimiento reducido"
+  },
+  "_Frost_MovementPenalty2": {
+    "name": "Exposición: Reducción grave de la movilidad"
+  },
+  "_Frost_NoWait": {
+    "name": "Esperando desactivado"
+  },
+  "_Frost_NoWaitWerewolfFix": {
+    "name": "Esperando desactivado"
+  },
+  "_Frost_PerkArmorFFSelf30": {
+    "name": "Bonificación de la habilidad «Armadura 30»"
+  },
+  "_Frost_PerkArmorFFSelf50": {
+    "name": "Bonificación de la habilidad «Armadura 50»"
+  },
+  "_Frost_PerkArmorFFSelf70": {
+    "name": "Bonificación de la habilidad «Armadura 70»"
+  },
+  "_Frost_RegionDetect1_PineForest": {
+    "name": "Detección de región: Bosque de pinos"
+  },
+  "_Frost_RegionDetect2_VolcanicTundra": {
+    "name": "Detección de región: Tundra volcánica"
+  },
+  "_Frost_RegionDetect3_FallForest": {
+    "name": "Detección de región: Bosque de otoño"
+  },
+  "_Frost_RegionDetect4_Reach": {
+    "name": "Detección de región: la Cuenca"
+  },
+  "_Frost_RegionDetect5_Tundra": {
+    "name": "Detección de región: Tundra"
+  },
+  "_Frost_RegionDetect6_TundraMarsh": {
+    "name": "Detección de región: Tundra Marsh"
+  },
+  "_Frost_RegionDetect7_Coast": {
+    "name": "Detección de región: Costa"
+  },
+  "_Frost_RegionDetect8_Snow": {
+    "name": "Detección de región: Nieve"
+  },
+  "_Frost_ShelterDetectEffectFar": {
+    "name": "Efecto «Detección de refugio a distancia»"
+  },
+  "_Frost_ShelterDetectEffectNear": {
+    "name": "Efecto «Detectar refugio cercano»"
+  },
+  "_Frost_SootheEffect1": {
+    "name": "Soothe",
+    "description": "Exposición se reduce en <mag> durante <30> segundos. Cuando el efecto desaparece, se vuelve a obtener el Exposición."
+  },
+  "_Frost_SootheEffect2": {
+    "name": "Soothe",
+    "description": "Exposición se reduce en <mag> durante <30> segundos. Cuando el efecto desaparece, se vuelve a obtener el Exposición."
+  },
+  "_Frost_SootheEffect3": {
+    "name": "Soothe",
+    "description": "Exposición se reduce en <mag> durante <30> segundos. Cuando el efecto desaparece, se vuelve a obtener el Exposición."
+  },
+  "_Frost_SwimEventEffect": {
+    "name": "Efecto del evento «Nadar»"
+  },
+  "_Frost_TorchStateEffect": {
+    "name": "Fortify Calor",
+    "description": "Tu antorcha mejora tu índice Calor en <25> puntos."
+  },
+  "_Frost_TransmuteWoodEffect": {
+    "name": "Transmutar madera",
+    "description": "Transforma una rama en madera muerta, o la madera muerta en leña si el lanzador lleva alguna consigo."
+  },
+  "_Frost_VampireEffect": {
+    "name": "Fortify Calor",
+    "description": "Tu naturaleza de no-muerto te hace menos susceptible a los efectos de Exposición. Tu índice Calor aumenta en <100> puntos y eres inmune a Congelación."
+  },
+  "_Frost_VaporBlastConditionCheck": {
+    "name": "Vapor Blast",
+    "description": "Genera una ráfaga de vapor que seca al lanzador e inflige hasta <50> puntos de daño de fuego. No surte efecto si el lanzador está seco."
+  },
+  "_Frost_VaporBlastConditionCheckScroll": {
+    "name": "Vapor Blast",
+    "description": "Genera una ráfaga de vapor que seca al lanzador e inflige hasta <50> puntos de daño de fuego. No surte efecto si el lanzador está seco."
+  },
+  "_Frost_VaporBlastDamp": {
+    "name": "Vapor Blast Damp"
+  },
+  "_Frost_VaporBlastDrenched": {
+    "name": "Empapado por la explosión de vapor"
+  },
+  "_Frost_VaporBlastWet": {
+    "name": "Vapor Blast Wet"
+  },
+  "_Frost_WaterPotionEffect": {
+    "name": "Extracto de baya de nieve",
+    "description": "Te permite nadar en aguas gélidas durante <3> minutos."
+  },
+  "_Frost_Weathersense_Effect": {
+    "name": "Sentido del clima",
+    "description": "Muestra tus valores actuales de Exposición y Humedad, así como las condiciones meteorológicas a tu alrededor."
+  },
+  "_Frost_WellInsulatedEffect": {
+    "name": "Efecto «Bien aislado»"
+  },
+  "_Frost_WetStateEffect1": {
+    "name": "Damp",
+    "description": "Estás mojado. El Exposición aumentará ligeramente más rápido cuando estés al aire libre. Eres un <12> % más vulnerable al daño por descarga eléctrica y un <12> % más resistente al daño por fuego."
+  },
+  "_Frost_WetStateEffect1NoShader": {
+    "name": "Damp",
+    "description": "Estás mojado. El Exposición aumentará ligeramente más rápido cuando estés al aire libre. Eres un <12> % más vulnerable al daño por descarga eléctrica y un <12> % más resistente al daño por fuego."
+  },
+  "_Frost_WetStateEffect2": {
+    "name": "Wet",
+    "description": "Estás mojado. El Exposición aumentará más rápido cuando estés al aire libre. Eres un <25> % más vulnerable al daño por descarga eléctrica y un <25> % más resistente al daño por fuego."
+  },
+  "_Frost_WetStateEffect2NoShader": {
+    "name": "Wet",
+    "description": "Estás mojado. El Exposición aumentará más rápido cuando estés al aire libre. Eres un <25> % más vulnerable al daño por descarga eléctrica y un <25> % más resistente al daño por fuego."
+  },
+  "_Frost_WetStateEffect3": {
+    "name": "Empapado",
+    "description": "Estás mojado. El Exposición aumentará mucho más rápido cuando estés al aire libre. Eres un <50> % más vulnerable al daño por descarga eléctrica y un <50> % más resistente al daño por fuego."
+  },
+  "_Frost_WetStateEffect3NoShader": {
+    "name": "Empapado",
+    "description": "Estás mojado. El Exposición aumentará mucho más rápido cuando estés al aire libre. Eres un <50> % más vulnerable al daño por descarga eléctrica y un <50> % más resistente al daño por fuego."
+  },
+  "_Frost_WetState_FireResist": {
+    "name": "Resistencia al fuego"
+  },
+  "_Frost_WetState_ShockWeakness": {
+    "name": "Vulnerabilidad a la descarga eléctrica"
+  },
+  "_Frost_WindbreakerEffect": {
+    "name": "Efecto «Windbreaker»"
+  }
+}
