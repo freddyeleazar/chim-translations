@@ -1,0 +1,46 @@
+name: build-frostfall-es
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout translation project
+        uses: actions/checkout@v4
+
+      - name: Checkout Frostfall source
+        uses: actions/checkout@v4
+        with:
+          repository: CageTV/Frostfall-2026
+          ref: v4.5.0
+          path: src
+
+      - uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: x64
+
+      - uses: lukka/run-vcpkg@v11
+        with:
+          vcpkgJsonGlob: src/plugin/build-local/vcpkg.json
+
+      - name: Apply UI translation
+        run: node scripts/apply-es.mjs --source src --translation translations/frostfall/es.json --files plugin/src/Menu.cpp,plugin/src/McmTable.h,plugin/src/NativeMcm.cpp,plugin/src/Hud.cpp,plugin/src/ItemCard.cpp --cmake plugin/CMakeLists.txt
+
+      - name: Validate translations
+        run: node scripts/validate-es.mjs --translation translations/frostfall/es.json
+
+      - name: Configure
+        working-directory: src/plugin
+        run: cmake --preset release
+
+      - name: Build
+        working-directory: src/plugin
+        run: cmake --build --preset release
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: frostfall-es
+          path: src/plugin/build/release/Frostfall.dll
