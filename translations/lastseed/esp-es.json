@@ -1,43 +1,941 @@
 {
-  "_Seed_HungerLevel0Msg": { "description": "Estoy completamente saciado." },
-  "_Seed_HungerLevel1Msg": { "description": "Me siento saciado." },
-  "_Seed_HungerLevel2Msg": { "description": "Me siento satisfecho." },
-  "_Seed_HungerLevel3Msg": { "description": "Tengo hambre." },
-  "_Seed_HungerLevel4Msg": { "description": "Tengo mucha hambre." },
-  "_Seed_HungerLevel5Msg": { "description": "Tengo un hambre voraz." },
-  "_Seed_HungerLevel6Msg": { "description": "¡Me muero de hambre!" },
-
-  "_Seed_ThirstLevel0Msg": { "description": "Mi sed está completamente saciada." },
-  "_Seed_ThirstLevel1Msg": { "description": "Mi sed está saciada." },
-  "_Seed_ThirstLevel2Msg": { "description": "Me siento refrescado." },
-  "_Seed_ThirstLevel3Msg": { "description": "Tengo sed." },
-  "_Seed_ThirstLevel4Msg": { "description": "Tengo mucha sed." },
-  "_Seed_ThirstLevel5Msg": { "description": "Tengo la garganta seca." },
-  "_Seed_ThirstLevel6Msg": { "description": "¡Estoy al límite de la deshidratación!" },
-
-  "_Seed_FatigueLevel0Msg": { "description": "Me siento completamente descansado." },
-  "_Seed_FatigueLevel1Msg": { "description": "Me siento descansado." },
-  "_Seed_FatigueLevel2Msg": { "description": "Me siento despejado." },
-  "_Seed_FatigueLevel3Msg": { "description": "Estoy cansado." },
-  "_Seed_FatigueLevel4Msg": { "description": "Estoy muy cansado." },
-  "_Seed_FatigueLevel5Msg": { "description": "Estoy agotado." },
-  "_Seed_FatigueLevel6Msg": { "description": "¡Estoy extremadamente agotado!" },
-
-  "_Seed_VitalityLevel1Msg": { "description": "¡Me estoy muriendo!" },
-  "_Seed_VitalityLevel2Msg": { "description": "En general, me siento destrozado." },
-  "_Seed_VitalityLevel3Msg": { "description": "En general, me siento debilitado." },
-  "_Seed_VitalityLevel4Msg": { "description": "En general, me siento agotado." },
-  "_Seed_VitalityLevel5Msg": { "description": "En general, me siento sano." },
-  "_Seed_VitalityLevel6Msg": { "description": "En general, me siento muy sano." },
-  "_Seed_VitalityLevel7Msg": { "description": "En general, me siento vigoroso." },
-  "_Seed_VitalityLevel8Msg": { "description": "¡En general, estoy en plena forma!" },
-
-  "_Seed_DiseaseContractedMsgAtaxia": { "description": "He contraído Ataxia." },
-  "_Seed_DiseaseBetterMsgAtaxia": { "description": "Mi Ataxia está mejorando." },
-  "_Seed_DiseaseWorseMsgAtaxia": { "description": "Mi Ataxia está empeorando." },
-  "_Seed_DiseaseGoneMsgAtaxia": { "description": "Ya no siento los efectos de la Ataxia." },
+  "_Seed_HungerLevel0Msg": {
+    "description": "Estoy completamente saciado."
+  },
+  "_Seed_HungerLevel1Msg": {
+    "description": "Me siento saciado."
+  },
+  "_Seed_HungerLevel2Msg": {
+    "description": "Me siento satisfecho."
+  },
+  "_Seed_HungerLevel3Msg": {
+    "description": "Tengo hambre."
+  },
+  "_Seed_HungerLevel4Msg": {
+    "description": "Tengo mucha hambre."
+  },
+  "_Seed_HungerLevel5Msg": {
+    "description": "Tengo un hambre voraz."
+  },
+  "_Seed_HungerLevel6Msg": {
+    "description": "¡Me muero de hambre!"
+  },
+  "_Seed_ThirstLevel0Msg": {
+    "description": "Mi sed está completamente saciada."
+  },
+  "_Seed_ThirstLevel1Msg": {
+    "description": "Mi sed está saciada."
+  },
+  "_Seed_ThirstLevel2Msg": {
+    "description": "Me siento refrescado."
+  },
+  "_Seed_ThirstLevel3Msg": {
+    "description": "Tengo sed."
+  },
+  "_Seed_ThirstLevel4Msg": {
+    "description": "Tengo mucha sed."
+  },
+  "_Seed_ThirstLevel5Msg": {
+    "description": "Tengo la garganta seca."
+  },
+  "_Seed_ThirstLevel6Msg": {
+    "description": "¡Estoy al límite de la deshidratación!"
+  },
+  "_Seed_FatigueLevel0Msg": {
+    "description": "Me siento completamente descansado."
+  },
+  "_Seed_FatigueLevel1Msg": {
+    "description": "Me siento descansado."
+  },
+  "_Seed_FatigueLevel2Msg": {
+    "description": "Me siento despejado."
+  },
+  "_Seed_FatigueLevel3Msg": {
+    "description": "Estoy cansado."
+  },
+  "_Seed_FatigueLevel4Msg": {
+    "description": "Estoy muy cansado."
+  },
+  "_Seed_FatigueLevel5Msg": {
+    "description": "Estoy agotado."
+  },
+  "_Seed_FatigueLevel6Msg": {
+    "description": "¡Estoy extremadamente agotado!"
+  },
+  "_Seed_VitalityLevel1Msg": {
+    "description": "¡Me estoy muriendo!"
+  },
+  "_Seed_VitalityLevel2Msg": {
+    "description": "En general, me siento destrozado."
+  },
+  "_Seed_VitalityLevel3Msg": {
+    "description": "En general, me siento debilitado."
+  },
+  "_Seed_VitalityLevel4Msg": {
+    "description": "En general, me siento agotado."
+  },
+  "_Seed_VitalityLevel5Msg": {
+    "description": "En general, me siento sano."
+  },
+  "_Seed_VitalityLevel6Msg": {
+    "description": "En general, me siento muy sano."
+  },
+  "_Seed_VitalityLevel7Msg": {
+    "description": "En general, me siento vigoroso."
+  },
+  "_Seed_VitalityLevel8Msg": {
+    "description": "¡En general, estoy en plena forma!"
+  },
+  "_Seed_DiseaseContractedMsgAtaxia": {
+    "description": "He contraído Ataxia."
+  },
+  "_Seed_DiseaseBetterMsgAtaxia": {
+    "description": "Mi Ataxia está mejorando."
+  },
+  "_Seed_DiseaseWorseMsgAtaxia": {
+    "description": "Mi Ataxia está empeorando."
+  },
+  "_Seed_DiseaseGoneMsgAtaxia": {
+    "description": "Ya no siento los efectos de la Ataxia."
+  },
   "_Seed_DiseaseAtaxia_Effect": {
     "name": "Enfermedad: Ataxia",
     "description": "Me duele todo el cuerpo y siento los miembros rígidos y torpes. Forzar cerraduras y robar bolsillos es un <mag>% más difícil."
+  },
+  "_Seed_DiseaseAddictionSpell": {
+    "name": "Adicción al skooma"
+  },
+  "_Seed_DiseaseAshChancre": {
+    "name": "Chancro de ceniza"
+  },
+  "_Seed_DiseaseAshChancre1": {
+    "name": "Chancro de ceniza leve"
+  },
+  "_Seed_DiseaseAshChancre2": {
+    "name": "Chancro de ceniza moderado"
+  },
+  "_Seed_DiseaseAshChancre3": {
+    "name": "Chancro de ceniza grave"
+  },
+  "_Seed_DiseaseAshChancre4": {
+    "name": "Chancro de ceniza incapacitante"
+  },
+  "_Seed_DiseaseAshChancre5": {
+    "name": "Chancro de ceniza mortal"
+  },
+  "_Seed_DiseaseAshWoeBlight": {
+    "name": "Plaga de aflicción de ceniza"
+  },
+  "_Seed_DiseaseAshWoeBlight1": {
+    "name": "Plaga de aflicción de ceniza leve"
+  },
+  "_Seed_DiseaseAshWoeBlight2": {
+    "name": "Plaga de aflicción de ceniza moderada"
+  },
+  "_Seed_DiseaseAshWoeBlight3": {
+    "name": "Plaga de aflicción de ceniza grave"
+  },
+  "_Seed_DiseaseAshWoeBlight4": {
+    "name": "Plaga de aflicción de ceniza incapacitante"
+  },
+  "_Seed_DiseaseAshWoeBlight5": {
+    "name": "Plaga de aflicción de ceniza mortal"
+  },
+  "_Seed_DiseaseAstralVapors": {
+    "name": "Vapores astrales"
+  },
+  "_Seed_DiseaseAstralVapors1": {
+    "name": "Vapores astrales leves"
+  },
+  "_Seed_DiseaseAstralVapors2": {
+    "name": "Vapores astrales moderados"
+  },
+  "_Seed_DiseaseAstralVapors3": {
+    "name": "Vapores astrales graves"
+  },
+  "_Seed_DiseaseAstralVapors4": {
+    "name": "Vapores astrales incapacitantes"
+  },
+  "_Seed_DiseaseAstralVapors5": {
+    "name": "Vapores astrales mortales"
+  },
+  "_Seed_DiseaseAtaxia1": {
+    "name": "Ataxia leve"
+  },
+  "_Seed_DiseaseAtaxia2": {
+    "name": "Ataxia moderada"
+  },
+  "_Seed_DiseaseAtaxia3": {
+    "name": "Ataxia grave"
+  },
+  "_Seed_DiseaseAtaxia4": {
+    "name": "Ataxia incapacitante"
+  },
+  "_Seed_DiseaseAtaxia5": {
+    "name": "Ataxia mortal"
+  },
+  "_Seed_DiseaseBlackHeartBlight1": {
+    "name": "Plaga de corazón negro leve"
+  },
+  "_Seed_DiseaseBlackHeartBlight2": {
+    "name": "Plaga de corazón negro moderada"
+  },
+  "_Seed_DiseaseBlackHeartBlight3": {
+    "name": "Plaga de corazón negro grave"
+  },
+  "_Seed_DiseaseBlackHeartBlight4": {
+    "name": "Plaga de corazón negro incapacitante"
+  },
+  "_Seed_DiseaseBlackHeartBlight5": {
+    "name": "Plaga de corazón negro mortal"
+  },
+  "_Seed_DiseaseBloodLung": {
+    "name": "Pulmón de sangre"
+  },
+  "_Seed_DiseaseBloodLung1": {
+    "name": "Pulmón de sangre leve"
+  },
+  "_Seed_DiseaseBloodLung2": {
+    "name": "Pulmón de sangre moderado"
+  },
+  "_Seed_DiseaseBloodLung3": {
+    "name": "Pulmón de sangre grave"
+  },
+  "_Seed_DiseaseBloodLung4": {
+    "name": "Pulmón de sangre incapacitante"
+  },
+  "_Seed_DiseaseBloodLung5": {
+    "name": "Pulmón de sangre mortal"
+  },
+  "_Seed_DiseaseBoneBreakFever1": {
+    "name": "Fiebre de hueso roto leve"
+  },
+  "_Seed_DiseaseBoneBreakFever2": {
+    "name": "Fiebre de hueso roto moderada"
+  },
+  "_Seed_DiseaseBoneBreakFever3": {
+    "name": "Fiebre de hueso roto grave"
+  },
+  "_Seed_DiseaseBoneBreakFever4": {
+    "name": "Fiebre de hueso roto incapacitante"
+  },
+  "_Seed_DiseaseBoneBreakFever5": {
+    "name": "Fiebre de hueso roto mortal"
+  },
+  "_Seed_DiseaseBrainRot1": {
+    "name": "Podredumbre cerebral leve"
+  },
+  "_Seed_DiseaseBrainRot2": {
+    "name": "Podredumbre cerebral moderada"
+  },
+  "_Seed_DiseaseBrainRot3": {
+    "name": "Podredumbre cerebral grave"
+  },
+  "_Seed_DiseaseBrainRot4": {
+    "name": "Podredumbre cerebral incapacitante"
+  },
+  "_Seed_DiseaseBrainRot5": {
+    "name": "Podredumbre cerebral mortal"
+  },
+  "_Seed_DiseaseBrownRot": {
+    "name": "Podredumbre parda"
+  },
+  "_Seed_DiseaseBrownRot1": {
+    "name": "Podredumbre parda leve"
+  },
+  "_Seed_DiseaseBrownRot2": {
+    "name": "Podredumbre parda moderada"
+  },
+  "_Seed_DiseaseBrownRot3": {
+    "name": "Podredumbre parda grave"
+  },
+  "_Seed_DiseaseBrownRot4": {
+    "name": "Podredumbre parda incapacitante"
+  },
+  "_Seed_DiseaseBrownRot5": {
+    "name": "Podredumbre parda mortal"
+  },
+  "_Seed_DiseaseChanthraxBlight": {
+    "name": "Plaga de chanthrax"
+  },
+  "_Seed_DiseaseChanthraxBlight1": {
+    "name": "Plaga de chanthrax leve"
+  },
+  "_Seed_DiseaseChanthraxBlight2": {
+    "name": "Plaga de chanthrax moderada"
+  },
+  "_Seed_DiseaseChanthraxBlight3": {
+    "name": "Plaga de chanthrax grave"
+  },
+  "_Seed_DiseaseChanthraxBlight4": {
+    "name": "Plaga de chanthrax incapacitante"
+  },
+  "_Seed_DiseaseChanthraxBlight5": {
+    "name": "Plaga de chanthrax mortal"
+  },
+  "_Seed_DiseaseChills": {
+    "name": "Escalofríos"
+  },
+  "_Seed_DiseaseChills1": {
+    "name": "Escalofríos leves"
+  },
+  "_Seed_DiseaseChills2": {
+    "name": "Escalofríos moderados"
+  },
+  "_Seed_DiseaseChills3": {
+    "name": "Escalofríos graves"
+  },
+  "_Seed_DiseaseChills4": {
+    "name": "Escalofríos incapacitantes"
+  },
+  "_Seed_DiseaseChills5": {
+    "name": "Escalofríos mortales"
+  },
+  "_Seed_DiseaseCollywobbles": {
+    "name": "Retortijones"
+  },
+  "_Seed_DiseaseCollywobbles1": {
+    "name": "Retortijones leves"
+  },
+  "_Seed_DiseaseCollywobbles2": {
+    "name": "Retortijones moderados"
+  },
+  "_Seed_DiseaseCollywobbles3": {
+    "name": "Retortijones graves"
+  },
+  "_Seed_DiseaseCollywobbles4": {
+    "name": "Retortijones incapacitantes"
+  },
+  "_Seed_DiseaseCollywobbles5": {
+    "name": "Retortijones mortales"
+  },
+  "_Seed_DiseaseDampworm": {
+    "name": "Gusano de humedad"
+  },
+  "_Seed_DiseaseDampworm1": {
+    "name": "Gusano de humedad leve"
+  },
+  "_Seed_DiseaseDampworm2": {
+    "name": "Gusano de humedad moderado"
+  },
+  "_Seed_DiseaseDampworm3": {
+    "name": "Gusano de humedad grave"
+  },
+  "_Seed_DiseaseDampworm4": {
+    "name": "Gusano de humedad incapacitante"
+  },
+  "_Seed_DiseaseDampworm5": {
+    "name": "Gusano de humedad mortal"
+  },
+  "_Seed_DiseaseFeebleLimb": {
+    "name": "Extremidad débil"
+  },
+  "_Seed_DiseaseFeebleLimb1": {
+    "name": "Extremidad débil leve"
+  },
+  "_Seed_DiseaseFeebleLimb2": {
+    "name": "Extremidad débil moderada"
+  },
+  "_Seed_DiseaseFeebleLimb3": {
+    "name": "Extremidad débil grave"
+  },
+  "_Seed_DiseaseFeebleLimb4": {
+    "name": "Extremidad débil incapacitante"
+  },
+  "_Seed_DiseaseFeebleLimb5": {
+    "name": "Extremidad débil mortal"
+  },
+  "_Seed_DiseaseGreenspore": {
+    "name": "Espora verde"
+  },
+  "_Seed_DiseaseGreenspore1": {
+    "name": "Espora verde leve"
+  },
+  "_Seed_DiseaseGreenspore2": {
+    "name": "Espora verde moderada"
+  },
+  "_Seed_DiseaseGreenspore3": {
+    "name": "Espora verde grave"
+  },
+  "_Seed_DiseaseGreenspore4": {
+    "name": "Espora verde incapacitante"
+  },
+  "_Seed_DiseaseGreenspore5": {
+    "name": "Espora verde mortal"
+  },
+  "_Seed_DiseaseHelljoint": {
+    "name": "Articulación infernal"
+  },
+  "_Seed_DiseaseHelljoint1": {
+    "name": "Articulación infernal leve"
+  },
+  "_Seed_DiseaseHelljoint2": {
+    "name": "Articulación infernal moderada"
+  },
+  "_Seed_DiseaseHelljoint3": {
+    "name": "Articulación infernal grave"
+  },
+  "_Seed_DiseaseHelljoint4": {
+    "name": "Articulación infernal incapacitante"
+  },
+  "_Seed_DiseaseHelljoint5": {
+    "name": "Articulación infernal mortal"
+  },
+  "_Seed_DiseaseRattles1": {
+    "name": "Traqueteo leve"
+  },
+  "_Seed_DiseaseRattles2": {
+    "name": "Traqueteo moderado"
+  },
+  "_Seed_DiseaseRattles3": {
+    "name": "Traqueteo grave"
+  },
+  "_Seed_DiseaseRattles4": {
+    "name": "Traqueteo incapacitante"
+  },
+  "_Seed_DiseaseRattles5": {
+    "name": "Traqueteo mortal"
+  },
+  "_Seed_DiseaseRedRage": {
+    "name": "Rabia roja"
+  },
+  "_Seed_DiseaseRedRage1": {
+    "name": "Rabia roja leve"
+  },
+  "_Seed_DiseaseRedRage2": {
+    "name": "Rabia roja moderada"
+  },
+  "_Seed_DiseaseRedRage3": {
+    "name": "Rabia roja grave"
+  },
+  "_Seed_DiseaseRedRage4": {
+    "name": "Rabia roja incapacitante"
+  },
+  "_Seed_DiseaseRedRage5": {
+    "name": "Rabia roja mortal"
+  },
+  "_Seed_DiseaseRockjoint1": {
+    "name": "Articulaciones rígidas leves"
+  },
+  "_Seed_DiseaseRockjoint2": {
+    "name": "Articulaciones rígidas moderadas"
+  },
+  "_Seed_DiseaseRockjoint3": {
+    "name": "Articulaciones rígidas graves"
+  },
+  "_Seed_DiseaseRockjoint4": {
+    "name": "Articulaciones rígidas incapacitantes"
+  },
+  "_Seed_DiseaseRockjoint5": {
+    "name": "Articulaciones rígidas mortales"
+  },
+  "_Seed_DiseaseRotbone": {
+    "name": "Hueso podrido"
+  },
+  "_Seed_DiseaseRotbone1": {
+    "name": "Hueso podrido leve"
+  },
+  "_Seed_DiseaseRotbone2": {
+    "name": "Hueso podrido moderado"
+  },
+  "_Seed_DiseaseRotbone3": {
+    "name": "Hueso podrido grave"
+  },
+  "_Seed_DiseaseRotbone4": {
+    "name": "Hueso podrido incapacitante"
+  },
+  "_Seed_DiseaseRotbone5": {
+    "name": "Hueso podrido mortal"
+  },
+  "_Seed_DiseaseRustChancre": {
+    "name": "Chancro de óxido"
+  },
+  "_Seed_DiseaseRustChancre1": {
+    "name": "Chancro de óxido leve"
+  },
+  "_Seed_DiseaseRustChancre2": {
+    "name": "Chancro de óxido moderado"
+  },
+  "_Seed_DiseaseRustChancre3": {
+    "name": "Chancro de óxido grave"
+  },
+  "_Seed_DiseaseRustChancre4": {
+    "name": "Chancro de óxido incapacitante"
+  },
+  "_Seed_DiseaseRustChancre5": {
+    "name": "Chancro de óxido mortal"
+  },
+  "_Seed_DiseaseScalonSunburn": {
+    "name": "Quemadura solar de Scalon"
+  },
+  "_Seed_DiseaseScalonSunburn1": {
+    "name": "Quemadura solar de Scalon leve"
+  },
+  "_Seed_DiseaseScalonSunburn2": {
+    "name": "Quemadura solar de Scalon moderada"
+  },
+  "_Seed_DiseaseScalonSunburn3": {
+    "name": "Quemadura solar de Scalon grave"
+  },
+  "_Seed_DiseaseScalonSunburn4": {
+    "name": "Quemadura solar de Scalon incapacitante"
+  },
+  "_Seed_DiseaseScalonSunburn5": {
+    "name": "Quemadura solar de Scalon mortal"
+  },
+  "_Seed_DiseaseSerpiginousDementia": {
+    "name": "Demencia serpiginosa"
+  },
+  "_Seed_DiseaseSerpiginousDementia1": {
+    "name": "Demencia serpiginosa leve"
+  },
+  "_Seed_DiseaseSerpiginousDementia2": {
+    "name": "Demencia serpiginosa moderada"
+  },
+  "_Seed_DiseaseSerpiginousDementia3": {
+    "name": "Demencia serpiginosa grave"
+  },
+  "_Seed_DiseaseSerpiginousDementia4": {
+    "name": "Demencia serpiginosa incapacitante"
+  },
+  "_Seed_DiseaseSerpiginousDementia5": {
+    "name": "Demencia serpiginosa mortal"
+  },
+  "_Seed_DiseaseShakes": {
+    "name": "Temblores"
+  },
+  "_Seed_DiseaseShakes1": {
+    "name": "Temblores leves"
+  },
+  "_Seed_DiseaseShakes2": {
+    "name": "Temblores moderados"
+  },
+  "_Seed_DiseaseShakes3": {
+    "name": "Temblores graves"
+  },
+  "_Seed_DiseaseShakes4": {
+    "name": "Temblores incapacitantes"
+  },
+  "_Seed_DiseaseShakes5": {
+    "name": "Temblores mortales"
+  },
+  "_Seed_DiseaseStomachRot": {
+    "name": "Podredumbre estomacal"
+  },
+  "_Seed_DiseaseStomachRot1": {
+    "name": "Podredumbre estomacal leve"
+  },
+  "_Seed_DiseaseStomachRot2": {
+    "name": "Podredumbre estomacal moderada"
+  },
+  "_Seed_DiseaseStomachRot3": {
+    "name": "Podredumbre estomacal grave"
+  },
+  "_Seed_DiseaseStomachRot4": {
+    "name": "Podredumbre estomacal incapacitante"
+  },
+  "_Seed_DiseaseStomachRot5": {
+    "name": "Podredumbre estomacal mortal"
+  },
+  "_Seed_DiseaseSwampFever": {
+    "name": "Fiebre del pantano"
+  },
+  "_Seed_DiseaseSwampFever1": {
+    "name": "Fiebre del pantano leve"
+  },
+  "_Seed_DiseaseSwampFever2": {
+    "name": "Fiebre del pantano moderada"
+  },
+  "_Seed_DiseaseSwampFever3": {
+    "name": "Fiebre del pantano grave"
+  },
+  "_Seed_DiseaseSwampFever4": {
+    "name": "Fiebre del pantano incapacitante"
+  },
+  "_Seed_DiseaseSwampFever5": {
+    "name": "Fiebre del pantano mortal"
+  },
+  "_Seed_DiseaseTicklebritch": {
+    "name": "Comezón"
+  },
+  "_Seed_DiseaseTicklebritch1": {
+    "name": "Comezón leve"
+  },
+  "_Seed_DiseaseTicklebritch2": {
+    "name": "Comezón moderada"
+  },
+  "_Seed_DiseaseTicklebritch3": {
+    "name": "Comezón grave"
+  },
+  "_Seed_DiseaseTicklebritch4": {
+    "name": "Comezón incapacitante"
+  },
+  "_Seed_DiseaseTicklebritch5": {
+    "name": "Comezón mortal"
+  },
+  "_Seed_DiseaseTunnelCough": {
+    "name": "Tos de túnel"
+  },
+  "_Seed_DiseaseTunnelCough1": {
+    "name": "Tos de túnel leve"
+  },
+  "_Seed_DiseaseTunnelCough2": {
+    "name": "Tos de túnel moderada"
+  },
+  "_Seed_DiseaseTunnelCough3": {
+    "name": "Tos de túnel grave"
+  },
+  "_Seed_DiseaseTunnelCough4": {
+    "name": "Tos de túnel incapacitante"
+  },
+  "_Seed_DiseaseTunnelCough5": {
+    "name": "Tos de túnel mortal"
+  },
+  "_Seed_DiseaseWitbane1": {
+    "name": "Demencia lunar leve"
+  },
+  "_Seed_DiseaseWitbane2": {
+    "name": "Demencia lunar moderada"
+  },
+  "_Seed_DiseaseWitbane3": {
+    "name": "Demencia lunar grave"
+  },
+  "_Seed_DiseaseWitbane4": {
+    "name": "Demencia lunar incapacitante"
+  },
+  "_Seed_DiseaseWitbane5": {
+    "name": "Demencia lunar mortal"
+  },
+  "_Seed_DiseaseWither": {
+    "name": "Marchitez"
+  },
+  "_Seed_DiseaseWither1": {
+    "name": "Marchitez leve"
+  },
+  "_Seed_DiseaseWither2": {
+    "name": "Marchitez moderada"
+  },
+  "_Seed_DiseaseWither3": {
+    "name": "Marchitez grave"
+  },
+  "_Seed_DiseaseWither4": {
+    "name": "Marchitez incapacitante"
+  },
+  "_Seed_DiseaseWither5": {
+    "name": "Marchitez mortal"
+  },
+  "_Seed_DiseaseWitlessPox": {
+    "name": "Viruela de la insensatez"
+  },
+  "_Seed_DiseaseWitlessPox1": {
+    "name": "Viruela de la insensatez leve"
+  },
+  "_Seed_DiseaseWitlessPox2": {
+    "name": "Viruela de la insensatez moderada"
+  },
+  "_Seed_DiseaseWitlessPox3": {
+    "name": "Viruela de la insensatez grave"
+  },
+  "_Seed_DiseaseWitlessPox4": {
+    "name": "Viruela de la insensatez incapacitante"
+  },
+  "_Seed_DiseaseWitlessPox5": {
+    "name": "Viruela de la insensatez mortal"
+  },
+  "_Seed_DiseaseYellowTick": {
+    "name": "Garrapata amarilla"
+  },
+  "_Seed_DiseaseYellowTick1": {
+    "name": "Garrapata amarilla leve"
+  },
+  "_Seed_DiseaseYellowTick2": {
+    "name": "Garrapata amarilla moderada"
+  },
+  "_Seed_DiseaseYellowTick3": {
+    "name": "Garrapata amarilla grave"
+  },
+  "_Seed_DiseaseYellowTick4": {
+    "name": "Garrapata amarilla incapacitante"
+  },
+  "_Seed_DiseaseYellowTick5": {
+    "name": "Garrapata amarilla mortal"
+  },
+  "_Seed_DiseaseAshChancre_Effect": {
+    "name": "Enfermedad: Chancro de ceniza",
+    "description": "Tengo el cuerpo cubierto de ronchas que pican, y mi mente se siente fragmentada y desorientada. Los hechizos de alteración son <mag> menos efectivos."
+  },
+  "_Seed_DiseaseAshWoeBlight_Effect": {
+    "name": "Enfermedad: Plaga de aflicción de ceniza",
+    "description": "El mundo me parece gris y triste, y soy incapaz de sentir la pasión que antes sentías. Los hechizos de destrucción son <mag> menos efectivos."
+  },
+  "_Seed_DiseaseAstralVapors_Effect": {
+    "name": "Enfermedad: Vapores astrales",
+    "description": "Tengo las manos frías y sudorosas, y siento una inquietud que no acabas de poder explicar. <mag>%: debilidad ante la magia."
+  },
+  "_Seed_DiseaseBlackHeartBlight_Effect": {
+    "name": "Reduce la capacidad de carga",
+    "description": "Me he quedado sin resistencia, e incluso las tareas físicas más ligeras me resultan agotadoras. Restan <mag> puntos de «Capacidad de carga»."
+  },
+  "_Seed_DiseaseBloodLung_Effect": {
+    "name": "Enfermedad: Pulmón de sangre",
+    "description": "Me ha dado una tos seca y terrible, y mi voz se ha reducido a un susurro ronco. Los gritos tardan <mag>% más en recuperarse."
+  },
+  "_Seed_DiseaseBoneBreakFever_Effect": {
+    "name": "Enfermedad: Fiebre de hueso roto",
+    "description": "Tengo mucha fiebre y me siento agotado. Consume <mag> puntos de Resistencia."
+  },
+  "_Seed_DiseaseBrainRot_Effect": {
+    "name": "Enfermedad: Podredumbre cerebral",
+    "description": "Mi mente está confusa y nublada, y me siento torpe en general. Consume <mag> puntos de Magicka."
+  },
+  "_Seed_DiseaseChanthraxBlight_Effect": {
+    "name": "Enfermedad: Plaga de chanthrax",
+    "description": "Siento las piernas rígidas y pesadas, lo que hace que los movimientos ágiles me resulten cada vez más difíciles. La armadura ligera reduce el daño en <25>%."
+  },
+  "_Seed_DiseaseChills_Effect": {
+    "name": "Enfermedad: Escalofríos",
+    "description": "Mi piel está helada y tiemblo sin poder controlarlo. Tu resistencia a la escarcha ha disminuido en <mag>%."
+  },
+  "_Seed_DiseaseCollywobbles_Effect": {
+    "name": "Enfermedad: Retortijones",
+    "description": "Siento las piernas débiles e inestables, y me cuesta mantener el equilibrio cuando me golpean. La armadura pesada reduce el daño en <25>%."
+  },
+  "_Seed_DiseaseDampworm_Effect": {
+    "name": "Enfermedad: Gusano de humedad",
+    "description": "Mi cuerpo está cubierto de un sudor pegajoso y mis músculos se contraen sin que pueda controlarlo. Soy <mag>% más vulnerable a las descargas eléctricas."
+  },
+  "_Seed_DiseaseDroops_Effect": {
+    "name": "Enfermedad: Decaimiento",
+    "description": "Mis músculos no tienen fuerza y siento las extremidades flácidas. El daño de las armas de una y dos manos es <mag>% menor."
+  },
+  "_Seed_DiseaseFeebleLimb_Effect": {
+    "name": "Enfermedad: Extremidad débil",
+    "description": "Siento los brazos débiles e inestables, y me cuesta levantar objetos pesados. Bloquear es <mag>% menos eficaz."
+  },
+  "_Seed_DiseaseGreenspore_Effect": {
+    "name": "Enfermedad: Espora verde",
+    "description": "Mi estado de ánimo es sombrío, y cada vez estoy más enfadado e irritable. Los precios son <mag>% peores. La persuasión y la intimidación son <mag>% más difíciles."
+  },
+  "_Seed_DiseaseHelljoint_Effect": {
+    "name": "Enfermedad: Articulación infernal",
+    "description": "Tengo las articulaciones rígidas e hinchadas, y cualquier movimiento brusco me provoca un dolor ardiente en las extremidades. La herrería es <mag>% menos eficaz."
+  },
+  "_Seed_DiseaseRattles_Effect": {
+    "name": "Enfermedad: Traqueteo",
+    "description": "Mis músculos se contraen de forma incontrolable, y realizar incluso las tareas más sencillas me exige un enorme esfuerzo. La resistencia se regenera <mag>% más lentamente."
+  },
+  "_Seed_DiseaseRedRage_Effect": {
+    "name": "Enfermedad: Rabia roja",
+    "description": "Me pongo nervioso cuando la gente se me acerca y me cuesta sentir cualquier tipo de benevolencia hacia los demás. Los hechizos de restauración son <mag> menos efectivos."
+  },
+  "_Seed_DiseaseRockjoint_Effect": {
+    "name": "Enfermedad: Articulaciones rígidas",
+    "description": "Tengo las articulaciones hinchadas y rígidas, lo que me provoca un dolor crónico. Tu eficacia con las armas cuerpo a cuerpo es <mag>% menor."
+  },
+  "_Seed_DiseaseRotbone_Effect": {
+    "name": "Enfermedad: Hueso podrido",
+    "description": "Siento un dolor punzante en los huesos, e incluso los golpes más leves me resultan increíblemente dolorosos. Los ataques sin armas infligen <mag> menos daño."
+  },
+  "_Seed_DiseaseRustChancre_Effect": {
+    "name": "Enfermedad: Chancro de óxido",
+    "description": "Tengo la piel hinchada y cubierta de llagas abiertas, y los músculos me dan espasmos dolorosos. Soy <mag>% más vulnerable al veneno."
+  },
+  "_Seed_DiseaseScalonSunburn_Effect": {
+    "name": "Enfermedad: Quemadura solar de Scalon",
+    "description": "Mi piel se ha puesto de un rojo intenso y me arde como el fuego del infierno. Soy <mag>% más vulnerable al fuego."
+  },
+  "_Seed_DiseaseSerpiginousDementia_Effect": {
+    "name": "Enfermedad: Demencia serpiginosa",
+    "description": "Tengo la mente aturdida y confusa, y estoy cubierto de un sarpullido que pica y que parece piel de serpiente. El encantamiento <mag>% es menos eficaz."
+  },
+  "_Seed_DiseaseShakes_Effect": {
+    "name": "Enfermedad: Temblores",
+    "description": "Siento un dolor sordo en las manos y las muñecas, y empiezan a temblar sin control. El tiro con arco es <mag>% menos eficaz."
+  },
+  "_Seed_DiseaseTicklebritch_Effect": {
+    "name": "Enfermedad: Comezón",
+    "description": "Tengo las piernas cubiertas de un sarpullido que pica, y me siento irracionalmente inseguro de mí mismo y de tus habilidades. Los hechizos de ilusión son <mag> menos efectivos."
+  },
+  "_Seed_DiseaseTunnelCough_Effect": {
+    "name": "Enfermedad: Tos de túnel",
+    "description": "Siento la garganta en llamas y tengo una tos seca incontrolable. Moverse a escondidas es <mag>% menos eficaz."
+  },
+  "_Seed_DiseaseWitbane_Effect": {
+    "name": "Enfermedad: Demencia lunar",
+    "description": "Me siento desorientado y me cuesta recordar cosas. La Magicka se regenera <mag>% más lentamente."
+  },
+  "_Seed_DiseaseWither_Effect": {
+    "name": "Enfermedad: Marchitez",
+    "description": "Me siento débil y letárgico, e incluso las tareas más sencillas me dejan agotado. Me resta <mag> puntos de salud."
+  },
+  "_Seed_DiseaseWitlessPox_Effect": {
+    "name": "Enfermedad: Viruela de la insensatez",
+    "description": "Mi mente está aturdida y te cuesta recordar incluso la información más básica. La alquimia es <mag>% menos eficaz."
+  },
+  "_Seed_DiseaseYellowTick_Effect": {
+    "name": "Enfermedad: Garrapata amarilla",
+    "description": "Me siento débil y tengo el cuerpo cubierto de marcas oscuras que parecen moratones. La salud se regenera <mag>% más lentamente."
+  },
+  "_Seed_ClassifyingFinished": {
+    "description": "Terminas de examinar este alimento. Cierra el inventario para aplicar sus efectos."
+  },
+  "_Seed_DiseaseBetterMsgAddiction": {
+    "description": "Mi abstinencia de skooma está mejorando."
+  },
+  "_Seed_DiseaseBetterMsgBoneBreakFever": {
+    "description": "Mi fiebre de hueso roto está mejorando."
+  },
+  "_Seed_DiseaseBetterMsgBrainRot": {
+    "description": "Mi podredumbre cerebral está mejorando."
+  },
+  "_Seed_DiseaseBetterMsgDroops": {
+    "description": "Mi decaimiento está mejorando."
+  },
+  "_Seed_DiseaseBetterMsgRattles": {
+    "description": "Mi traqueteo está mejorando."
+  },
+  "_Seed_DiseaseBetterMsgRockjoint": {
+    "description": "Mi articulaciones rígidas está mejorando."
+  },
+  "_Seed_DiseaseBetterMsgWitbane": {
+    "description": "Mi demencia lunar está mejorando."
+  },
+  "_Seed_DiseaseContractedMsgAddiction": {
+    "description": "Estoy sufriendo abstinencia de skooma."
+  },
+  "_Seed_DiseaseContractedMsgBoneBreakFever": {
+    "description": "He contraído fiebre de hueso roto."
+  },
+  "_Seed_DiseaseContractedMsgBrainRot": {
+    "description": "He contraído podredumbre cerebral."
+  },
+  "_Seed_DiseaseContractedMsgDroops": {
+    "description": "He contraído decaimiento."
+  },
+  "_Seed_DiseaseContractedMsgRattles": {
+    "description": "He contraído traqueteo."
+  },
+  "_Seed_DiseaseContractedMsgRockjoint": {
+    "description": "He contraído articulaciones rígidas."
+  },
+  "_Seed_DiseaseContractedMsgVampiris": {
+    "description": "He contraído Sanguinare Vampiris."
+  },
+  "_Seed_DiseaseContractedMsgWitbane": {
+    "description": "He contraído demencia lunar."
+  },
+  "_Seed_DiseaseGoneMsgAddiction": {
+    "description": "Ya no siento los efectos de abstinencia de skooma."
+  },
+  "_Seed_DiseaseGoneMsgBoneBreakFever": {
+    "description": "Ya no siento los efectos de fiebre de hueso roto."
+  },
+  "_Seed_DiseaseGoneMsgBrainRot": {
+    "description": "Ya no siento los efectos de podredumbre cerebral."
+  },
+  "_Seed_DiseaseGoneMsgDroops": {
+    "description": "Ya no siento los efectos de decaimiento."
+  },
+  "_Seed_DiseaseGoneMsgRattles": {
+    "description": "Ya no siento los efectos de traqueteo."
+  },
+  "_Seed_DiseaseGoneMsgRockjoint": {
+    "description": "Ya no siento los efectos de articulaciones rígidas."
+  },
+  "_Seed_DiseaseGoneMsgWitbane": {
+    "description": "Ya no siento los efectos de demencia lunar."
+  },
+  "_Seed_DiseaseWorseMsgAddiction": {
+    "description": "Mi abstinencia de skooma está empeorando."
+  },
+  "_Seed_DiseaseWorseMsgBoneBreakFever": {
+    "description": "Mi fiebre de hueso roto está empeorando."
+  },
+  "_Seed_DiseaseWorseMsgBrainRot": {
+    "description": "Mi podredumbre cerebral está empeorando."
+  },
+  "_Seed_DiseaseWorseMsgDroops": {
+    "description": "Mi decaimiento está empeorando."
+  },
+  "_Seed_DiseaseWorseMsgRattles": {
+    "description": "Mi traqueteo está empeorando."
+  },
+  "_Seed_DiseaseWorseMsgRockjoint": {
+    "description": "Mi articulaciones rígidas está empeorando."
+  },
+  "_Seed_DiseaseWorseMsgWitbane": {
+    "description": "Mi demencia lunar está empeorando."
+  },
+  "_Seed_IntensityErrorNoVitality": {
+    "description": "No tengo suficiente vitalidad."
+  },
+  "_Seed_StartSleepMsg": {
+    "description": "¿Iniciar Last Seed?"
+  },
+  "_Seed_FatiguePoorSleepHungerMsg": {
+    "description": "Debido al hambre, no pude descansar plenamente."
+  },
+  "_Seed_FatiguePoorSleepHungerThirstMsg": {
+    "description": "Debido al hambre y la sed, no pude descansar plenamente."
+  },
+  "_Seed_FatiguePoorSleepLocationMsg": {
+    "description": "No he podido descansar por completo en este lugar."
+  },
+  "_Seed_FatiguePoorSleepThirstMsg": {
+    "description": "Debido a la sed, no pude descansar del todo."
+  },
+  "_Seed_Fatigue_BeastBloodMessage": {
+    "description": "Mi sangre de bestia me impide dormir plácidamente."
+  },
+  "_Seed_Fatigue_BYOHAdoptionRestedMessageFemale": {
+    "description": "Me despierto sintiendo el amor de una madre."
+  },
+  "_Seed_Fatigue_BYOHAdoptionRestedMessageMale": {
+    "description": "Me despierto sintiendo el amor de un padre."
+  },
+  "_Seed_Fatigue_MarriageRestedMessage": {
+    "description": "Despertarme con mi pareja a mi lado me da un gran consuelo."
+  },
+  "_Seed_Fatigue_WellRestedMessage": {
+    "description": "Me despierto sintiéndome «bien descansado»."
+  },
+  "_Seed_RescueMsg_A_1": {
+    "description": "Antes de sucumbir por completo a la muerte, un cazador que se encuentra cerca te descubre mientras te aventuras en busca de presas. Te despiertas y te encuentras en su campamento, agotado, pero por lo demás ileso."
+  },
+  "_Seed_RescueMsg_A_2": {
+    "description": "Mientras das un paseo, un transeúnte descubre tu cuerpo inerte. Sientes que te trasladan a algún lugar cercano. Te despiertas en un entorno desconocido, con el calor de las llamas de una hoguera acariciándote la cara."
+  },
+  "_Seed_RescueMsg_D_1": {
+    "description": "La oscuridad te envuelve. Pasa el tiempo. Para tu sorpresa, no estás muerto. Tu compañero animal parece haberte arrastrado de la pierna hasta un campamento abandonado. Te palpas para comprobar si tienes alguna herida. Satisfecho, empiezas a levantarte lentamente."
+  },
+  "_Seed_RescueMsg_D_2": {
+    "description": "Tras desmayarte, el ruido que hace tu animal alerta a un transeúnte, que rápidamente te arrastra a un lugar seguro. Te despiertas sobresaltado y empiezas a frotarte la cabeza dolorida."
+  },
+  "_Seed_RescueMsg_D_3": {
+    "description": "Mientras tu cuerpo cae hacia delante, los sonidos de tu animal llaman la atención de un cazador cercano. Te despiertas poco después junto a un fuego cálido y con el olor a carne asada, con tu fiel compañero a tu lado."
+  },
+  "_Seed_RescueMsg_D_4": {
+    "description": "Tu animal te arrastra obedientemente de la pierna por un terreno accidentado hasta que un aldeano cercano se fija en ti. El sonido de los platos, las tazas y una chimenea crepitante te llena los oídos."
+  },
+  "_Seed_RescueMsg_Failsafe": {
+    "description": "Te despiertas y te encuentras en una taberna lejana. No sabes muy bien cómo has llegado hasta allí, pero, aun así, te alegras de estar vivo."
+  },
+  "_Seed_RescueMsg_F_1": {
+    "description": "Incapaz de seguir adelante, te desplomas sobre la dura tierra. Las horas pasan en segundos. De repente, te despiertas con las imágenes y los sonidos de una taberna, con tu compañero de pie a tu lado. Este esboza una amplia sonrisa mientras empiezas a levantarte."
+  },
+  "_Seed_RescueMsg_F_2": {
+    "description": "Al divisar el campamento de unos cazadores parpadeando en el horizonte, tu compañero empieza a empujarte para que sigas adelante. Al ver tu estado, un cazador os guía a ti y a tu compañero hasta el campamento. Te despiertas poco después, agotado pero vivo."
+  },
+  "_Seed_RescueMsg_F_3": {
+    "description": "Tu compañero te lleva hasta un campamento abandonado cercano. Al empezar a levantarte, te preguntas qué destino habrá corrido el de quienes cuidaban de este campamento antes de que tú llegaras."
+  },
+  "_Seed_RescueMsg_F_4": {
+    "description": "Mientras te desmayas, sientes que tu compañero empieza a empujarte hacia delante. Un transeúnte se fija en ti y, junto con tu compañero, te lleva a un lugar seguro."
+  },
+  "_Seed_RescueMsg_F_5": {
+    "description": "Tu compañero no pierde tiempo y enciende una hoguera con las ramas y los troncos caídos que hay cerca. Te despiertas a solo unos pies del lugar donde te desmayaste. Una expresión de alivio se dibuja en el rostro de tu compañero cuando empiezas a moverte."
+  },
+  "_Seed_RescueMsg_LastSleepLocation": {
+    "description": "Te despiertas y te encuentras en una cama calentita. No sabes muy bien cómo has llegado hasta allí, pero, aun así, te alegras de estar vivo."
   }
 }
