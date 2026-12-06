@@ -1,0 +1,43 @@
+{
+  "_Seed_HungerLevel0Msg": { "description": "Estoy completamente saciado." },
+  "_Seed_HungerLevel1Msg": { "description": "Me siento saciado." },
+  "_Seed_HungerLevel2Msg": { "description": "Me siento satisfecho." },
+  "_Seed_HungerLevel3Msg": { "description": "Tengo hambre." },
+  "_Seed_HungerLevel4Msg": { "description": "Tengo mucha hambre." },
+  "_Seed_HungerLevel5Msg": { "description": "Tengo un hambre voraz." },
+  "_Seed_HungerLevel6Msg": { "description": "¡Me muero de hambre!" },
+
+  "_Seed_ThirstLevel0Msg": { "description": "Mi sed está completamente saciada." },
+  "_Seed_ThirstLevel1Msg": { "description": "Mi sed está saciada." },
+  "_Seed_ThirstLevel2Msg": { "description": "Me siento refrescado." },
+  "_Seed_ThirstLevel3Msg": { "description": "Tengo sed." },
+  "_Seed_ThirstLevel4Msg": { "description": "Tengo mucha sed." },
+  "_Seed_ThirstLevel5Msg": { "description": "Tengo la garganta seca." },
+  "_Seed_ThirstLevel6Msg": { "description": "¡Estoy al límite de la deshidratación!" },
+
+  "_Seed_FatigueLevel0Msg": { "description": "Me siento completamente descansado." },
+  "_Seed_FatigueLevel1Msg": { "description": "Me siento descansado." },
+  "_Seed_FatigueLevel2Msg": { "description": "Me siento despejado." },
+  "_Seed_FatigueLevel3Msg": { "description": "Estoy cansado." },
+  "_Seed_FatigueLevel4Msg": { "description": "Estoy muy cansado." },
+  "_Seed_FatigueLevel5Msg": { "description": "Estoy agotado." },
+  "_Seed_FatigueLevel6Msg": { "description": "¡Estoy extremadamente agotado!" },
+
+  "_Seed_VitalityLevel1Msg": { "description": "¡Me estoy muriendo!" },
+  "_Seed_VitalityLevel2Msg": { "description": "En general, me siento destrozado." },
+  "_Seed_VitalityLevel3Msg": { "description": "En general, me siento debilitado." },
+  "_Seed_VitalityLevel4Msg": { "description": "En general, me siento agotado." },
+  "_Seed_VitalityLevel5Msg": { "description": "En general, me siento sano." },
+  "_Seed_VitalityLevel6Msg": { "description": "En general, me siento muy sano." },
+  "_Seed_VitalityLevel7Msg": { "description": "En general, me siento vigoroso." },
+  "_Seed_VitalityLevel8Msg": { "description": "¡En general, estoy en plena forma!" },
+
+  "_Seed_DiseaseContractedMsgAtaxia": { "description": "He contraído Ataxia." },
+  "_Seed_DiseaseBetterMsgAtaxia": { "description": "Mi Ataxia está mejorando." },
+  "_Seed_DiseaseWorseMsgAtaxia": { "description": "Mi Ataxia está empeorando." },
+  "_Seed_DiseaseGoneMsgAtaxia": { "description": "Ya no siento los efectos de la Ataxia." },
+  "_Seed_DiseaseAtaxia_Effect": {
+    "name": "Enfermedad: Ataxia",
+    "description": "Me duele todo el cuerpo y siento los miembros rígidos y torpes. Forzar cerraduras y robar bolsillos es un <mag>% más difícil."
+  }
+}
