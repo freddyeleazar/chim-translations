@@ -12,22 +12,22 @@
     "description": "Una extraña calma inunda este lugar."
   },
   "_Frost_CriticalError_Campfire": {
-    "description": ">-"
+    "description": "Error Frostfall - Campfire obsoleto\nSe ha detectado Campfire, pero está obsoleto. Frostfall requiere Campfire para funcionar. Actualiza a la última versión de Campfire.\nVersión detectada: %.4f\nVersión esperada: %.4f o superior\nEste mensaje se repetirá. NO GUARDES LA PARTIDA, sal ahora mismo y actualiza a Campfire."
   },
   "_Frost_CriticalError_JSONReadWrite": {
-    "description": ">-"
+    "description": "Error Frostfall: error al leer/escribir el perfil\nFrostfall no ha podido leer ni escribir tu perfil de configuración, que es necesario. Probablemente se deba a que no tienes permisos para acceder a la carpeta Skyrim/Data/SKSE/Plugins (usuarios de MO: Mod Organizer/overwrite/SKSE/Plugins). Intenta crear tú mismo una carpeta llamada FrostfallData dentro de la carpeta SKSE/Plugins/. Si la carpeta Plugins no existe, créala también. Intenta además ejecutar Skyrim como administrador.\nSAL AHORA y resuelve este problema antes de continuar."
   },
   "_Frost_CriticalError_SKSE": {
-    "description": ">-"
+    "description": "Frostfall y SKSE\nSKSE no está instalado o está desactualizado. Frostfall necesita SKSE para habilitar todas las funciones. Si te parece bien ejecutar Frostfall en modo Special Edition (con un conjunto reducido de funciones), puedes ignorar este mensaje. Por el momento, NO PUEDES cambiar a SKSE más adelante, así que considéralo una elección definitiva. Consulta skyrimsurvival.com/FrostfallSE para obtener más información.\nVersión detectada: %.4f\nVersión esperada: %.4f o superior"
   },
   "_Frost_CriticalError_SkyUIInterfacePackage": {
-    "description": ">-"
+    "description": "Error Frostfall: incompatibilidad del complemento SkyUI\nLa versión de SkyUI y la versión del complemento Frostfall SkyUI no coinciden. Esto provocará graves problemas en SkyUI. Asegúrate de que la versión del complemento Frostfall SkyUI que has instalado coincide con la versión de SkyUI que estás utilizando.\nVersión esperada de SkyUI: %.0f.x\nEste mensaje se repetirá. NO GUARDES LA PARTIDA, sal ahora mismo y comprueba tu instalación."
   },
   "_Frost_CriticalError_SkyUIInterfacePackageOld": {
-    "description": ">-"
+    "description": "Error Frostfall - Complemento SkyUI desactualizado\nEl complemento Frostfall SkyUI está desactualizado. Esto provocará graves problemas en SkyUI. Actualiza a la versión correcta del complemento para esta versión de Frostfall.\nEste mensaje se repetirá. NO GUARDES LA PARTIDA, sal ahora mismo y comprueba tu instalación."
   },
   "_Frost_Error_WearableLanterns": {
-    "description": ">-"
+    "description": "Error Frostfall: «Wearable Lanterns» está desactualizado\nSe ha detectado «Wearable Lanterns», pero está desactualizado. Frostfall debe utilizarse con «Wearable Lanterns» %.4f o una versión más reciente; de lo contrario, es posible que tus medidores no funcionen como deberían debido a un error en un fragmento de código compartido. Actualiza a la última versión de «Wearable Lanterns»."
   },
   "_Frost_ExposureCap_Warm": {
     "description": "Parece que no consigues entrar en calor."
@@ -61,31 +61,31 @@
   },
   "_Frost_Help_Cold": {
     "name": "Frío",
-    "description": ">-"
+    "description": "TIEMPO FRÍO\nEsta zona es fría y tu Exposición empezará a aumentar.\nEl indicador situado en la parte superior de la pantalla (si está activado) muestra el nivel actual de Temperatura, que va desde gélido (casi vacío) hasta cálido (lleno)."
   },
   "_Frost_Help_ColdSE": {
     "name": "Frío",
-    "description": ">-"
+    "description": "TIEMPO FRÍO\nEsta zona es fría y tu Exposición empezará a aumentar.\nLos mensajes que aparecen en la parte superior de la pantalla te indicarán cuándo cambia el tiempo."
   },
   "_Frost_Help_Exposure": {
     "name": "Exposición ha aumentado",
-    "description": ">-"
+    "description": "Exposición\nTu Exposición ha aumentado y tus habilidades están empezando a verse afectadas. Deberías buscar un fuego para entrar en calor.\nAumentar tu Calor total (llevando armadura cálida) puede reducir tu tasa de Exposición.\nCon un Exposición muy alto, te desmayarás y, por defecto, te despertarás en otro lugar."
   },
   "_Frost_Help_Shelter": {
     "name": "Wet",
-    "description": ">-"
+    "description": "FUEGO Y REFUGIO\nEsta zona es tan fría que, incluso con un fuego, no consigues entrar en calor. Los refugios retienen el calor, lo que hace que tu fuego sea más eficaz. Normalmente puedes entrar en calor montando una tienda de campaña cerca del fuego y metiéndote dentro.\nTambién puedes refugiarte en un edificio o una cueva cercanos, o debajo de cualquier cosa lo suficientemente grande como para cubrirte.\nLas hogueras más grandes dan más calor que las pequeñas. Las tiendas de piel dan más calor que las de cuero."
   },
   "_Frost_Help_Warmth": {
     "name": "Calor y Cobertura",
-    "description": ">-"
+    "description": "Calor y Cobertura\nLa ropa y las armaduras añaden Calor y Cobertura, que son como un índice de protección frente al entorno. Cuanto más tengas de cada uno, más tiempo podrás sobrevivir en condiciones difíciles."
   },
   "_Frost_Help_Warmth2": {
     "name": "Calor y Cobertura",
-    "description": ">-"
+    "description": "El Calor es mayor con equipamiento que tenga aislamiento y pieles. Reduce tu tasa de Exposición en todo momento.\nEl Cobertura es mayor con equipamiento que tenga un ajuste ceñido y materiales repelentes al agua, que bloqueen el viento y la lluvia. Esto retrasa la velocidad a la que te mojas bajo la lluvia y tu índice de Exposición en condiciones meteorológicas adversas.\nPuedes modificar la protección de cualquier equipo seleccionando el poder «Inspeccionar equipo» en el menú de Magia y pulsando «Grito»."
   },
   "_Frost_Help_Wet": {
     "name": "Wet",
-    "description": ">-"
+    "description": "Humedad\nEstás empapado por la lluvia o por haber nadado, lo que aumenta considerablemente tu nivel de Exposición. Sécate acercándote a una hoguera o pasando el tiempo suficiente al abrigo de la lluvia y sin nadar.\nAumentar tu nivel de Cobertura puede ayudarte a evitar mojarte con la lluvia."
   },
   "_Frost_HypoState_0": {
     "description": "Sientes calor."
@@ -109,13 +109,13 @@
     "description": "¡Te estás muriendo de frío!"
   },
   "_Frost_InspectEquipmentMsg_body": {
-    "description": ">-"
+    "description": "Equipo corporal equipado\nProtección actual: %.0f Calor, %.0f Cobertura"
   },
   "_Frost_InspectEquipmentMsg_cloak": {
-    "description": ">-"
+    "description": "Capa gastada\nProtección actual: %.0f Calor, %.0f Cobertura"
   },
   "_Frost_InspectEquipmentMsg_defaultall": {
-    "description": ">-"
+    "description": "¿Quieres restablecer la protección predeterminada Exposición de TODO el equipamiento del juego?\nPRECAUCIÓN: ¡Esto eliminará todos tus ajustes personalizados de protección de armadura!"
   },
   "_Frost_InspectEquipmentMsg_defaultallconfirm": {
     "description": "Se ha restablecido la protección predeterminada de todo el equipamiento del juego."
@@ -133,28 +133,28 @@
     "description": "Se ha restablecido la protección predeterminada de todo el equipamiento que se lleva puesto actualmente."
   },
   "_Frost_InspectEquipmentMsg_feet": {
-    "description": ">-"
+    "description": "Equipo para pies desgastados\nProtección actual: %.0f Calor, %.0f Cobertura"
   },
   "_Frost_InspectEquipmentMsg_hands": {
-    "description": ">-"
+    "description": "Equipo «Worn Hands»\nProtección actual: %.0f Calor, %.0f Cobertura"
   },
   "_Frost_InspectEquipmentMsg_head": {
-    "description": ">-"
+    "description": "Casco desgastado\nProtección actual: %.0f Calor, %.0f Cobertura"
   },
   "_Frost_InspectEquipmentMsg_inspectconfirm": {
     "description": "Se ha modificado la protección de este tipo de equipamiento."
   },
   "_Frost_InspectEquipmentMsg_inspectcoverage_body": {
-    "description": ">-"
+    "description": "En un principio, este equipo parece ofrecer %.0f Cobertura.\nTras examinar los detalles y las costuras, el Cobertura que realmente ofrece es..."
   },
   "_Frost_InspectEquipmentMsg_inspectcoverage_feet": {
-    "description": ">-"
+    "description": "En un principio, este equipo parece ofrecer %.0f Cobertura.\nTras examinar los detalles y las costuras, el Cobertura que realmente ofrece es..."
   },
   "_Frost_InspectEquipmentMsg_inspectcoverage_hands": {
-    "description": ">-"
+    "description": "En un principio, este equipo parece ofrecer %.0f Cobertura.\nTras examinar los detalles y las costuras, el Cobertura que realmente ofrece es..."
   },
   "_Frost_InspectEquipmentMsg_inspectcoverage_head": {
-    "description": ">-"
+    "description": "En un principio, este equipo parece ofrecer %.0f Cobertura.\nTras examinar los detalles y las costuras, el Cobertura que realmente ofrece es..."
   },
   "_Frost_InspectEquipmentMsg_inspectextrascloak": {
     "description": "¿Este equipo también incluye una capa?"
@@ -169,22 +169,22 @@
     "description": "Ahora configurarás la protección del casco incluido."
   },
   "_Frost_InspectEquipmentMsg_inspectwarmth_body": {
-    "description": ">-"
+    "description": "A primera vista, este equipo parece proporcionar %.0f Calor.\nSin embargo, tras comprobar el forro del equipo, el Calor que realmente proporciona es..."
   },
   "_Frost_InspectEquipmentMsg_inspectwarmth_feet": {
-    "description": ">-"
+    "description": "A primera vista, este equipo parece proporcionar %.0f Calor.\nSin embargo, tras comprobar el forro del equipo, el Calor que realmente proporciona es..."
   },
   "_Frost_InspectEquipmentMsg_inspectwarmth_hands": {
-    "description": ">-"
+    "description": "A primera vista, este equipo parece proporcionar %.0f Calor.\nSin embargo, tras comprobar el forro del equipo, el Calor que realmente proporciona es..."
   },
   "_Frost_InspectEquipmentMsg_inspectwarmth_head": {
-    "description": ">-"
+    "description": "A primera vista, este equipo parece proporcionar %.0f Calor.\nSin embargo, tras comprobar el forro del equipo, el Calor que realmente proporciona es..."
   },
   "_Frost_InspectEquipmentMsg_inspect_cloak": {
-    "description": ">-"
+    "description": "En un principio, este equipo parece proporcionar %.0f Calor y %.0f Cobertura.\nTras examinar las costuras y el material de esta capa, lo que más se le parece es..."
   },
   "_Frost_InspectEquipmentMsg_root": {
-    "description": ">-"
+    "description": "CONDICIÓN\nExposición: %.0f%%  Humedad: %.0f%%\nPROTECCIÓN\nEquipo equipado: %.0f Calor, %.0f Cobertura\nProtección total: %.0f Calor, %.0f Cobertura"
   },
   "_Frost_InspectEquipmentMsg_select": {
     "description": "Selecciona una pieza del equipo que lleves puesto actualmente y que te gustaría modificar."
@@ -193,7 +193,7 @@
     "description": "No dispones de los materiales necesarios para lanzar este hechizo."
   },
   "_Frost_legacyconfig_activate_disabled": {
-    "description": ">-"
+    "description": "Activar o desactivar Frostfall\nSelecciona esta opción para activar o desactivar Frostfall y todas sus funciones.\nFrostfall está: desactivado"
   },
   "_Frost_legacyconfig_activate_donedisabled": {
     "description": "Frostfall se ha desactivado. Sal del menú para que el ajuste surta efecto."
@@ -202,205 +202,205 @@
     "description": "Se ha activado Frostfall. Sal del menú para que el ajuste surta efecto."
   },
   "_Frost_legacyconfig_activate_enabled": {
-    "description": ">-"
+    "description": "Activar o desactivar Frostfall\nSelecciona esta opción para activar o desactivar Frostfall y todas sus funciones.\nFrostfall está: Activado"
   },
   "_Frost_legacyconfig_activate_error": {
-    "description": ">-"
+    "description": "Frostfall no puede iniciarse en este momento.\nEstás inmovilizado o los controles están desactivados (por ejemplo, durante la introducción del juego). O bien, te encuentras en un interior.\nSal al exterior una vez que hayas terminado la secuencia de introducción del juego e inténtalo de nuevo."
   },
   "_Frost_legacyconfig_effects": {
-    "description": ">-"
+    "description": "Todas las opciones > Efectos\n(Página 1 de 3)\nSelecciona a continuación la función que deseas configurar."
   },
   "_Frost_legacyconfig_effects2": {
-    "description": ">-"
+    "description": "Todas las opciones > Efectos\n(Página 2 de 3)\nSelecciona a continuación la función que deseas configurar."
   },
   "_Frost_legacyconfig_effects3": {
-    "description": ">-"
+    "description": "Todas las opciones > Efectos\n(Página 3 de 3)\nSelecciona a continuación la función que deseas configurar."
   },
   "_Frost_legacyconfig_enduranceskill": {
-    "description": ">-"
+    "description": "Todas las opciones > Habilidad Resistencia\nSelecciona a continuación la función que deseas configurar."
   },
   "_Frost_legacyconfig_enduranceskillrespec": {
-    "description": ">-"
+    "description": "Reasignar puntos de habilidad\nSelecciona «Confirmar» para que se te devuelvan todos los puntos de habilidad gastados.\n¿Estás seguro de que quieres recuperar todos los puntos de habilidad Resistencia obtenidos para poder reasignarlos?"
   },
   "_Frost_legacyconfig_enduranceskillrestore": {
-    "description": ">-"
+    "description": "Restaurar progreso de habilidades\nEsta opción está pensada para recuperar el progreso de habilidades Resistencia que se haya perdido debido a un borrado completo de la partida guardada o a la desinstalación del mod.\nAumenta o reduce el número de puntos de habilidad que desees restaurar y, a continuación, selecciona «Confirmar y salir».\nRestaurar: %.0f puntos"
   },
   "_Frost_legacyconfig_enduranceskillrestoredone": {
     "description": "Puntos de habilidad restaurados correctamente."
   },
   "_Frost_legacyconfig_expcombat_off": {
-    "description": ">-"
+    "description": "Pausar Exposición en combate\nSi está activado, pausa los cambios a Exposición durante el combate (excepto cuando se recibe un impacto de hechizos).\nConfiguración actual: Desactivado"
   },
   "_Frost_legacyconfig_expcombat_on": {
-    "description": ">-"
+    "description": "Pausar Exposición en combate\nSi está activado, pausa los cambios a Exposición durante el combate (excepto cuando se recibe un impacto de hechizos).\nConfiguración actual: Activado"
   },
   "_Frost_legacyconfig_expdialogue_off": {
-    "description": ">-"
+    "description": "Pausa Exposición durante el diálogo\nSi está activado, los cambios de Exposición se pausarán al hablar con otros PNJ.\nConfiguración actual: Desactivado"
   },
   "_Frost_legacyconfig_expdialogue_on": {
-    "description": ">-"
+    "description": "Pausa de Exposición durante el diálogo\nSi está activado, los cambios de Exposición se pausarán al hablar con otros PNJ.\nConfiguración actual: Activado"
   },
   "_Frost_legacyconfig_explethality_off": {
-    "description": ">-"
+    "description": "Exposición Letalidad\nNada: No ocurre nada con el valor máximo de Exposición.\nRescate: Te desmayas y te despiertas en otro lugar. La opción más centrada en la historia.\nMuerte: Tú y tus seguidores perecéis.\nConfiguración actual: Nada"
   },
   "_Frost_legacyconfig_explethality_on": {
-    "description": ">-"
+    "description": "Exposición Letalidad\nNada: No ocurre nada con el valor máximo de Exposición.\nRescate: Te desmayas y te despiertas en otro lugar. La opción más centrada en la historia.\nMuerte: Tú y tus seguidores perecéis.\nConfiguración actual: Muerte"
   },
   "_Frost_legacyconfig_explethality_rescue": {
-    "description": ">-"
+    "description": "Exposición Letalidad\nNada: No ocurre nada con el valor máximo de Exposición.\nRescate: Te desmayas y te despiertas en otro lugar. La opción más centrada en la historia.\nMuerte: Tú y tus seguidores perecéis.\nConfiguración actual: Rescate"
   },
   "_Frost_legacyconfig_expmovement_off": {
-    "description": ">-"
+    "description": "Penalización de movimiento alta Exposición\nSi se activa, empezarás a moverte lentamente cuando estés «congelándote» y muy lentamente cuando estés «muriendo de frío».\nConfiguración actual: Desactivado"
   },
   "_Frost_legacyconfig_expmovement_on": {
-    "description": ">-"
+    "description": "Penalización de movimiento alta Exposición\nSi está activado, empezarás a moverte lentamente cuando estés «congelándote» y muy lentamente cuando estés «muriendo de frío».\nConfiguración actual: Activado"
   },
   "_Frost_legacyconfig_exposure": {
-    "description": ">-"
+    "description": "Todas las opciones > Exposición\n(Página 1 de 2)\nSelecciona a continuación la función que deseas configurar."
   },
   "_Frost_legacyconfig_exposure2": {
-    "description": ">-"
+    "description": "Todas las opciones > Exposición\n(Página 2 de 2)\nSelecciona a continuación la función que deseas configurar."
   },
   "_Frost_legacyconfig_exposurerate": {
-    "description": ">-"
+    "description": "Velocidad Exposición\nAjusta la velocidad general de Exposición. Varía entre 0,0x y 3,0x (por defecto: 1,0x).\nVelocidad: %.1fx"
   },
   "_Frost_legacyconfig_expvampirism_immortal": {
-    "description": ">-"
+    "description": "vampiro Comportamiento\nMortal: Exposición te afecta con normalidad, incluso como vampiro.\nSobrenatural: Eres inmune a Congelación y obtienes +100 Calor. Las penalizaciones siguen aplicándose.\nInmortal: Eres inmune a Congelación y no puedes sucumbir a Exposición. Las penalizaciones siguen aplicándose.\nConfiguración actual: Inmortal"
   },
   "_Frost_legacyconfig_expvampirism_mortal": {
-    "description": ">-"
+    "description": "vampiro Comportamiento\nMortal: Exposición te afecta con normalidad, incluso como vampiro.\nSobrenatural: Eres inmune a Congelación y obtienes +100 Calor. Las penalizaciones siguen aplicándose.\nInmortal: Eres inmune a Congelación y no puedes sucumbir a Exposición. Las penalizaciones siguen aplicándose.\nConfiguración actual: Mortal"
   },
   "_Frost_legacyconfig_expvampirism_supernatural": {
-    "description": ">-"
+    "description": "vampiro Comportamiento\nMortal: Exposición te afecta con normalidad, incluso como vampiro.\nSobrenatural: Eres inmune a Congelación y obtienes +100 Calor. Las penalizaciones siguen aplicándose.\nInmortal: Eres inmune a Congelación y no puedes sucumbir a Exposición. Las penalizaciones siguen aplicándose.\nConfiguración actual: Sobrenatural"
   },
   "_Frost_legacyconfig_expwater_off": {
-    "description": ">-"
+    "description": "El agua gélida es letal\nSi está activado, estar en agua gélida puede incapacitarte o matarte. Si está desactivado, el agua fría sigue mermando tu resistencia.\nConfiguración actual: Desactivado"
   },
   "_Frost_legacyconfig_expwater_on": {
-    "description": ">-"
+    "description": "El agua gélida es letal\nSi está activado, estar en agua gélida puede incapacitarte o matarte. Si está desactivado, el agua fría sigue mermando tu resistencia.\nConfiguración actual: Activado"
   },
   "_Frost_legacyconfig_fasttravel_off": {
-    "description": ">-"
+    "description": "Desplazamiento rápido\nSi el desplazamiento rápido está activado o no.\nEsta configuración puede tardar hasta 5 segundos en surtir efecto después de cambiarla.\nDesplazamiento rápido: Activado"
   },
   "_Frost_legacyconfig_fasttravel_on": {
-    "description": ">-"
+    "description": "Desplazamiento rápido\nSi el desplazamiento rápido está activado o no.\nEsta configuración puede tardar hasta 5 segundos en surtir efecto tras cambiarla.\nDesplazamiento rápido: Desactivado"
   },
   "_Frost_legacyconfig_firsttime": {
-    "description": ">-"
+    "description": "¿Iniciar Frostfall?\n(Podrás configurar los ajustes una vez finalizado el arranque utilizando esta función de nuevo.)"
   },
   "_Frost_legacyconfig_fxfolloweranim_off": {
-    "description": ">-"
+    "description": "Animaciones de calentamiento de manos de los compañeros\nSi se activa, los compañeros (hasta 3) se reunirán alrededor de fuentes de calor y se calentarán las manos cuando lo haga el jugador. Requiere que las animaciones de calentamiento de manos del jugador estén configuradas en «Automático» o «A petición».\nConfiguración actual: Desactivado"
   },
   "_Frost_legacyconfig_fxfolloweranim_on": {
-    "description": ">-"
+    "description": "Animaciones de calentamiento de manos de los compañeros\nSi se activa, los compañeros (hasta 3) se reunirán alrededor de fuentes de calor y se calentarán las manos cuando lo haga el jugador. Requiere que las animaciones de calentamiento de manos del jugador estén configuradas en «Automático» o «A petición».\nConfiguración actual: Activado"
   },
   "_Frost_legacyconfig_fxforcefeedback_off": {
-    "description": ">-"
+    "description": "Retroalimentación del mando\nNotarás un efecto de escalofrío cuando comiences a «congelarte» o a «morirte de frío». También sentirás un latido cuando nades en aguas gélidas.\nConfiguración actual: Desactivado"
   },
   "_Frost_legacyconfig_fxforcefeedback_on": {
-    "description": ">-"
+    "description": "Retroalimentación del mando\nNotarás un efecto de escalofrío cuando comiences a «congelarte» o a «morirte de frío». También sentirás un latido cuando nades en aguas gélidas.\nConfiguración actual: Activado"
   },
   "_Frost_legacyconfig_fxfrost_off": {
-    "description": ">-"
+    "description": "Player Frost Shader\nActiva o desactiva el efecto de escarcha que se ve en el jugador a niveles altos de Exposición. En general, es compatible con otros mods que añaden efectos de escarcha para el jugador.\nConfiguración actual: Desactivado"
   },
   "_Frost_legacyconfig_fxfrost_on": {
-    "description": ">-"
+    "description": "Player Frost Shader\nActiva o desactiva el efecto de escarcha que se ve en el jugador a niveles altos de Exposición. En general, es compatible con otros mods que añaden efectos de escarcha para el jugador.\nConfiguración actual: Activado"
   },
   "_Frost_legacyconfig_fxISM_off": {
-    "description": ">-"
+    "description": "Efectos a pantalla completa\nActiva o desactiva los efectos a pantalla completa que se ven con niveles altos de Exposición.\nConfiguración actual: Desactivado"
   },
   "_Frost_legacyconfig_fxISM_on": {
-    "description": ">-"
+    "description": "Efectos a pantalla completa\nActiva o desactiva los efectos a pantalla completa que se ven con niveles altos de Exposición.\nConfiguración actual: Activado"
   },
   "_Frost_legacyconfig_fxplayeranim_auto": {
-    "description": ">-"
+    "description": "Animaciones de calentamiento de manos del jugador\nDesactivado: Nunca te calentarás las manos.\nAutomático: Empezarás a calentarte las manos automáticamente cuando te encuentres frente a un fuego. Debes estar de pie en modo tercera persona con las armas enfundadas.\nAviso: Se te indicará que te calientes las manos cuando te encuentres frente a un fuego, incluso en modo primera persona. Debes estar de pie con las armas enfundadas.\nConfiguración actual: Automático"
   },
   "_Frost_legacyconfig_fxplayeranim_off": {
-    "description": ">-"
+    "description": "Animaciones de calentamiento de manos del jugador\nDesactivado: Nunca te calentarás las manos.\nAutomático: Empezarás a calentarte las manos automáticamente cuando te encuentres frente a un fuego. Debes estar de pie en modo tercera persona con las armas enfundadas.\nAviso: Se te pedirá que te calientes las manos cuando te encuentres frente a un fuego, incluso en modo primera persona. Debes estar de pie con las armas enfundadas.\nConfiguración actual: Desactivado"
   },
   "_Frost_legacyconfig_fxplayeranim_prompt": {
-    "description": ">-"
+    "description": "Animaciones de calentamiento de manos del jugador\nDesactivado: Nunca te calentarás las manos.\nAutomático: Empezarás a calentarte las manos automáticamente cuando te encuentres frente a un fuego. Debes estar de pie en modo tercera persona con las armas enfundadas.\nAviso: Se te pedirá que te calientes las manos cuando te encuentres frente a un fuego, incluso en modo primera persona. Debes estar de pie con las armas enfundadas.\nConfiguración actual: Aviso"
   },
   "_Frost_legacyconfig_fxsound_off": {
-    "description": ">-"
+    "description": "Efectos de sonido\nSi está activado, se reproducirá un efecto de sonido de escalofrío cuando comiences a «congelarte» o a «morirte de frío».\nConfiguración actual: Desactivado"
   },
   "_Frost_legacyconfig_fxsound_on": {
-    "description": ">-"
+    "description": "Efectos de sonido\nSi está activado, se reproducirá un efecto de sonido de escalofrío cuando comiences a «congelarte» o a «morir de frío».\nConfiguración actual: Activado"
   },
   "_Frost_legacyconfig_fxwet_off": {
-    "description": ">-"
+    "description": "Jugador Humedad Shader\nActiva o desactiva el efecto de gotas de agua que se ve en el jugador cuando está mojado. Si utilizas otro mod que muestre efectos de jugador mojado, desactiva esta opción para obtener los mejores resultados visuales.\nConfiguración actual: Desactivado"
   },
   "_Frost_legacyconfig_fxwet_on": {
-    "description": ">-"
+    "description": "Jugador Humedad Shader\nActiva o desactiva el efecto de gotas de agua que se ve en el jugador cuando está mojado. Si utilizas otro mod que muestre efectos de jugador mojado, desactiva esta opción para obtener los mejores resultados visuales.\nConfiguración actual: Activado"
   },
   "_Frost_legacyconfig_msgattributevalues_off": {
-    "description": ">-"
+    "description": "Valores de atributos en Sentido del clima\nSi se activa, Sentido del clima mostrará tus porcentajes exactos de Exposición y Humedad.\nConfiguración actual: Desactivado"
   },
   "_Frost_legacyconfig_msgattributevalues_on": {
-    "description": ">-"
+    "description": "Valores de atributos en Sentido del clima\nSi está activado, Sentido del clima mostrará tus porcentajes exactos de Exposición y Humedad.\nConfiguración actual: Activado"
   },
   "_Frost_legacyconfig_msgcondition_off": {
-    "description": ">-"
+    "description": "Notificaciones de cambio de estado\nSi se activa, recibirás notificaciones periódicas sobre los cambios en tu estado (Exposición y Humedad).\nADVERTENCIA: Esta es la principal forma en que Frostfall te avisa del empeoramiento del estado del jugador. ¡Desactívalo bajo tu propia responsabilidad!\nConfiguración actual: Desactivado"
   },
   "_Frost_legacyconfig_msgcondition_on": {
-    "description": ">-"
+    "description": "Notificaciones de cambio de estado\nSi está activado, recibirás notificaciones periódicas sobre los cambios en tu estado (Exposición y Humedad).\nADVERTENCIA: Esta es la principal forma en que Frostfall te avisa del empeoramiento del estado del jugador. ¡Desactívalo bajo tu propia responsabilidad!\nConfiguración actual: Activado"
   },
   "_Frost_legacyconfig_msgequipsummary_off": {
-    "description": ">-"
+    "description": "Totales de Calor / Cobertura\nSi se activa, recibirás una notificación con el total de Calor y Cobertura cada vez que cambies de equipamiento.\nConfiguración actual: Desactivado"
   },
   "_Frost_legacyconfig_msgequipsummary_on": {
-    "description": ">-"
+    "description": "Totales de Calor / Cobertura\nSi está activado, recibirás una notificación con el total de Calor y Cobertura cada vez que cambies de equipamiento.\nConfiguración actual: Activado"
   },
   "_Frost_legacyconfig_msgequipvalues_off": {
-    "description": ">-"
+    "description": "Valores de Calor / Cobertura al equiparse\nSi está activado, recibirás una notificación que describe los valores de Calor y Cobertura que proporciona el equipo que te equipas.\nConfiguración actual: Desactivado"
   },
   "_Frost_legacyconfig_msgequipvalues_on": {
-    "description": ">-"
+    "description": "Valores de Calor / Cobertura al equiparse\nSi está activado, recibirás una notificación que describe los valores de Calor y Cobertura que proporciona el equipo que te equipas.\nConfiguración actual: Activado"
   },
   "_Frost_legacyconfig_msgweather_off": {
-    "description": ">-"
+    "description": "Notificaciones de cambio de tiempo\nSi se activa, recibirás notificaciones descriptivas sobre los cambios en las condiciones meteorológicas poco antes de que se produzcan.\nConfiguración actual: Desactivado"
   },
   "_Frost_legacyconfig_msgweather_on": {
-    "description": ">-"
+    "description": "Notificaciones de cambio de tiempo\nSi está activado, recibirás notificaciones descriptivas sobre los cambios en las condiciones meteorológicas poco antes de que se produzcan.\nConfiguración actual: Activado"
   },
   "_Frost_legacyconfig_notifications": {
-    "description": ">-"
+    "description": "Todas las opciones > Notificaciones\n(Página 1 de 2)\nSelecciona a continuación la función que deseas configurar."
   },
   "_Frost_legacyconfig_notifications2": {
-    "description": ">-"
+    "description": "Todas las opciones > Notificaciones\n(Página 2 de 2)\nSelecciona a continuación la función que deseas configurar."
   },
   "_Frost_legacyconfig_options": {
-    "description": ">-"
+    "description": "Todas las opciones\nSelecciona a continuación la función que deseas configurar."
   },
   "_Frost_legacyconfig_options2": {
-    "description": ">-"
+    "description": "Todas las opciones\nSelecciona a continuación la función que deseas configurar."
   },
   "_Frost_legacyconfig_preset": {
-    "description": ">-"
+    "description": "Configuraciones predefinidas\nConfigura la experiencia que desees con Frostfall activando una configuración predefinida. Al activar una, configuras muchas opciones de juego a la vez. Aún así, puedes cambiar cada opción individualmente seleccionando «Todas las opciones» en el menú de opciones de Frostfall.\nSelecciona una configuración predefinida a continuación para obtener más información."
   },
   "_Frost_legacyconfig_presetapplied": {
     "description": "La configuración preestablecida se ha aplicado correctamente y tus ajustes se han modificado."
   },
   "_Frost_legacyconfig_preset_hardcore": {
-    "description": ">-"
+    "description": "Hardcore\nPara los auténticos entusiastas del modo de supervivencia. Viajar lleva tiempo, el clima es implacable y el Exposición es una preocupación incluso durante el combate.\nLa tasa de Exposición es normal (1,0x)\nAl alcanzar el máximo de Exposición, morirás.\nEl desplazamiento rápido está desactivado.\nEl agua helada es letal.\nEl Exposición está activo durante el combate.\nTe moverás lentamente con un Exposición alto."
   },
   "_Frost_legacyconfig_preset_immersive": {
-    "description": ">-"
+    "description": "Inmersivo\nEste ajuste está diseñado para añadir inmersión y un pequeño desafío adicional, evitando al mismo tiempo interrumpir la jugabilidad.\nLa tasa Exposición es ligeramente inferior a la normal (0,8x).\nCon el Exposición al máximo, no te desmayarás.\nEl desplazamiento rápido está habilitado.\nEl agua helada no es letal.\nEl Exposición se pausa durante el combate.\nTe moverás con normalidad con un Exposición alto."
   },
   "_Frost_legacyconfig_preset_standard": {
-    "description": ">-"
+    "description": "Hielo y valor\nEsta es la configuración predeterminada. Debes planificar con antelación, llevar ropa y armadura de abrigo, y montar campamento cuando sea necesario.\nEl índice Exposición es normal (1,0x)\nAl alcanzar el máximo Exposición, te desmayarás y te despertarás en otro lugar.\nEl desplazamiento rápido está habilitado.\nEl agua helada es letal.\nEl Exposición se pausa durante el combate.\nTe moverás lentamente con un Exposición alto."
   },
   "_Frost_legacyconfig_root": {
-    "description": ">-"
+    "description": "Opciones de Frostfall\nSelecciona «Activar o desactivar Frostfall» para activar o desactivar todo el mod.\nSelecciona «Configuraciones predefinidas» para elegir una configuración predefinida, que ajusta todo el mod de una sola vez según tus preferencias.\nSelecciona «Todas las opciones» para ver y modificar cada una de las opciones disponibles."
   },
   "_Frost_legacyconfig_travelwaiting": {
-    "description": ">-"
+    "description": "Todas las opciones > Desplazamiento y espera\nSelecciona a continuación la función que deseas configurar."
   },
   "_Frost_legacyconfig_tutorials_off": {
-    "description": ">-"
+    "description": "Mostrar tutoriales\nSi está activada, Frostfall mostrará determinados mensajes de tutorial cuando sea relevante según el contexto. Si ya eres un jugador experimentado de Frostfall, puedes desactivar esta función sin problema.\nConfiguración actual: Desactivada"
   },
   "_Frost_legacyconfig_tutorials_on": {
-    "description": ">-"
+    "description": "Mostrar tutoriales\nSi está activada, Frostfall mostrará determinados mensajes tutoriales cuando sea relevante según el contexto. Si ya eres un jugador experimentado de Frostfall, puedes desactivar esta función sin problema.\nConfiguración actual: Activada"
   },
   "_Frost_legacyconfig_tutorials_resetconfirm": {
     "description": "¿Restablecer todos los tutoriales?"
@@ -409,10 +409,10 @@
     "description": "Se han restablecido los tutoriales."
   },
   "_Frost_legacyconfig_waiting_off": {
-    "description": ">-"
+    "description": "Esperar al aire libre\nActiva o desactiva la posibilidad de esperar al aire libre. Si se desactiva, podrás seguir esperando en interiores. Esta configuración puede tardar hasta 5 segundos en surtir efecto tras cambiarla.\nADVERTENCIA: Desactivar la espera al aire libre también desactivará el viaje rápido.\nConfiguración actual: Activado"
   },
   "_Frost_legacyconfig_waiting_on": {
-    "description": ">-"
+    "description": "Esperar al aire libre\nActiva o desactiva la posibilidad de esperar al aire libre. Si se desactiva, podrás seguir esperando en interiores. Esta configuración puede tardar hasta 5 segundos en surtir efecto tras cambiarla.\nADVERTENCIA: Desactivar la espera al aire libre también desactivará el viaje rápido.\nConfiguración actual: Desactivado"
   },
   "_Frost_MakeshiftCamp_Menu": {
     "description": "Tienes tu saco de dormir y suficientes ramas y ropa de cama para construir un refugio sencillo. ¿Acampamos aquí?"
@@ -421,22 +421,22 @@
     "description": "Aumento del progreso de la ventaja Resistencia"
   },
   "_Frost_PerkDesc_Adaptation": {
-    "description": ">-"
+    "description": "Aumentar la puntuación de Calor en %.0f.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%"
   },
   "_Frost_PerkDesc_FrostWarding": {
-    "description": ">-"
+    "description": "El aumento de Exposición procedente de los hechizos y ataques de hielo se reduce en %.0f%%.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%"
   },
   "_Frost_PerkDesc_GlacialSwimmer": {
-    "description": ">-"
+    "description": "Puedes nadar más tiempo en aguas gélidas %.0f%%, y ya no te resta resistencia.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%"
   },
   "_Frost_PerkDesc_InnerFire": {
-    "description": ">-"
+    "description": "Una vez al día, arrodíllate y entra en un estado meditativo que evita que tu Exposición supere el nivel %.0f%% (Congelación) en cualquier condición meteorológica. El movimiento y recibir un impacto anulan el efecto.\nRango: %.0f/%.0f\nVentajas para aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%"
   },
   "_Frost_PerkDesc_WellInsulated": {
-    "description": ">-"
+    "description": "Aumenta el Calor de todo el equipamiento equipado en %.0f%% si se lleva armadura o ropa en todas las ranuras: cabeza, pecho, manos y pies.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%"
   },
   "_Frost_PerkDesc_Windbreaker": {
-    "description": ">-"
+    "description": "Aumenta el Cobertura de todo el equipamiento equipado en %.0f%% si se lleva armadura o ropa en todas las ranuras: cabeza, pecho, manos y pies.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%"
   },
   "_Frost_PerkEarned": {
     "description": "Ventaja Resistencia disponible"
@@ -520,10 +520,10 @@
     "description": "Total Calor: %.0f, Total Cobertura: %.0f"
   },
   "_Frost_ReleaseNotes_3_3_1": {
-    "description": ">-"
+    "description": "NOTAS DEL PARCHE Frostfall 3.3.1\n- Ya están disponibles los hechizos de capa vinculados.\n- Se ha añadido la habilidad «Inspeccionar equipo» para personalizar la protección.\n- Se ha corregido un error que provocaba el cierre forzado del juego y el retorno al escritorio o a la pantalla de inicio de Xbox al salir al menú principal.\n- La habilidad Resistencia ahora progresa 25%% más rápido.\n- Docenas de correcciones de errores y mejoras.\nPara ver las notas completas del parche, consulta http://ow.ly/aLWy306fQ75"
   },
   "_Frost_ReleaseNotes_3_4": {
-    "description": ">-"
+    "description": "NOTAS DEL PARCHE 3.4 DE Frostfall\n- Se ha corregido un error por el que Exposición no superaba los 60%%.\n- La cima de Alto Hrothgar ya no es mortal debido al frío.\n- Se ha corregido un error que impedía crear Campfire.\n- Se ha mejorado el rendimiento.\n- Se ha mejorado la estabilidad del juego durante el combate.\nPara consultar las notas completas del parche, visita http://ow.ly/aLWy306fQ75"
   },
   "_Frost_RescueMsg_A_1": {
     "description": "Antes de sucumbir por completo a Exposición, un cazador cercano te descubre mientras te aventuras en busca de presas. Te despiertas y te encuentras en su campamento, con congelaciones, pero por lo demás ileso."
