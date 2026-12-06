@@ -62,7 +62,7 @@ function replaceButtons(text, buttons) {
   if (start < 0) return { text, replaced: 0 };
   let end = lines.length;
   for (let i = start + 1; i < lines.length; i++) {
-    if (/^\S/.test(lines[i])) { end = i; break; }
+    if (/^[A-Za-z]/.test(lines[i])) { end = i; break; }
   }
   const indexes = [];
   for (let i = start + 1; i < end; i++) {
