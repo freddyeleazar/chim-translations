@@ -4,8 +4,11 @@ const file = 'src/vcpkg.json';
 const json = JSON.parse(fs.readFileSync(file, 'utf8'));
 
 json.dependencies = (json.dependencies ?? []).map((dep) => {
-  if (dep && typeof dep === 'object' && (dep.name === 'spdlog' || dep.name === 'fmt')) {
-    return { name: dep.name };
+  if (dep && typeof dep === 'object' && dep.name === 'spdlog') {
+    return { name: 'spdlog', features: ['wchar'] };
+  }
+  if (dep && typeof dep === 'object' && dep.name === 'fmt') {
+    return { name: 'fmt' };
   }
   return dep;
 });
