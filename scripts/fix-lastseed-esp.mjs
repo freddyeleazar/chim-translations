@@ -120,7 +120,9 @@ for (const id of Object.keys(map)) {
   entry.bookText = entry.bookText
     .replace(/<font face="\$HandwrittenFont">I (?=\p{Ll})/u, '<font face="$HandwrittenFont">')
     .replace(/<font face="\$HandwrittenFont">Traveler,/i, '<font face="$HandwrittenFont">Viajero,')
-    .replace(/(<font face="\$HandwrittenFont">)(\p{Ll})/u, (m, tag, letter) => tag + letter.toUpperCase());
+    .replace(/(<font face="\$HandwrittenFont">)(\p{Ll})/u, (m, tag, letter) => tag + letter.toUpperCase())
+    .replace(/Te encontró (?=\p{Ll})/u, 'Te encontré ')
+    .replace('En cuanto lleguemos allí, te dejaremos allí.', 'En cuanto lleguemos, te dejaremos en la posada local.');
 }
 
 // --- Food and drink item names.
