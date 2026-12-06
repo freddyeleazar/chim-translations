@@ -126,7 +126,7 @@ if (guide?.bookText) {
       if (text === 'Carrera Blanca Esperar') return line.replace(text, 'Carrera Blanca');
       if (text === 'la Grieta') return line.replace(text, 'La Grieta');
       if (text === 'la Cuenca') return line.replace(text, 'La Cuenca');
-      if (text === 'MAGIC') return line.replace(text, 'MAGIA');
+      if (text === '<p align="center">MAGIC') return line.replace('MAGIC', 'MAGIA');
       return line.replace('de el Pálido', 'del Pálido');
     })
     .join('\n');
@@ -160,6 +160,47 @@ for (const id of Object.keys(map)) {
     .replace(/<font face="\$HandwrittenFont">I (?=[a-záéíóúñ])/i, '<font face="$HandwrittenFont">')
     .replace(/<font face="\$HandwrittenFont">Traveler,/i, '<font face="$HandwrittenFont">Viajero,')
     .replace(/(<font face="\$HandwrittenFont">)([a-záéíóúñ])/, (m, tag, letter) => tag + letter.toUpperCase());
+}
+
+// --- Scrolls: one consistent name per spell.
+const scrollFixes = {
+  _Frost_ScrollBask: 'Pergamino de deleitarse',
+  _Frost_ScrollBearskin: 'Pergamino de piel de oso',
+  _Frost_ScrollBoundCloakGreater: 'Pergamino de capa encantada, superior',
+  _Frost_ScrollBoundCloakLesser: 'Pergamino de capa encantada, menor',
+  _Frost_ScrollConjureShelterGreater: 'Pergamino de conjurar refugio, mayor',
+  _Frost_ScrollConjureShelterLesser: 'Pergamino de conjurar refugio, menor',
+  _Frost_ScrollFoxskin: 'Pergamino de piel de zorro',
+  _Frost_ScrollKindle: 'Pergamino de encender',
+  _Frost_ScrollRevel: 'Pergamino de regocijarse',
+  _Frost_ScrollSoothe: 'Pergamino de calmar',
+  _Frost_ScrollVaporBlast: 'Pergamino de estallido de vapor',
+  _Frost_ScrollWolfskin: 'Pergamino de piel de lobo',
+};
+for (const [id, name] of Object.entries(scrollFixes)) setName(id, name);
+setName('_Frost_Help_Shelter', 'Fuego y refugio');
+
+// --- Gender agreement and a few leftovers across descriptions and book text.
+function polish(value) {
+  return String(value)
+    .replace(/\bel Cobertura\b/g, 'la Cobertura')
+    .replace(/\bEl Cobertura\b/g, 'La Cobertura')
+    .replace(/Equipo .Worn Hands./g, 'Equipo desgastado para las manos');
+}
+for (const entry of Object.values(map)) {
+  if (entry.description) entry.description = polish(entry.description);
+  if (entry.bookText) entry.bookText = polish(entry.bookText);
+}
+if (guide?.bookText) {
+  guide.bookText = guide.bookText
+    .replace(/conocidos como .Holds./, 'conocidos como «comarcas»')
+    .replace(/Cada Hold\b/g, 'Cada comarca');
+}
+if (map._Frost_FirstStartup_1?.description) {
+  map._Frost_FirstStartup_1.description = map._Frost_FirstStartup_1.description.replace(
+    'el Guía del superviviente a Skyrim',
+    'la Guía de supervivencia de Skyrim',
+  );
 }
 
 // --- A handful of descriptions that still had English terms.
