@@ -33,7 +33,20 @@ function replaceField(text, field, value) {
     }
   }
   if (valueIndex < 0) return { text, replaced: false };
-  lines[valueIndex] = `  Value: ${quote(value)}`;
+  const valueIndent = lines[valueIndex].match(/^\s*/)[0].length;
+  const valueText = lines[valueIndex].replace(/^\s+Value:\s*/, '');
+  let end = valueIndex + 1;
+  while (end < lines.length) {
+    const line = lines[end];
+    if (!line.trim()) { end++; continue; }
+    if (line.match(/^\s*/)[0].length > valueIndent) { end++; continue; }
+    break;
+  }
+  if (/^[|>][-+]?\s*$/.test(valueText) || end > valueIndex + 1) {
+    lines.splice(valueIndex, end - valueIndex, `  Value: ${JSON.stringify(value)}`);
+  } else {
+    lines[valueIndex] = `  Value: ${quote(value)}`;
+  }
   return { text: lines.join('\n'), replaced: true };
 }
 
