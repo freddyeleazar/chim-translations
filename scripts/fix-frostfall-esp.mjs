@@ -194,7 +194,14 @@ for (const entry of Object.values(map)) {
 if (guide?.bookText) {
   guide.bookText = guide.bookText
     .replace(/conocidos como .Holds./, 'conocidos como «comarcas»')
+    .replace(/conocidas como «comarcas»/, 'conocidos como «comarcas»')
     .replace(/Cada Hold\b/g, 'Cada comarca');
+}
+if (map._Frost_RescueLetterSpouse?.bookText) {
+  map._Frost_RescueLetterSpouse.bookText = map._Frost_RescueLetterSpouse.bookText.replace(
+    /Te encontró tirado/,
+    'Te encontré tirado',
+  );
 }
 if (map._Frost_FirstStartup_1?.description) {
   map._Frost_FirstStartup_1.description = map._Frost_FirstStartup_1.description.replace(
