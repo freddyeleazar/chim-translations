@@ -1,0 +1,11 @@
+{
+  "_frost_makeshiftcamp.pex": {
+    "To make camp you need 4 Branches (": "Para acampar necesitas 4 ramas (",
+    ") and 2 Linen Wraps (": ") y 2 envoltorios de lino (",
+    "The leather camp needs 4 Branches, 1 Linen Wrap and 2 Leather.": "El campamento de cuero necesita 4 ramas, 1 envoltorio de lino y 2 cueros.",
+    "The ground here is too uneven for the leather camp.": "El terreno de aquí es demasiado irregular para el campamento de cuero."
+  },
+  "_frost_woodpilenodecontroller.pex": {
+    "You cannot store that in a firewood pile.": "No puedes guardar eso en un montón de leña."
+  }
+}
