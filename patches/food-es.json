@@ -66,8 +66,8 @@
   "picante": "spiced",
   "crudo": "raw",
   "cruda": "raw",
-  "envenenado": "poison",
-  "envenenada": "poison",
+  "envenenado": "poisoned",
+  "envenenada": "poisoned",
   "carne": "meat",
   "carnes": "meat",
   "ternera": "beef",
@@ -258,5 +258,7 @@
   "salazon": "salted",
   "pastelito": "pastry",
   "golosina": "treat",
-  "golosinas": "treat"
+  "golosinas": "treat",
+  "espino": "briar",
+  "boniato": "yam"
 }
