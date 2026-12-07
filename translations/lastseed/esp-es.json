@@ -1281,7 +1281,7 @@
     ]
   },
   "_Seed_Campfire_Skill_IronStomach": {
-    "description": "PELEAZURO BORRACHO\nRecibes una bonificación al daño sin armas y a la resistencia al daño cuando estás borracho o muy borracho.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
+    "description": "PELEÓN BORRACHO\nRecibes una bonificación al daño sin armas y a la resistencia al daño cuando estás borracho o muy borracho.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
     "buttons": [
       "Elige una habilidad",
       "Acerca de Provisioning",
@@ -1289,7 +1289,7 @@
     ]
   },
   "_Seed_Campfire_Skill_Outdoorsman": {
-    "description": "OUTDOORSMAN\nConsigue la capacidad de descansar bien mientras duermes al aire libre.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
+    "description": "AMANTE DE LA NATURALEZA\nConsigue la capacidad de descansar bien mientras duermes al aire libre.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
     "buttons": [
       "Elige una habilidad",
       "Acerca de Provisioning",
@@ -2223,7 +2223,7 @@
     "description": "Disfrutas de una comida caliente y sustanciosa."
   },
   "_Seed_PerkAdvancement": {
-    "description": "Se ha aumentado el progreso de la ventaja «Provisioning»."
+    "description": "Ha aumentado el progreso de la ventaja de Abastecimiento."
   },
   "_Seed_PerkEarned": {
     "description": "Perks de aprovisionamiento disponibles"
@@ -4044,7 +4044,7 @@
     "name": "Peleón borracho"
   },
   "_Seed_PN_Provisioning_3_SkoomaFiend": {
-    "name": "skooma Fiend"
+    "name": "Adicto al skooma"
   },
   "_Seed_PN_Provisioning_4_Preservationist": {
     "name": "Conservacionista"
@@ -4209,7 +4209,7 @@
       "foodMedium": " (Normal)",
       "foodFilling": " (Contundente)",
       "foodHearty": " (Abundante)",
-      "drinkWeak": " (Débil)",
+      "drinkWeak": " (Suave)",
       "drinkModerate": " (Grado medio)",
       "drinkStrong": " (Fuerte)",
       "DiseaseContracted": "He contraído ",
