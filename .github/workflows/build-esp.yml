@@ -26,6 +26,13 @@ jobs:
           Write-Host "Spriggit: $($exe.FullName)"
           dotnet --info
 
+      - name: Add UI game-setting overrides
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path src/src/esp/LastSeed/GameSettings | Out-Null
+          Copy-Item translations/lastseed/overrides/GameSettings/*.yaml src/src/esp/LastSeed/GameSettings/ -Force
+          Get-ChildItem src/src/esp/LastSeed/GameSettings
+
       - name: Apply ESP translation
         run: node scripts/apply-esp-es.mjs --source src/src/esp/LastSeed --map translations/lastseed/esp-es.json
 
