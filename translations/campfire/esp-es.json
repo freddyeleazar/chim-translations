@@ -1,0 +1,1921 @@
+{
+  "_Camp_BetaMessage": {
+    "description": "¡Gracias por probar la beta de Campfire %.2f!\nEsta versión está destinada exclusivamente a fines de prueba. Por favor, no guardes tu partida ni utilices esta versión para un uso a largo plazo.\nEnvía todos tus comentarios e informes de errores a la página de Campfire en Nexus.\n¡Gracias! -- Chesko",
+    "buttons": [
+      "De acuerdo"
+    ]
+  },
+  "_Camp_BranchHarvestSuccess": {
+    "description": "Encuentras %.0f ramas."
+  },
+  "_Camp_CampfireModeSelect": {
+    "description": "¿Cómo quieres construir las hogueras?\n\nRápido: se necesitan 4 leñas o madera muerta. La hoguera se enciende en un solo paso.\n\nRealista: debes usar yesca y combustible inicial, y encender la hoguera requiere habilidad y tiempo. La hoguera se enciende en varios pasos que influyen en el resultado.\n\n(Puedes cambiar esta configuración en cualquier momento mediante el poder Opciones: Campfire o el MCM.)",
+    "buttons": [
+      "Rápido",
+      "Realista"
+    ]
+  },
+  "_Camp_CampfireNoFuelMsg": {
+    "description": "Necesitas 4 leñas o madera muerta para construir una hoguera."
+  },
+  "_Camp_CampfireQuickBurnedOutMenu": {
+    "description": "¿Qué haces?",
+    "buttons": [
+      "Encender",
+      "Destruir",
+      "Atrás"
+    ]
+  },
+  "_Camp_Campfire_LightFail": {
+    "description": "La yesca no ha conseguido encender el combustible."
+  },
+  "_Camp_Campfire_LitError": {
+    "description": "Para utilizarlo, la hoguera debe estar encendida."
+  },
+  "_Camp_Campfire_Menu": {
+    "description": "¿Qué haces?\n(%.0f horas, %.0f minutos restantes.)",
+    "buttons": [
+      "Usar",
+      "Sentarse",
+      "Hablar con...",
+      "Apagar",
+      "Destruir",
+      "Colocar olla de cocina",
+      "Habilidades",
+      "Levantarse",
+      "Atrás"
+    ]
+  },
+  "_Camp_Campfire_MenuNoTime": {
+    "description": "¿Qué haces?",
+    "buttons": [
+      "Usar",
+      "Sentarse",
+      "Hablar con...",
+      "Apagar",
+      "Destruir",
+      "Colocar olla de cocina",
+      "Habilidades",
+      "Levantarse",
+      "Atrás"
+    ]
+  },
+  "_Camp_Campfire_RefundFuelMsg": {
+    "description": "Recoges todo el combustible que no hayas gastado."
+  },
+  "_Camp_Campfire_RefundFuelMsgSpent": {
+    "description": "No quedaba combustible sin consumir que se pudiera recuperar."
+  },
+  "_Camp_Campfire_SitError": {
+    "description": "No hay ningún sitio donde sentarse."
+  },
+  "_Camp_Campfire_Skill_Camping": {
+    "description": "ACAMPADA\nLos campistas experimentados pueden encender una hoguera incluso en las peores condiciones meteorológicas y aprovechar mejor el entorno que les rodea.\nEnciende hogueras y duerme en tienda de campaña (una vez al día) para ganar ventajas. Cada nueva ventaja requiere unas cuantas acciones más.\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
+    "buttons": [
+      "Atrás"
+    ]
+  },
+  "_Camp_Campfire_Skill_Endurance": {
+    "description": "RESISTENCIA\nEl arte de soportar los elementos. Sobrevive más tiempo en condiciones de frío y humedad y saca mayor partido al equipo desgastado.\nPasa tiempo bajo la lluvia o en climas fríos para conseguir ventajas. Cada nueva ventaja requiere pasar un poco más de tiempo.\nVentajas que se pueden aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
+    "buttons": [
+      "Atrás"
+    ]
+  },
+  "_Camp_Campfire_Skill_Fishing": {
+    "description": "PESCA\nEl arte de capturar peces de todas las formas y tamaños. Los expertos en pesca consiguen capturas más grandes y hacen un uso más eficaz de sus cañas, cebos y redes.\nPesca para ganar ventajas. Cada nueva ventaja requiere unas cuantas capturas más.\nVentajas que aumentar: %.0f\nProgreso hasta la siguiente ventaja: %.0f%%",
+    "buttons": [
+      "Atrás"
+    ]
+  },
+  "_Camp_Campfire_Skill_Provisioning": {
+    "description": "ABASTECIMIENTO\nLas técnicas de cocina, caza con trampas y conservación de alimentos para mantenerse sano y descansado mientras se viaja o se está en plena naturaleza.\nCocina comida para conseguir ventajas. Cada nueva ventaja requiere unas cuantas comidas más.\nVentajas que aumentar: %.0f\nProgreso hacia la siguiente ventaja: %.0f%%",
+    "buttons": [
+      "Atrás"
+    ]
+  },
+  "_Camp_CombinedActionsMenu": {
+    "description": "¿Qué haces?",
+    "buttons": [
+      "Recoger leña",
+      "Montar hoguera",
+      "Crear objeto",
+      "Atrás"
+    ]
+  },
+  "_Camp_CookingPotError": {
+    "description": "No hay fuego lo suficientemente caliente como para cocinar.\n¿Qué haces?",
+    "buttons": [
+      "Recoger",
+      "Salir"
+    ]
+  },
+  "_Camp_CookingPotErrorNotification": {
+    "description": "No hay fuego lo suficientemente caliente como para cocinar."
+  },
+  "_Camp_CriticalError_FrostfallLegacy": {
+    "description": "Error de Campfire: Frostfall desactualizado\nSe ha detectado Frostfall, pero está desactualizado. Frostfall 2.6 y versiones anteriores son incompatibles con Campfire. Comprueba tu orden de carga en busca de Chesko_Frostfall.esp o del parche de compatibilidad heredado de Frostfall, y desactívalo. Si has actualizado desde Frostfall 2.6, asegúrate de haber seguido TODAS las instrucciones de actualización que se encuentran en skyrimsurvival.com/home/frostfall/quickstart-guide/ y de haber realizado una «guardada limpia» sin ninguna de las versiones de Frostfall instaladas.\nNO GUARDES TU PARTIDA, sal ahora mismo y actualiza o desactiva Frostfall. Este mensaje se repetirá.\n(No hay más detalles de depuración disponibles porque SKSE no está instalado.)",
+    "buttons": [
+      "De acuerdo"
+    ]
+  },
+  "_Camp_CriticalError_FrostfallLegacyDetails": {
+    "buttons": [
+      "De acuerdo"
+    ]
+  },
+  "_Camp_CriticalError_SKSE": {
+    "description": "Error de Campfire: SKSE desactualizado\nSe ha detectado Script Extender, pero está desactualizado. Algunas funciones de Campfire no funcionarán. Actualiza a la última versión de SKSE.\nVersión detectada: %.4f\nVersión esperada: %.4f o superior",
+    "buttons": [
+      "De acuerdo"
+    ]
+  },
+  "_Camp_DeadwoodHarvestSuccess": {
+    "description": "Has recogido %.0f piezas de madera muerta."
+  },
+  "_Camp_FurniturePickUpError": {
+    "description": "Alguien más está utilizando esto."
+  },
+  "_Camp_GeneralError_Busy": {
+    "description": "No puedes utilizar esto mientras estés usando otra cosa."
+  },
+  "_Camp_GeneralError_Mounted": {
+    "description": "No puedes usar esto mientras vas a caballo."
+  },
+  "_Camp_GeneralError_Placement": {
+    "description": "No puedes usar esto mientras colocas otra cosa."
+  },
+  "_Camp_GeneralError_Sleeping": {
+    "description": "No puedes usar esto mientras estás tumbado."
+  },
+  "_Camp_GeneralError_Swimming": {
+    "description": "No puedes usar esto mientras nadas."
+  },
+  "_Camp_GeneralError_Transformed": {
+    "description": "No puedes usar esto mientras estés transformado."
+  },
+  "_Camp_Help_CampfireActivate": {
+    "description": "Pulsa [Saltar] para usar tu hoguera."
+  },
+  "_Camp_Help_TentActivate": {
+    "description": "Pulsa [Saltar] para usar tu tienda de campaña."
+  },
+  "_Camp_IndicatorSelect": {
+    "description": "¿Qué haces?",
+    "buttons": [
+      "Colocar aquí",
+      "Cancelar colocación",
+      "Atrás"
+    ]
+  },
+  "_Camp_IngError_BoneMeal": {
+    "description": "Se necesita harina de huesos: %.0f."
+  },
+  "_Camp_Inspired1Message": {
+    "description": "El fuego te hace sentir animado."
+  },
+  "_Camp_Inspired2Message": {
+    "description": "El fuego te hace sentir inspirado."
+  },
+  "_Camp_legacyconfig_advanced": {
+    "description": "Configuración de Campfire > Avanzado\nConfigura las opciones avanzadas.",
+    "buttons": [
+      "Colocación avanzada",
+      "Número máximo de hilos",
+      "Seguidores",
+      "Habilidad de acampada",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_advancedplacement_off": {
+    "description": "Configuración avanzada\nSi se desactiva, el equipo de acampada siempre se colocará en posición horizontal y delante de tu personaje. Aparecerá un indicador que mostrará dónde se colocará el objeto. Esto puede ayudar a mejorar el rendimiento al colocar el equipo.\nSi se activa (por defecto), el indicador seguirá tus movimientos y se ajustará al terreno para una colocación precisa.\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_advancedplacement_on": {
+    "description": "Configuración avanzada\nSi está desactivada, el equipo de acampada siempre se colocará en posición horizontal y delante de tu personaje. Aparecerá un indicador que mostrará dónde se colocará el objeto. Esto puede ayudar a mejorar el rendimiento al colocar el equipo.\nSi está activada (por defecto), el indicador seguirá tus movimientos y se ajustará al terreno para una colocación precisa.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_campfiremode_quick": {
+    "description": "Construcción de la hoguera\nRápido: se utilizan 4 leñas o madera muerta, y la hoguera se enciende automáticamente.\nRealista: debes utilizar yesca, combustible inicial, y encender la hoguera requiere habilidad y tiempo.\nConfiguración actual: Rápido",
+    "buttons": [
+      "Rápido",
+      "Realista",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_campfiremode_realistic": {
+    "description": "Construcción de la hoguera\nRápido: se utilizan 4 leñas o madera muerta, y la hoguera se enciende automáticamente.\nRealista: debes utilizar yesca, combustible inicial, y encender la hoguera requiere habilidad y tiempo.\nConfiguración actual: Realista",
+    "buttons": [
+      "Rápido",
+      "Realista",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_camping": {
+    "description": "Configuración de Campfire > Acampada\nSelecciona a continuación la función que deseas configurar.",
+    "buttons": [
+      "Equipo en la tienda (jugador)",
+      "Equipo en la tienda (seguidores)",
+      "Interacción con los seguidores",
+      "Más...",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_camping2": {
+    "description": "Configuración de Campfire > Acampada\nSelecciona a continuación la función que deseas configurar.",
+    "buttons": [
+      "Legalidad de acampar",
+      "El equipo puede arder",
+      "Construcción de hogueras",
+      "Más...",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_campingillegal_off": {
+    "description": "Acampada ilegal en zonas pobladas\nSi está activada (por defecto), acampar cerca de zonas pobladas o dentro de casas y edificios privados puede dar lugar a que los guardias cercanos te acusen de allanamiento. Se te notificará si acampar en una zona concreta es ilegal antes de colocar el objeto.\nSi está desactivada, podrás acampar en cualquier lugar sin penalización.\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_campingillegal_on": {
+    "description": "Acampada ilegal en zonas pobladas\nSi está activada (por defecto), acampar cerca de zonas pobladas o dentro de casas y edificios privados puede dar lugar a que los guardias cercanos te acusen de allanamiento. Se te notificará si acampar en una zona concreta es ilegal antes de colocar el objeto.\nSi está desactivada, podrás acampar en cualquier lugar sin penalización.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_campingskill": {
+    "description": "Configuración de Campfire > Habilidad de acampada\nSelecciona a continuación la función que deseas configurar.",
+    "buttons": [
+      "Reasignación de ventajas",
+      "Restaurar el progreso de las habilidades",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_campingskillrespec": {
+    "description": "Reasignar ventajas\nSelecciona «Confirmar» para que se te devuelvan todos los puntos de ventaja gastados.\n¿Estás seguro de que quieres recuperar todos los puntos de habilidad de Acampada que has ganado para poder reasignarlos?",
+    "buttons": [
+      "Confirmar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_campingskillrestore": {
+    "description": "Restaurar progreso de ventajas\nEsta opción está pensada para recuperar el progreso de la habilidad de Acampada que se haya perdido debido a un borrado completo de la partida guardada o a la desinstalación de un mod.\nAumenta o disminuye el número de ventajas que deseas restaurar y, a continuación, selecciona «Confirmar y salir».\nRestaurar: Ventajas %.0f",
+    "buttons": [
+      "Disminuir (-1)",
+      "Aumentar (+1)",
+      "Confirmar y salir"
+    ]
+  },
+  "_Camp_legacyconfig_campingskillrestoredone": {
+    "description": "Las ventajas se han restaurado correctamente.",
+    "buttons": [
+      "Vale"
+    ]
+  },
+  "_Camp_legacyconfig_detectfollowers_off": {
+    "description": "Seguimiento de seguidores\nSi está activado (por defecto), Campfire realizará un seguimiento de tus 3 seguidores más cercanos y de tu mascota, si la tienes. Esto permite funciones como que los seguidores duerman en los sacos de dormir de tiendas de campaña. Esta información también se comparte con otros mods que dependen de Campfire.\nSi está desactivada, Campfire no realizará un seguimiento de los seguidores, y TODAS las funciones relacionadas con los seguidores de Campfire Y DE CUALQUIER OTRO MOD BASADO EN CAMPFIRE quedarán DESACTIVADAS. No se recomienda desactivar esta función.\nConfiguración actual: Desactivada",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_detectfollowers_on": {
+    "description": "Seguimiento de seguidores\nSi está activado (por defecto), Campfire realizará un seguimiento de tus 3 seguidores más cercanos y de tu mascota, si la tienes. Esto permite funciones como que los seguidores duerman en los sacos de dormir de tiendas de campaña. Esta información también se comparte con otros mods que dependen de Campfire.\nSi se desactiva, Campfire no realizará un seguimiento de los seguidores, y TODAS las funciones relacionadas con los seguidores de Campfire Y DE CUALQUIER OTRO MOD BASADO EN CAMPFIRE quedarán DESACTIVADAS. No se recomienda desactivar esta función.\nConfiguración actual: Activada",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_flammableitems_off": {
+    "description": "El equipo de acampada puede arder\nSi está activado (por defecto), ciertas piezas del equipo de acampada serán inflamables y podrán empezar a arder al ser alcanzadas por una antorcha, un hechizo de fuego o un grito. El fuego se puede apagar con un hechizo de hielo antes de que el objeto se consuma. Si el fuego envuelve el objeto, este quedará destruido.\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_flammableitems_on": {
+    "description": "El equipo de acampada puede arder\nSi está activado (por defecto), ciertas piezas del equipo de acampada serán inflamables y podrán empezar a arder al ser alcanzadas por una antorcha, un hechizo de fuego o un grito. El fuego se puede apagar con un hechizo de hielo antes de que el objeto se consuma. Si el fuego envuelve el objeto, este quedará destruido.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_followersinteract_off": {
+    "description": "Los seguidores interactúan con el campamento\nSi está activado (por defecto), tus seguidores (hasta 3) dormirán en los sacos de dormir que sobren cuando te acuestes, y se sentarán dentro de una tienda de campaña o cerca de las hogueras cuando lo hagas.\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_followersinteract_on": {
+    "description": "Los seguidores interactúan con el campamento\nSi está activado (por defecto), tus seguidores (hasta 3) dormirán en los sacos de dormir que sobren cuando te acuestes, y se sentarán dentro de una tienda de campaña o cerca de las hogueras cuando lo hagas.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_followersremovegear_off": {
+    "description": "Quitar el equipo en tiendas de campaña (seguidores)\nSi está activado, tus seguidores se quitarán las armas y el escudo que lleven puestos y los colocarán dentro y alrededor de tu tienda de campaña cuando se sienten o duerman.\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_followersremovegear_on": {
+    "description": "Quitar el equipo en tiendas de campaña (seguidores)\nSi está activado, tus seguidores se quitarán las armas y el escudo que lleven puestos y los colocarán dentro y alrededor de tu tienda de campaña cuando se sienten o duerman.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_hearcreatures_off": {
+    "description": "Oír criaturas\nSi se activa, las criaturas que se muevan o hablen emitirán ondas sonoras que se podrán ver a través de las paredes al usar Instintos. Si estás lo suficientemente cerca, podrás detectar criaturas incluso cuando no se estén moviendo.\nNota: ¡Los cambios en esta configuración pueden tardar hasta 15 segundos en aplicarse!\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_hearcreatures_on": {
+    "description": "Oír criaturas\nSi está activado, las criaturas que se mueven o hablan emitirán ondas sonoras que se pueden ver a través de las paredes al usar Instintos. Si estás lo suficientemente cerca, podrás detectar criaturas incluso cuando no se estén moviendo.\nNota: ¡Los cambios en esta configuración pueden tardar hasta 15 segundos en aplicarse!\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_help": {
+    "description": "Configuración de Campfire > Ayuda",
+    "buttons": [
+      "Solución de problemas",
+      "Tutoriales",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_helpstuckplacement": {
+    "description": "Solución de problemas: Siempre aparece «Ya se está colocando un objeto»\nSi siempre recibes un mensaje que indica que «ya se está colocando otro objeto» al intentar colocar equipo de acampada, aunque no sea así, haz clic en «Intentar solucionar».\nNota: Este procedimiento hará todo lo posible por resolver el problema, pero no se garantiza que funcione. Sin embargo, en la mayoría de los casos, esto suele solucionar el problema.",
+    "buttons": [
+      "Intentar corregir",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_instincts": {
+    "description": "Configuración de Campfire > Instintos\nSelecciona a continuación la función que deseas configurar.",
+    "buttons": [
+      "Oír criaturas",
+      "Oler muertos",
+      "Sentir objetivo",
+      "Más...",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_instincts2": {
+    "description": "Configuración de Campfire > Instintos\nSelecciona a continuación la función que deseas configurar.",
+    "buttons": [
+      "Efecto de sonido",
+      "Efecto visual",
+      "Más...",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_instinctsSFX_off": {
+    "description": "Instintos Efecto de sonido\nActiva o desactiva el efecto de sonido al iniciar Instintos.\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_instinctsSFX_on": {
+    "description": "Instintos Efecto de sonido\nActiva o desactiva el efecto de sonido al iniciar Instintos.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_instinctsVFX_off": {
+    "description": "Instintos Efecto visual\nActiva o desactiva el efecto de distorsión visual al iniciar Instintos.\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_instinctsVFX_on": {
+    "description": "Instintos Efecto visual\nActiva o desactiva el efecto de distorsión visual al iniciar Instintos.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_manuallighting_off": {
+    "description": "Encender hogueras manualmente\nSi está activado, deberás encender las hogueras que construyas golpeándolas con una antorcha o utilizando un hechizo de fuego o un grito.\nSi está desactivado (por defecto), las hogueras que construyas se encenderán automáticamente.\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_manuallighting_on": {
+    "description": "Encender hogueras manualmente\nSi está activado, deberás encender las hogueras que construyas golpeándolas con una antorcha o utilizando un hechizo de fuego o un grito.\nSi está desactivado (por defecto), las hogueras que construyas se encenderán automáticamente.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_placementthreads": {
+    "description": "Número máximo de hilos de colocación\nAl colocar equipo de acampada, el sistema reparte el trabajo entre «hilos» para colocar el objeto más rápido. Esto ayuda a acelerar la colocación de objetos complejos, como las tiendas de campaña. El sistema puede usar hasta 30 hilos. Si notas un comportamiento extraño al colocar tiendas u otros objetos, prueba a reducir el número máximo de hilos.",
+    "buttons": [
+      "Disminuir (-1)",
+      "Aumentar (+1)",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_removeammo_off": {
+    "description": "Eliminar munición en tienda de campaña\nSi está activado, la munición que lleves equipada se eliminará de tu personaje cuando te sientes o duermas en tu saco de dormir.\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_removeammo_on": {
+    "description": "Eliminar munición en tienda de campaña\nSi está activado, la munición que lleves equipada se eliminará de tu personaje cuando te sientes o duermas en tu saco de dormir.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_removegeartents_off": {
+    "description": "Retirar equipo en tiendas de campaña (jugador)\nSi está activado (por defecto), retirarás ciertas piezas de equipo y las colocarás dentro y alrededor de tu tienda de campaña cuando te sientes o duermas en tu saco de dormir. (Skyrim RV: El equipo aparece cuando estás dentro de tu tienda de campaña.)\nLas piezas de equipo que se retiran y se muestran se pueden configurar en tiendas de campaña.\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_removegeartents_on": {
+    "description": "Retirar equipo en tiendas de campaña (jugador)\nSi está activado (por defecto), retirarás ciertas piezas de equipo y las colocarás dentro y alrededor de tu tienda de campaña cuando te sientes o duermas en tu saco de dormir. (Skyrim RV: El equipamiento aparece cuando estás dentro de tu tienda de campaña.)\nLas piezas de equipamiento que se retiran y se muestran se pueden configurar en tiendas de campaña.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_root": {
+    "description": "Configuración de Campfire\nSelecciona a continuación la función que deseas configurar.",
+    "buttons": [
+      "Acampada",
+      "Tiendas",
+      "Instintos",
+      "Avanzado",
+      "Ayuda",
+      "Salir"
+    ]
+  },
+  "_Camp_legacyconfig_senseobjective_off": {
+    "description": "Sentir objetivo\nSi está activado, se mostrará brevemente la ruta hacia tu próximo objetivo de misión al utilizar Instintos.\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_senseobjective_on": {
+    "description": "Sentir objetivo\nSi está activado, se mostrará brevemente la ruta hacia tu próximo objetivo de misión al utilizar Instintos.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_showarmor_off": {
+    "description": "Mostrar armadura en tienda de campaña\nSi se activa, la armadura corporal que lleves puesta se retirará de tu personaje y se colocará dentro y alrededor de tu tienda de campaña cuando te sientes o duermas en tu saco de dormir.\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_showarmor_on": {
+    "description": "Mostrar armadura en tienda de campaña\nSi está activado, la armadura corporal que lleves puesta se retirará de tu personaje y se colocará dentro y alrededor de tu tienda de campaña cuando te sientes o duermas en tu saco de dormir.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_showbackpack_off": {
+    "description": "Mostrar mochila en tienda de campaña\nSi está activado (por defecto), la mochila que lleves puesto se retirará de tu personaje y se colocará dentro y alrededor de tu tienda de campaña cuando te sientes o duermas en tu saco de dormir.\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_showbackpack_on": {
+    "description": "Mostrar mochila en tienda de campaña\nSi está activado (por defecto), la mochila que lleves puesto se retirará de tu personaje y se colocará dentro y alrededor de tu tienda de campaña cuando te sientes o duermas en tu saco de dormir.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_showboots_off": {
+    "description": "Mostrar botas en tienda de campaña\nSi se activa, las botas o zapatos que lleves puestos se quitarán de tu personaje y se colocarán dentro y alrededor de tu tienda de campaña cuando te sientes o duermas en tu saco de dormir.\nNota: El calzado autoencantado no volverá a aplicar los efectos de encantamiento tras salir de una tienda de campaña. Se trata de un problema del motor del juego. Desactívalo si utilizas calzado autoencantado.\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_showboots_on": {
+    "description": "Mostrar botas en tienda de campaña\nSi se activa, las botas o zapatos que lleves puestos se quitarán de tu personaje y se colocarán dentro y alrededor de tu tienda de campaña cuando te sientes o duermas en tu saco de dormir.\nNota: El calzado autoencantado no volverá a aplicar los efectos de encantamiento tras salir de una tienda de campaña. Se trata de un problema del motor del juego. Desactívalo si utilizas calzado autoencantado.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_showgauntlets_off": {
+    "description": "Mostrar guanteletes en tienda de campaña\nSi se activa, los guanteletes o guantes que lleves puestos se quitarán de tu personaje y se colocarán dentro y alrededor de tu tienda de campaña cuando te sientes o duermas en tu saco de dormir.\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_showgauntlets_on": {
+    "description": "Mostrar guanteletes en tienda de campaña\nSi está activado, los guanteletes o guantes que lleves puestos se quitarán de tu personaje y se colocarán dentro y alrededor de tu tienda de campaña cuando te sientes o duermas en tu saco de dormir.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_showhelm_off": {
+    "description": "Mostrar yelmo en tienda de campaña\nSi se activa, el yelmo o sombrero que lleves puesto se retirará de tu personaje y se colocará dentro y alrededor de tu tienda de campaña cuando te sientes o duermas en tu saco de dormir.\nNota: Los cascos autoencantados no volverán a aplicar los efectos de encantamiento tras salir de una tienda de campaña. Se trata de un problema del motor del juego. Desactívalo si utilizas cascos autoencantados.\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_showhelm_on": {
+    "description": "Mostrar yelmo en tienda de campaña\nSi se activa, el yelmo o sombrero que lleves puesto se retirará de tu personaje y se colocará dentro y alrededor de tu tienda de campaña cuando te sientes o duermas en tu saco de dormir.\nNota: Los cascos autoencantados no volverán a aplicar los efectos de encantamiento tras salir de una tienda de campaña. Se trata de un problema del motor del juego. Desactívalo si utilizas cascos autoencantados.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_showshield_off": {
+    "description": "Mostrar escudo en tienda de campaña\nSi se activa, el escudo que lleves equipado se retirará de tu personaje y se colocará dentro y alrededor de tu tienda de campaña cuando te sientes o duermas en tu saco de dormir.\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_showshield_on": {
+    "description": "Mostrar escudo en tienda de campaña\nSi está activado, el escudo que lleves equipado se retirará de tu personaje y se colocará dentro y alrededor de tu tienda de campaña cuando te sientes o duermas en tu saco de dormir.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_showweapons_off": {
+    "description": "Mostrar armas en tienda de campaña\nSi se activa, las armas que lleves equipadas se retirarán de tu personaje y se colocarán dentro y alrededor de tu tienda de campaña cuando te sientes o duermas en tu saco de dormir.\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_showweapons_on": {
+    "description": "Mostrar armas en tienda de campaña\nSi se activa, las armas que lleves equipadas se retirarán de tu personaje y se colocarán dentro y alrededor de tu tienda de campaña cuando te sientes o duermas en tu saco de dormir.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_smelldead_off": {
+    "description": "Oler a muerto\nSi se activa, podrás oler los cadáveres y a los muertos vivientes al usar Instintos.\nNota: ¡Los cambios en esta configuración pueden tardar hasta 15 segundos en aplicarse!\nConfiguración actual: Desactivado",
+    "buttons": [
+      "Habilitar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_smelldead_on": {
+    "description": "Oler a muerto\nSi está activado, podrás oler los cadáveres y a los muertos vivientes al usar Instintos.\nNota: ¡Los cambios en esta configuración pueden tardar hasta 15 segundos en aplicarse!\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_tents": {
+    "description": "Configuración de Campfire > tiendas de campaña\nConfigura qué piezas de equipamiento aparecerán al sentarte o dormir en tu saco de dormir.",
+    "buttons": [
+      "mochila",
+      "Armaduras",
+      "Armas",
+      "Escudo",
+      "Más...",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_tents2": {
+    "description": "Configuración de Campfire > tiendas de campaña\nConfigura qué piezas de equipamiento aparecerán al sentarte o dormir en tu saco de dormir.",
+    "buttons": [
+      "Guanteletes",
+      "Yelmo",
+      "Botas",
+      "Munición",
+      "Más...",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_troubleshooting": {
+    "description": "Configuración de Campfire > Solución de problemas\nSelecciona el problema que estás experimentando.",
+    "buttons": [
+      "Siempre «Ya se está colocando el objeto»",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_tutorials_off": {
+    "description": "Mostrar tutoriales\nSi está activada, Campfire mostrará ciertos mensajes de tutorial cuando sea relevante según el contexto. Si ya eres un jugador experimentado de Campfire, puedes desactivar esta función sin problema.\nConfiguración actual: Desactivada",
+    "buttons": [
+      "Habilitar",
+      "Restablecer tutoriales",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_tutorials_on": {
+    "description": "Mostrar tutoriales\nSi está activado, Campfire mostrará ciertos mensajes tutoriales cuando sea relevante según el contexto. Si ya eres un jugador experimentado de Campfire, puedes desactivar esta función sin problema.\nConfiguración actual: Activado",
+    "buttons": [
+      "Desactivar",
+      "Restablecer tutoriales",
+      "Atrás"
+    ]
+  },
+  "_Camp_legacyconfig_tutorials_resetconfirm": {
+    "description": "¿Restablecer todos los tutoriales?",
+    "buttons": [
+      "De acuerdo",
+      "Cancelar"
+    ]
+  },
+  "_Camp_legacyconfig_tutorials_resetdone": {
+    "description": "Se han restablecido los tutoriales.",
+    "buttons": [
+      "De acuerdo"
+    ]
+  },
+  "_Camp_NotInitializedError": {
+    "description": "Este objeto aún se está colocando."
+  },
+  "_Camp_ObjectMainMenu": {
+    "name": "tienda de campaña",
+    "description": "¿Qué haces?",
+    "buttons": [
+      "Uso",
+      "Recoger",
+      "Disipar",
+      "Salir"
+    ]
+  },
+  "_Camp_PerkAdvancement": {
+    "description": "Se ha aumentado el progreso de la ventaja de acampada"
+  },
+  "_Camp_PerkDesc_Firecraft": {
+    "description": "Enciende hogueras %.0f segundos más rápido en cualquier condición meteorológica al usar la piedra de fuego.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
+    "buttons": [
+      "Elige una habilidad",
+      "Acerca de Camping",
+      "Atrás"
+    ]
+  },
+  "_Camp_PerkDesc_HighSpirits": {
+    "description": "La bonificación de habilidad de las hogueras grandes dura %.0f%% más tiempo.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
+    "buttons": [
+      "Elige una habilidad",
+      "Acerca de Camping",
+      "Atrás"
+    ]
+  },
+  "_Camp_PerkDesc_KeenSenses": {
+    "description": "Detectar objetos y criaturas %.0f%% a mayor distancia, determinar si las criaturas son hostiles y moverse a hurtadillas sin cancelar el efecto al usar Instintos.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
+    "buttons": [
+      "Elige una habilidad",
+      "Acerca de Camping",
+      "Atrás"
+    ]
+  },
+  "_Camp_PerkDesc_Resourceful": {
+    "description": "%.0f%% de probabilidad de recoger una rama o un trozo extra de madera muerta por cada uno que se recoja. Las hogueras encendidas duran %.0f%% más.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
+    "buttons": [
+      "Elige una habilidad",
+      "Acerca de Camping",
+      "Atrás"
+    ]
+  },
+  "_Camp_PerkDesc_Trailblazer": {
+    "description": "Resistencia adicional %.0f al usar un bastón.\nRango: %.0f/%.0f\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
+    "buttons": [
+      "Elige una habilidad",
+      "Acerca de Camping",
+      "Atrás"
+    ]
+  },
+  "_Camp_PerkEarned": {
+    "description": "Ventajas de acampada disponibles"
+  },
+  "_Camp_PerkGeneral_UpgradeVerify": {
+    "description": "¿Estás seguro de que quieres esta ventaja?",
+    "buttons": [
+      "Vale",
+      "Cancelar"
+    ]
+  },
+  "_Camp_PlaceableObjectDestroyConfirm": {
+    "description": "¿Estás seguro de que quieres eliminar esto?",
+    "buttons": [
+      "Confirmar",
+      "Atrás"
+    ]
+  },
+  "_Camp_PlaceableObjectSelect": {
+    "description": "¿Qué haces?",
+    "buttons": [
+      "Uso",
+      "Recoger",
+      "Disipar",
+      "Destruir",
+      "Salir"
+    ]
+  },
+  "_Camp_PlacementIllegal": {
+    "description": "Acampar aquí es ilegal. Podrían multarte por allanamiento si te ve un guardia o el propietario.\n¿Qué haces?",
+    "buttons": [
+      "Colocar aquí",
+      "Cancelar colocación",
+      "Atrás"
+    ]
+  },
+  "_Camp_Placement_Cancelled": {
+    "description": "Colocación cancelada."
+  },
+  "_Camp_Placement_Cancelled_CollisionBug": {
+    "description": "Campfire ha encontrado un problema al intentar colocar este objeto mediante la «Colocación avanzada». Este error se debe a un fallo inherente al motor de Skyrim y no se puede solucionar.\nLa «Colocación avanzada» volverá a funcionar correctamente tras salir de esta zona (utilizando una puerta de carga o el desplazamiento rápido).\n¿Quieres volver al modo de colocación simple?",
+    "buttons": [
+      "Sí",
+      "No",
+      "No - No volver a preguntar"
+    ]
+  },
+  "_Camp_PlaceObjectError_Item": {
+    "description": "No dispones de los suministros necesarios para utilizar este objeto."
+  },
+  "_Camp_PlaceObjectError_Perk": {
+    "description": "No tienes la habilidad necesaria para usar este objeto."
+  },
+  "_Camp_TalkMenu": {
+    "description": "Habla con...",
+    "buttons": [
+      "Seguidor 1",
+      "Seguidor 2",
+      "Seguidor 3",
+      "Animal",
+      "Nadie"
+    ]
+  },
+  "_Camp_TentLayMenu": {
+    "name": "Tienda de campaña",
+    "description": "¿Qué quieres hacer?",
+    "buttons": [
+      "Dormir",
+      "Usa «Light»",
+      "Hablar con...",
+      "Alternar vista",
+      "Levántate",
+      "Salir"
+    ]
+  },
+  "_Camp_TentLayMenuFrostfall": {
+    "name": "Tienda de campaña",
+    "description": "¿Qué quieres hacer?\nExposición: %.0f%% (Máx.: %.0f%%), Humedad: %.0f%%",
+    "buttons": [
+      "Dormir",
+      "Usa «Light»",
+      "Hablar con...",
+      "Alternar vista",
+      "Levántate",
+      "Salir"
+    ]
+  },
+  "_Camp_TentLayMenuFrostfallHeat": {
+    "name": "Tienda de campaña",
+    "description": "¿Qué quieres hacer?\nExposición: %.0f%% (Máx.: %.0f%%), Humedad: %.0f%%\nTu tienda de campaña se está calentando junto a una hoguera cercana.",
+    "buttons": [
+      "Dormir",
+      "Usa «Light»",
+      "Hablar con...",
+      "Alternar vista",
+      "Levántate",
+      "Salir"
+    ]
+  },
+  "_Camp_TentMainMenu": {
+    "name": "Tienda de campaña",
+    "description": "¿Qué haces?",
+    "buttons": [
+      "Sentarse",
+      "Tranquilo",
+      "Tumbarse",
+      "Dormir",
+      "Usa «Light»",
+      "Recoger",
+      "Disipar",
+      "Salir"
+    ]
+  },
+  "_Camp_TentPickUpError": {
+    "description": "No se puede guardar tienda de campaña mientras se estén utilizando los sacos de dormir."
+  },
+  "_Camp_TentSitMenu": {
+    "name": "Tienda de campaña",
+    "description": "¿Qué quieres hacer?",
+    "buttons": [
+      "Usa «Light»",
+      "Hablar con...",
+      "Alternar vista",
+      "Levántate",
+      "Salir"
+    ]
+  },
+  "_Camp_TentSitMenuFrostfall": {
+    "name": "Tienda de campaña",
+    "description": "¿Qué quieres hacer?\nExposición: %.0f%% (máx.: %.0f%%), Humedad: %.0f%%",
+    "buttons": [
+      "Usa «Light»",
+      "Hablar con...",
+      "Alternar vista",
+      "Levántate",
+      "Salir"
+    ]
+  },
+  "_Camp_TentSitMenuFrostfallHeat": {
+    "name": "Tienda de campaña",
+    "description": "¿Qué quieres hacer?\nExposición: %.0f%% (Máx.: %.0f%%), Humedad: %.0f%%\nTu tienda de campaña se está calentando junto a una hoguera cercana.",
+    "buttons": [
+      "Usa «Light»",
+      "Hablar con...",
+      "Alternar vista",
+      "Levántate",
+      "Salir"
+    ]
+  },
+  "_Camp_Tent_FollowerBed": {
+    "description": "Esta es la cama de un seguidor."
+  },
+  "_Camp_Tent_FollowerBedroll": {
+    "description": "Este es el saco de dormir de un seguidor."
+  },
+  "_Camp_TroubleshootingConfirmMsg": {
+    "description": "Campfire ha intentado solucionar el problema. Comprueba ahora si el problema se ha resuelto.",
+    "buttons": [
+      "De acuerdo"
+    ]
+  },
+  "_Camp_Tutorial_FireBuilding_1": {
+    "description": "¿Mostrar el tutorial para construir una hoguera?",
+    "buttons": [
+      "De acuerdo",
+      "Saltar"
+    ]
+  },
+  "_Camp_Tutorial_FireBuilding_2": {
+    "description": "CÓMO HACER HOGARRAS\nLas hogueras se crean combinando tres elementos: combustible, yesca y una chispa.\nSelecciona «Hacer hoguera - Añadir combustible». Puedes usar ramas, astillas o libros destrozados como combustible inicial.",
+    "buttons": [
+      "De acuerdo"
+    ]
+  },
+  "_Camp_Tutorial_FireBuilding_3": {
+    "description": "A continuación, selecciona «Encender fuego - Añadir yesca».\nyesca se utiliza para atrapar una chispa con la que prender el combustible. Se pueden utilizar muchos objetos diferentes como yesca.\nCada receta de «Añadir yesca» muestra la calidad del yesca. Cuanto mayor sea la calidad, más rápido se encenderá tu hoguera. La yesca que elijas es lo que determina el tiempo que tarda en encenderse el fuego.",
+    "buttons": [
+      "De acuerdo"
+    ]
+  },
+  "_Camp_Tutorial_FireBuilding_4": {
+    "description": "Por último, selecciona «Encender fuego - Iluminar».\nPuedes encender el fuego golpeando una piedra o utilizando magia.\nSi te mueves o recibes un golpe, el proceso de encendido se cancela y perderás tu yesca.",
+    "buttons": [
+      "De acuerdo"
+    ]
+  },
+  "_Camp_Tutorial_FireBuilding_5": {
+    "description": "Has encendido una hoguera frágil que durará una hora. ¡Bien hecho!\nAhora puedes añadir más leña para aumentar el calor y la duración de tu hoguera. Selecciona recetas de hogueras parpadeantes, crepitantes o rugientes para ver los materiales necesarios.\nLas hogueras más grandes se pueden utilizar para cocinar comida y otorgar bonificaciones.",
+    "buttons": [
+      "OK (Tutorial completo)"
+    ]
+  },
+  "_Camp_Tutorial_SkillSystem_1": {
+    "description": "¿Mostrar el tutorial del sistema de habilidades?",
+    "buttons": [
+      "De acuerdo",
+      "Saltar"
+    ]
+  },
+  "_Camp_Tutorial_SkillSystem_2": {
+    "description": "SISTEMA DE HABILIDADES\nSe puede acceder a árboles de habilidades especiales desde hogueras encendidas. Por defecto, la habilidad «Camping» está disponible. (Otros mods pueden añadir sus propias habilidades. Por ejemplo, «Frostfall» añade la habilidad «Resistencia»).\nAl igual que con las habilidades normales, haz clic en un nodo del árbol para obtener información sobre él y, posiblemente, desbloquearlo. Debes empezar por el nodo situado más abajo. Solo se requiere un rango en un nodo para avanzar al siguiente nodo del árbol.",
+    "buttons": [
+      "De acuerdo"
+    ]
+  },
+  "_Camp_Tutorial_SkillSystem_3": {
+    "description": "Estas habilidades tienen métodos de progresión únicos. Haz clic en la opción «Acerca de la habilidad» al seleccionar un nodo para obtener más información sobre la habilidad y cómo mejorarla.\nSi hay más de una habilidad disponible, aparecerán unos insectos-antorcha especiales. Al seleccionarlos, se mostrará la habilidad anterior o la siguiente.\nPara salir del sistema de habilidades, selecciona el icono rojo de la antorcha o, simplemente, aléjate de la hoguera.",
+    "buttons": [
+      "OK (Tutorial completo)"
+    ]
+  },
+  "_Camp_Upgrade_1_6_Msg": {
+    "description": "Reembolso de las ventajas de acampada\nDebido a los cambios en el árbol de habilidades de acampada a partir de la versión 1.6 de Campfire, se te han reembolsado tus puntos de habilidad de acampada. Puedes utilizar una hoguera para volver a gastar tus puntos."
+  },
+  "_Camp_VisionPowerErrorIndoors": {
+    "description": "No puedes usar esta habilidad mientras estés en el interior."
+  },
+  "_Camp_VisionPowerErrorMounted": {
+    "description": "No puedes usar esta habilidad mientras vas a caballo."
+  },
+  "_Camp_WoodHarvestConfirmMsg": {
+    "description": "Puedes dedicar 30 minutos a recolectar recursos en los alrededores.\n¿Qué quieres buscar?",
+    "buttons": [
+      "Chop madera muerta",
+      "Recoger ramas",
+      "Cancelar"
+    ]
+  },
+  "_Camp_WoodHarvestErrorCombat": {
+    "description": "No puedes usar Recoger leña mientras estás en combate."
+  },
+  "_Camp_WoodHarvestErrorNoTrees": {
+    "description": "No hay árboles cerca de los que recolectar."
+  },
+  "_Camp_WoodHarvestErrorTooCold": {
+    "description": "Tienes demasiado frío para Recoger leña."
+  },
+  "_Camp_WoodHarvest_Stone": {
+    "description": "Encuentras una piedra pequeña y compacta."
+  },
+  "_Camp_CampfireType_Crackling_Deadwood": {
+    "name": "Hoguera crepitante",
+    "description": "Una hoguera que arde durante 6 horas. Emite un calor intenso. Se puede utilizar para cocinar. Estima el ánimo."
+  },
+  "_Camp_CampfireType_Crackling_DeadwoodReplenish": {
+    "name": "Reponer combustible",
+    "description": "Alimenta las llamas reponiendo el combustible consumido. Arde durante 6 horas."
+  },
+  "_Camp_CampfireType_Crackling_Firewood": {
+    "name": "Hoguera crepitante",
+    "description": "Una hoguera que arde durante 6 horas. Emite un calor intenso. Se puede utilizar para cocinar. Estima el ánimo."
+  },
+  "_Camp_CampfireType_Crackling_FirewoodReplenish": {
+    "name": "Reponer combustible",
+    "description": "Alimenta las llamas reponiendo el combustible consumido. Arde durante 6 horas."
+  },
+  "_Camp_CampfireType_Flickering_Books": {
+    "name": "Hoguera parpadeante",
+    "description": "Una hoguera que arde durante 3 horas. Emite un calor considerable. Se puede utilizar para cocinar."
+  },
+  "_Camp_CampfireType_Flickering_BooksReplenish": {
+    "name": "Reponer combustible",
+    "description": "Alimenta las llamas reponiendo el combustible consumido. Arde durante 3 horas."
+  },
+  "_Camp_CampfireType_Flickering_Branches": {
+    "name": "Hoguera parpadeante",
+    "description": "Una hoguera que arde durante 3 horas. Emite un calor considerable. Se puede utilizar para cocinar."
+  },
+  "_Camp_CampfireType_Flickering_BranchesReplenish": {
+    "name": "Reponer combustible",
+    "description": "Alimenta las llamas reponiendo el combustible consumido. Arde durante 3 horas."
+  },
+  "_Camp_CampfireType_Flickering_Kindling": {
+    "name": "Hoguera parpadeante",
+    "description": "Una hoguera que arde durante 3 horas. Emite un calor considerable. Se puede utilizar para cocinar."
+  },
+  "_Camp_CampfireType_Flickering_KindlingReplenish": {
+    "name": "Reponer combustible",
+    "description": "Alimenta las llamas reponiendo el combustible consumido. Arde durante 3 horas."
+  },
+  "_Camp_CampfireType_Fragile_Books": {
+    "name": "Montar hoguera: Añadir combustible (libros)",
+    "description": "Empieza a encender una hoguera débil que arde durante 1 hora. Emite un calor tenue."
+  },
+  "_Camp_CampfireType_Fragile_Branches": {
+    "name": "Montar hoguera: Añadir combustible (ramas)",
+    "description": "Empieza a encender una hoguera débil que arde durante 1 hora. Emite un calor tenue."
+  },
+  "_Camp_CampfireType_Fragile_Kindling": {
+    "name": "Montar hoguera: Añadir combustible (astillas)",
+    "description": "Empieza a encender una hoguera débil que arde durante 1 hora. Emite un calor tenue."
+  },
+  "_Camp_CampfireType_Roaring_Deadwood": {
+    "name": "Hoguera rugiente",
+    "description": "Una hoguera que arde durante 12 horas. Emite un calor muy intenso. Se puede utilizar para cocinar. Inspiradora."
+  },
+  "_Camp_CampfireType_Roaring_DeadwoodReplenish": {
+    "name": "Reponer combustible",
+    "description": "Alimenta las llamas reponiendo el combustible consumido. Arde durante 12 horas."
+  },
+  "_Camp_CampfireType_Roaring_Firewood": {
+    "name": "Hoguera rugiente",
+    "description": "Una hoguera que arde durante 12 horas. Emite un calor muy intenso. Se puede utilizar para cocinar. Inspiradora."
+  },
+  "_Camp_CampfireType_Roaring_FirewoodReplenish": {
+    "name": "Reponer combustible",
+    "description": "Alimenta las llamas reponiendo el combustible consumido. Arde durante 12 horas."
+  },
+  "_Camp_LightFireFlamesBook": {
+    "name": "Montar hoguera: Luz (Magia del fuego)",
+    "description": "Enciende el fuego canalizando con cuidado el calor hacia la yesca. La Destrucción mejora la velocidad de encendido. Aumenta la Destrucción."
+  },
+  "_Camp_LightFireStoneBook": {
+    "name": "Montar hoguera: Encender (golpear la piedra)",
+    "description": "Enciende el fuego golpeando una piedra. La habilidad «Firecraft» mejora la velocidad de encendido. Aumenta la habilidad «Camping»."
+  },
+  "_Camp_QuickLightFireFlamesDeadwoodBook": {
+    "name": "Encender y mantener una hoguera (magia)",
+    "description": "Enciende una hoguera y préndele fuego con magia. Aumenta la Destrucción."
+  },
+  "_Camp_QuickLightFireFlamesFirewoodBook": {
+    "name": "Encender y mantener una hoguera (magia)",
+    "description": "Enciende una hoguera y préndele fuego con magia. Aumenta la Destrucción."
+  },
+  "_Camp_QuickLightFireStoneDeadwoodBook": {
+    "name": "Hacer y encender una hoguera (golpear la piedra)",
+    "description": "Enciende una hoguera golpeando una piedra. Aumenta la habilidad de Acampada."
+  },
+  "_Camp_QuickLightFireStoneFirewoodBook": {
+    "name": "Hacer y encender una hoguera (golpear la piedra)",
+    "description": "Enciende una hoguera golpeando una piedra. Aumenta la habilidad de Acampada."
+  },
+  "_Camp_TinderType_BeehiveHusk": {
+    "name": "Montar hoguera: añadir yesca (Cáscara de colmena)",
+    "description": "yesca de alta calidad. Muy fácil de encender en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_BW_BeehiveHusk": {
+    "name": "Montar hoguera: añadir yesca (Cáscara de colmena)",
+    "description": "yesca de alta calidad. Resulta algo complicado encenderla en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_BW_CanisRoot": {
+    "name": "Montar hoguera: añadir yesca (raíz de Canis)",
+    "description": "Calidad aceptable, yesca. Muy difícil de encender en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_BW_Cotton": {
+    "name": "Montar hoguera: añadir yesca (algodón de la tundra)",
+    "description": "yesca de buena calidad. Difícil de encender en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_BW_DwarvenOil": {
+    "name": "Montar hoguera: añadir yesca (aceite enano)",
+    "description": "Excelente calidad yesca. Fácil de encender en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_BW_HangingMoss": {
+    "name": "Montar hoguera: añadir yesca (Musgo colgante)",
+    "description": "yesca de buena calidad. Difícil de encender en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_BW_LinenWraps": {
+    "name": "Montar hoguera: añadir yesca (vendas de lino)",
+    "description": "yesca de buena calidad. Difícil de encender en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_BW_MoraTapinella": {
+    "name": "Montar hoguera: Añadir yesca (Mora Tapinella)",
+    "description": "Calidad aceptable yesca. Muy difícil de encender en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_BW_Paper": {
+    "name": "Montar hoguera: añadir yesca (rollo de papel)",
+    "description": "Calidad aceptable yesca. Muy difícil de encender en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_BW_Shavings": {
+    "name": "Montar hoguera: añadir yesca (virutas de madera)",
+    "description": "yesca de mala calidad. Extremadamente difícil de encender en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_BW_Straw": {
+    "name": "Montar hoguera: añadir yesca (paja)",
+    "description": "yesca de alta calidad. Resulta algo complicado encenderla en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_CanisRoot": {
+    "name": "Montar hoguera: añadir yesca (raíz de Canis)",
+    "description": "Calidad aceptable, yesca. Resulta algo complicado encenderla en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_Cotton": {
+    "name": "Montar hoguera: añadir yesca (algodón de la tundra)",
+    "description": "yesca de buena calidad. Fácil de encender en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_DwarvenOil": {
+    "name": "Montar hoguera: añadir yesca (aceite enano)",
+    "description": "Excelente calidad, yesca. Es muy fácil de encender en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_HangingMoss": {
+    "name": "Montar hoguera: añadir yesca (musgo colgante)",
+    "description": "yesca de buena calidad. Fácil de encender en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_LinenWraps": {
+    "name": "Montar hoguera: añadir yesca (vendas de lino)",
+    "description": "yesca de buena calidad. Fácil de encender en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_MoraTapinella": {
+    "name": "Montar hoguera: Añadir yesca (Mora Tapinella)",
+    "description": "Calidad aceptable, yesca. Resulta algo complicado encenderla en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_Paper": {
+    "name": "Montar hoguera: añadir yesca (rollo de papel)",
+    "description": "Calidad aceptable, yesca. Resulta algo complicado encenderla en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_Shavings": {
+    "name": "Montar hoguera: añadir yesca (virutas de madera)",
+    "description": "yesca de mala calidad. Difícil de encender en las condiciones meteorológicas actuales."
+  },
+  "_Camp_TinderType_Straw": {
+    "name": "Montar hoguera: añadir yesca (paja)",
+    "description": "yesca de alta calidad. Muy fácil de encender en las condiciones meteorológicas actuales."
+  },
+  "_Camp_CampfireSpell": {
+    "name": "Montar hoguera",
+    "description": "Usa tus conocimientos de supervivencia en la naturaleza para montar hogueras."
+  },
+  "_Camp_CombinedActionsSpell": {
+    "name": "Ingenio",
+    "description": "Usa tus conocimientos de supervivencia en la naturaleza para montar hogueras, recoger leña y fabricar otros objetos útiles."
+  },
+  "_Camp_CreateItemSpell": {
+    "name": "Crear objeto",
+    "description": "Utiliza tus conocimientos de supervivencia en la naturaleza para crear objetos útiles."
+  },
+  "_Camp_FollowerDelegateSpell": {
+    "name": "Hechizo de delegación de seguidores"
+  },
+  "_Camp_FollowerDetectSpell": {
+    "name": "Hechizo de detección de seguidores"
+  },
+  "_Camp_FollowerRegistrationSpell": {
+    "name": "Hechizo de registro de seguidores"
+  },
+  "_Camp_HarvestWoodSpell": {
+    "name": "Recoger leña",
+    "description": "Dedica <30> minutos a recoger madera muerta y ramas de los alrededores."
+  },
+  "_Camp_InspiredSpell1": {
+    "name": "Elevado",
+    "description": "Todas las habilidades mejoran <3>% más rápido durante <6> horas."
+  },
+  "_Camp_InspiredSpell1_Perk1": {
+    "name": "Elevado",
+    "description": "Todas las habilidades mejoran <3>% más rápido durante <9> horas."
+  },
+  "_Camp_InspiredSpell1_Perk2": {
+    "name": "Elevado",
+    "description": "Todas las habilidades mejoran <3>% más rápido durante <12> horas."
+  },
+  "_Camp_InspiredSpell2": {
+    "name": "Inspirado",
+    "description": "Todas las habilidades mejoran <5>% más rápido durante <6> horas."
+  },
+  "_Camp_InspiredSpell2_Perk1": {
+    "name": "Inspirado",
+    "description": "Todas las habilidades mejoran <5>% más rápido durante <9> horas."
+  },
+  "_Camp_InspiredSpell2_Perk2": {
+    "name": "Inspirado",
+    "description": "Todas las habilidades mejoran <5>% más rápido durante <12> horas."
+  },
+  "_Camp_LegacyConfig_Spell": {
+    "name": "Opciones: Campfire",
+    "description": "Configura los ajustes de Campfire. (Pulsa «Grito» para utilizarlo.)"
+  },
+  "_Camp_LegalityCheckSpell": {
+    "name": "Capacidad para comprobar la legalidad"
+  },
+  "_Camp_LightFireFXFlamesSpell": {
+    "name": "Hechizo de detección de seguidores"
+  },
+  "_Camp_SurvivalVisionPower": {
+    "name": "Instintos",
+    "description": "Concentra tus sentidos para detectar sonidos y olores. Menos eficaz en interiores. El movimiento y recibir un impacto anulan el efecto."
+  },
+  "_Camp_SurvivalVisionPowerDetectSpell": {
+    "name": "Hechizo «Detectar sonido»"
+  },
+  "_Camp_SurvivalVisionPowerDetectSpellIndoors": {
+    "name": "Hechizo «Detectar sonido» en interiores"
+  },
+  "_Camp_SurvivalVisionPowerGuideSpell": {
+    "name": "Hechizo de guía"
+  },
+  "_Camp_ZTestSpellA": {
+    "name": "Hechizo de prueba Z A"
+  },
+  "_Camp_ZTestSpellB": {
+    "name": "Hechizo de prueba Z B"
+  },
+  "_Camp_ZTestSpellC": {
+    "name": "Hechizo de prueba Z C"
+  },
+  "_Camp_BackpackEffect_Axe": {
+    "name": "Efecto de mochila: hacha"
+  },
+  "_Camp_BackpackEffect_CookingPot": {
+    "name": "Efecto de mochila: olla de cocina"
+  },
+  "_Camp_BackpackEffect_Tent": {
+    "name": "Efecto de mochila: tienda de campaña"
+  },
+  "_Camp_BackpackEffect_Torch": {
+    "name": "Efecto de mochila: antorcha"
+  },
+  "_Camp_BackpackEffect_Waterskin": {
+    "name": "Efecto de mochila: odre"
+  },
+  "_Camp_CombinedActions_Effect": {
+    "name": "Ingenio"
+  },
+  "_Camp_CreateItem_Effect": {
+    "name": "Crear objeto"
+  },
+  "_Camp_dunHunterQSTAmuletEffect": {
+    "name": "Bendición de Kyne, menor",
+    "description": "El daño recibido de los animales se reduce un 5 %."
+  },
+  "_Camp_EnchFortifyCarryConstantSelf": {
+    "name": "Fortalecer la capacidad de carga",
+    "description": "Capacidad de carga aumentada en <mag> puntos."
+  },
+  "_Camp_EnchWalkingStickEffect": {
+    "name": "Fortalecer la resistencia",
+    "description": "Aumenta tu resistencia en <mag> puntos."
+  },
+  "_Camp_EnchWalkingStickEffectPerk": {
+    "name": "Fortalecer la resistencia"
+  },
+  "_Camp_FollowerDelegateEffect": {
+    "name": "Efecto «Delegado de seguidor»"
+  },
+  "_Camp_FollowerDetectEffect": {
+    "name": "Efecto de detección de seguidores"
+  },
+  "_Camp_FollowerRegistrationEffect": {
+    "name": "Efecto de registro de seguidores"
+  },
+  "_Camp_HarvestWood_Effect": {
+    "name": "Recoger leña"
+  },
+  "_Camp_Indicator_CampfireEffect": {
+    "name": "Montar hoguera",
+    "description": "Usa tus conocimientos de supervivencia en la naturaleza para montar hogueras."
+  },
+  "_Camp_InspiredSkillEffect": {
+    "name": "Inspirado"
+  },
+  "_Camp_InspiredSkillEffect_Perk1": {
+    "name": "Inspirado"
+  },
+  "_Camp_InspiredSkillEffect_Perk2": {
+    "name": "Inspirado"
+  },
+  "_Camp_LegacyConfig_Effect": {
+    "name": "Configuración de Campfire",
+    "description": "Configura el comportamiento de Campfire y resuelve los problemas que puedan surgir."
+  },
+  "_Camp_LegalityCheckEffect": {
+    "name": "Efecto de la comprobación de legalidad"
+  },
+  "_Camp_LightingFX_FlamesEffect": {
+    "name": "Efectos de la mano que enciende el fuego"
+  },
+  "_Camp_SurvivalVisionDetectMotion": {
+    "name": "Detectar sonido"
+  },
+  "_Camp_SurvivalVisionDetectMotionClose": {
+    "name": "Detectar sonido Cerrar"
+  },
+  "_Camp_SurvivalVisionDetectMotionCloseEnemyIndoors_perk1": {
+    "name": "Ventajas «Detectar sonido de enemigos cercanos en interiores» 1"
+  },
+  "_Camp_SurvivalVisionDetectMotionCloseEnemyIndoors_perk2": {
+    "name": "Ventajas «Detectar sonido de enemigos cercanos en interiores» 2"
+  },
+  "_Camp_SurvivalVisionDetectMotionCloseEnemy_perk1": {
+    "name": "Habilidad «Detectar sonido de enemigo cercano» 1"
+  },
+  "_Camp_SurvivalVisionDetectMotionCloseEnemy_perk2": {
+    "name": "Habilidad «Detectar sonido de enemigo cercano» 2"
+  },
+  "_Camp_SurvivalVisionDetectMotionCloseIndoors": {
+    "name": "Detectar sonido cercano en interiores"
+  },
+  "_Camp_SurvivalVisionDetectMotionCloseIndoors_perk1": {
+    "name": "Habilidad «Detectar sonidos cercanos en interiores» 1"
+  },
+  "_Camp_SurvivalVisionDetectMotionCloseIndoors_perk2": {
+    "name": "Habilidad «Detectar sonidos cercanos en interiores» 2"
+  },
+  "_Camp_SurvivalVisionDetectMotionClose_perk1": {
+    "name": "Habilidad «Detectar sonido cercano» 1"
+  },
+  "_Camp_SurvivalVisionDetectMotionClose_perk2": {
+    "name": "Habilidad «Detectar sonido cercano» 2"
+  },
+  "_Camp_SurvivalVisionDetectMotionDead": {
+    "name": "Detectar olor a muerto"
+  },
+  "_Camp_SurvivalVisionDetectMotionDeadIndoors": {
+    "name": "Detectar olor a muerto en interiores"
+  },
+  "_Camp_SurvivalVisionDetectMotionDeadIndoors_perk1": {
+    "name": "Habilidad «Detectar olor a muerto en interiores» 1"
+  },
+  "_Camp_SurvivalVisionDetectMotionDeadIndoors_perk2": {
+    "name": "Habilidad «Detectar olor a muerto en interiores» 2"
+  },
+  "_Camp_SurvivalVisionDetectMotionDead_perk1": {
+    "name": "Habilidad «Detectar olor a muerto» 1"
+  },
+  "_Camp_SurvivalVisionDetectMotionDead_perk2": {
+    "name": "Habilidad «Detectar olor a muerto» 2"
+  },
+  "_Camp_SurvivalVisionDetectMotionEnemyIndoors_perk1": {
+    "name": "Pertenencia «Detectar sonido de enemigos en interiores» 1"
+  },
+  "_Camp_SurvivalVisionDetectMotionEnemyIndoors_perk2": {
+    "name": "Ventajas «Detectar el sonido de enemigos en interiores» 2"
+  },
+  "_Camp_SurvivalVisionDetectMotionEnemy_perk1": {
+    "name": "Habilidad «Detectar el sonido del enemigo» 1"
+  },
+  "_Camp_SurvivalVisionDetectMotionEnemy_perk2": {
+    "name": "Ventaja «Detectar sonido del enemigo» 2"
+  },
+  "_Camp_SurvivalVisionDetectMotionIndoors": {
+    "name": "Detectar sonido en interiores"
+  },
+  "_Camp_SurvivalVisionDetectMotionIndoors_perk1": {
+    "name": "Habilidad «Detectar sonido en interiores» 1"
+  },
+  "_Camp_SurvivalVisionDetectMotionIndoors_perk2": {
+    "name": "Habilidad «Detectar sonido en interiores» 2"
+  },
+  "_Camp_SurvivalVisionDetectMotion_perk1": {
+    "name": "Habilidad «Detectar sonido» 1"
+  },
+  "_Camp_SurvivalVisionDetectMotion_perk2": {
+    "name": "Habilidad «Detectar sonido» 2"
+  },
+  "_Camp_SurvivalVisionEffect": {
+    "name": "Instintos",
+    "description": "Concentra tus sentidos para detectar sonidos y olores. Menos eficaz en interiores. El movimiento y recibir un impacto anulan el efecto."
+  },
+  "_Camp_SurvivalVisionGuideEffect": {
+    "name": "Guía de Instintos"
+  },
+  "_Camp_UpliftedSkillEffect": {
+    "name": "Elevado"
+  },
+  "_Camp_UpliftedSkillEffect_Perk1": {
+    "name": "Elevado"
+  },
+  "_Camp_UpliftedSkillEffect_Perk2": {
+    "name": "Elevado"
+  },
+  "_Camp_ZTestEffectA": {
+    "name": "Efecto de prueba Z A"
+  },
+  "_Camp_ZTestEffectB": {
+    "name": "Efecto de prueba Z B"
+  },
+  "_Camp_ZTestEffectC": {
+    "name": "Efecto de prueba Z C"
+  },
+  "_Camp_ArmorBanditBoots": {
+    "name": "Zapatos de piel"
+  },
+  "_Camp_ArmorBanditCuirass": {
+    "name": "Armadura de piel"
+  },
+  "_Camp_ArmorBanditCuirass1": {
+    "name": "Armadura de piel"
+  },
+  "_Camp_ArmorBanditCuirass2": {
+    "name": "Armadura de piel"
+  },
+  "_Camp_ArmorBanditCuirass3": {
+    "name": "Armadura de piel"
+  },
+  "_Camp_ArmorBanditGauntlets": {
+    "name": "Brazales de piel"
+  },
+  "_Camp_ArmorBanditHelmet": {
+    "name": "Casco de piel"
+  },
+  "_Camp_ArmorSonsBoots": {
+    "name": "Botas de piel"
+  },
+  "_Camp_ArmorSonsGauntlets": {
+    "name": "Guanteletes de piel"
+  },
+  "_Camp_Backpack_Black": {
+    "name": "mochila, Pelo negro"
+  },
+  "_Camp_Backpack_Black_Akatosh": {
+    "name": "mochila, Pelo negro (Akatosh)"
+  },
+  "_Camp_Backpack_Black_Arkay": {
+    "name": "mochila, Pelo negro (Arkay)"
+  },
+  "_Camp_Backpack_Black_Dibella": {
+    "name": "mochila, Pelo negro (Dibella)"
+  },
+  "_Camp_Backpack_Black_Dragon": {
+    "name": "mochila, Pelo negro (Kyne)"
+  },
+  "_Camp_Backpack_Black_Julianos": {
+    "name": "mochila, Pelo negro (Julianos)"
+  },
+  "_Camp_Backpack_Black_Kynareth": {
+    "name": "mochila, Pelo negro (Kynareth)"
+  },
+  "_Camp_Backpack_Black_Mara": {
+    "name": "mochila, Pelo negro (Mara)"
+  },
+  "_Camp_Backpack_Black_Stendarr": {
+    "name": "mochila, Pelo negro (Stendarr)"
+  },
+  "_Camp_Backpack_Black_Talos": {
+    "name": "mochila, Pelo negro (Talos)"
+  },
+  "_Camp_Backpack_Black_Zenithar": {
+    "name": "mochila, Pelo negro (Zenithar)"
+  },
+  "_Camp_Backpack_Brown": {
+    "name": "mochila, Pelo marrón"
+  },
+  "_Camp_Backpack_Brown_Akatosh": {
+    "name": "mochila, Pelo marrón (Akatosh)"
+  },
+  "_Camp_Backpack_Brown_Arkay": {
+    "name": "mochila, Pelo marrón (Arkay)"
+  },
+  "_Camp_Backpack_Brown_Dibella": {
+    "name": "mochila, Piel marrón (Dibella)"
+  },
+  "_Camp_Backpack_Brown_Dragon": {
+    "name": "mochila, Pelo marrón (Kyne)"
+  },
+  "_Camp_Backpack_Brown_Julianos": {
+    "name": "mochila, Piel marrón (Julianos)"
+  },
+  "_Camp_Backpack_Brown_Kynareth": {
+    "name": "mochila, Piel marrón (Kynareth)"
+  },
+  "_Camp_Backpack_Brown_Mara": {
+    "name": "mochila, Piel marrón (Mara)"
+  },
+  "_Camp_Backpack_Brown_Stendarr": {
+    "name": "mochila, Piel marrón (Stendarr)"
+  },
+  "_Camp_Backpack_Brown_Talos": {
+    "name": "mochila, Piel marrón (Talos)"
+  },
+  "_Camp_Backpack_Brown_Zenithar": {
+    "name": "mochila, Piel marrón (Zenithar)"
+  },
+  "_Camp_Backpack_White": {
+    "name": "mochila, Pelo blanco"
+  },
+  "_Camp_Backpack_White_Akatosh": {
+    "name": "mochila, Pelo blanco (Akatosh)"
+  },
+  "_Camp_Backpack_White_Arkay": {
+    "name": "mochila, Pelo blanco (Arkay)"
+  },
+  "_Camp_Backpack_White_Dibella": {
+    "name": "mochila, Pelo blanco (Dibella)"
+  },
+  "_Camp_Backpack_White_Dragon": {
+    "name": "mochila, Pelo blanco (Kyne)"
+  },
+  "_Camp_Backpack_White_Julianos": {
+    "name": "mochila, Pelo blanco (Julianos)"
+  },
+  "_Camp_Backpack_White_Kynareth": {
+    "name": "mochila, Pelo blanco (Kynareth)"
+  },
+  "_Camp_Backpack_White_Mara": {
+    "name": "mochila, Pelo blanco (Mara)"
+  },
+  "_Camp_Backpack_White_Stendarr": {
+    "name": "mochila, Pelo blanco (Stendarr)"
+  },
+  "_Camp_Backpack_White_Talos": {
+    "name": "mochila, Pelo blanco (Talos)"
+  },
+  "_Camp_Backpack_White_Zenithar": {
+    "name": "mochila, Pelo blanco (Zenithar)"
+  },
+  "_Camp_Cloak_BasicBurlap": {
+    "name": "Capa de viaje, arpillera"
+  },
+  "_Camp_Cloak_BasicFur": {
+    "name": "Capa de viaje, Piel"
+  },
+  "_Camp_Cloak_BasicHide": {
+    "name": "Capa de viaje, Ocultar"
+  },
+  "_Camp_Cloak_BasicLinen": {
+    "name": "Capa de viaje, de lino"
+  },
+  "_Camp_Reclaim_Backpack_Black_Akatosh": {
+    "name": "Separar: mochila, Piel negra - Amuleto de Akatosh"
+  },
+  "_Camp_Reclaim_Backpack_Black_Arkay": {
+    "name": "Separar: mochila, Pelo negro - Amuleto de Arkay"
+  },
+  "_Camp_Reclaim_Backpack_Black_Dibella": {
+    "name": "Separar: mochila, Piel negra - Amuleto de Dibella"
+  },
+  "_Camp_Reclaim_Backpack_Black_Dragon": {
+    "name": "Separar: mochila, Pelo negro - Hueso de dragón"
+  },
+  "_Camp_Reclaim_Backpack_Black_Julianos": {
+    "name": "Separar: mochila, Piel negra - Amuleto de Julianos"
+  },
+  "_Camp_Reclaim_Backpack_Black_Kynareth": {
+    "name": "Separar: mochila, Piel negra - Amuleto de Kynareth"
+  },
+  "_Camp_Reclaim_Backpack_Black_Mara": {
+    "name": "Separar: mochila, Piel negra - Amuleto de Mara"
+  },
+  "_Camp_Reclaim_Backpack_Black_Stendarr": {
+    "name": "Separar: mochila, Piel negra - Amuleto de Stendarr"
+  },
+  "_Camp_Reclaim_Backpack_Black_Talos": {
+    "name": "Separar: mochila, Piel negra - Amuleto de Talos"
+  },
+  "_Camp_Reclaim_Backpack_Black_Zenithar": {
+    "name": "Separar: mochila, Piel negra - Amuleto de Zenithar"
+  },
+  "_Camp_Reclaim_Backpack_Brown_Akatosh": {
+    "name": "Separar: mochila, Piel marrón - Amuleto de Akatosh"
+  },
+  "_Camp_Reclaim_Backpack_Brown_Arkay": {
+    "name": "Separar: mochila, Piel marrón - Amuleto de Arkay"
+  },
+  "_Camp_Reclaim_Backpack_Brown_Dibella": {
+    "name": "Separar: mochila, Piel marrón - Amuleto de Dibella"
+  },
+  "_Camp_Reclaim_Backpack_Brown_Dragon": {
+    "name": "Separar: mochila, Piel marrón - Hueso de dragón"
+  },
+  "_Camp_Reclaim_Backpack_Brown_Julianos": {
+    "name": "Separar: mochila, Piel marrón - Amuleto de Julianos"
+  },
+  "_Camp_Reclaim_Backpack_Brown_Kynareth": {
+    "name": "Separado: mochila. Piel marrón - Amuleto de Kynareth"
+  },
+  "_Camp_Reclaim_Backpack_Brown_Mara": {
+    "name": "Separar: mochila, Piel marrón - Amuleto de Mara"
+  },
+  "_Camp_Reclaim_Backpack_Brown_Stendarr": {
+    "name": "Separar: mochila, Piel marrón - Amuleto de Stendarr"
+  },
+  "_Camp_Reclaim_Backpack_Brown_Talos": {
+    "name": "Separar: mochila, Piel marrón - Amuleto de Talos"
+  },
+  "_Camp_Reclaim_Backpack_Brown_Zenithar": {
+    "name": "Separar: mochila, Piel marrón - Amuleto de Zenithar"
+  },
+  "_Camp_Reclaim_Backpack_White_Akatosh": {
+    "name": "Separar: mochila, Piel blanca - Amuleto de Akatosh"
+  },
+  "_Camp_Reclaim_Backpack_White_Arkay": {
+    "name": "Separar: mochila, Pelo blanco - Amuleto de Arkay"
+  },
+  "_Camp_Reclaim_Backpack_White_Dibella": {
+    "name": "Separar: mochila, Piel blanca - Amuleto de Dibella"
+  },
+  "_Camp_Reclaim_Backpack_White_Dragon": {
+    "name": "Separar: mochila, Piel blanca - Hueso de dragón"
+  },
+  "_Camp_Reclaim_Backpack_White_Julianos": {
+    "name": "Separar: mochila, Pelo blanco - Amuleto de Julianos"
+  },
+  "_Camp_Reclaim_Backpack_White_Kynareth": {
+    "name": "Separar: mochila, Piel blanca - Amuleto de Kynareth"
+  },
+  "_Camp_Reclaim_Backpack_White_Mara": {
+    "name": "Separar: mochila, Piel blanca - Amuleto de Mara"
+  },
+  "_Camp_Reclaim_Backpack_White_Stendarr": {
+    "name": "Separar: mochila, Pelo blanco - Amuleto de Stendarr"
+  },
+  "_Camp_Reclaim_Backpack_White_Talos": {
+    "name": "Separar: mochila, Piel blanca - Amuleto de Talos"
+  },
+  "_Camp_Reclaim_Backpack_White_Zenithar": {
+    "name": "Separar: mochila, Piel blanca - Amuleto de Zenithar"
+  },
+  "_Camp_WalkingStickShield": {
+    "name": "Bastón"
+  },
+  "_CampSalv_ClothScrap": {
+    "name": "Retal de tela"
+  },
+  "_CampSalv_LeatherScrap": {
+    "name": "Retal de cuero"
+  },
+  "_Camp_Alchemy_MortarPestleMISC": {
+    "name": "Mortero y maja"
+  },
+  "_Camp_CampfireItem_DestructionSkill": {
+    "name": "Destruction 20 o superior"
+  },
+  "_Camp_CampfireItem_GoodWeather": {
+    "name": "Cielo despejado"
+  },
+  "_Camp_CampfireItem_RuinedBook": {
+    "name": "Libro en ruinas"
+  },
+  "_Camp_CookingPot_MISC": {
+    "name": "olla de cocina"
+  },
+  "_Camp_CraftingPelt": {
+    "name": "Placa de piel"
+  },
+  "_Camp_CraftingSinew": {
+    "name": "Ocultar Lace"
+  },
+  "_Camp_DeadwoodBranch": {
+    "name": "Secciones"
+  },
+  "_Camp_DeadwoodLog": {
+    "name": "madera muerta"
+  },
+  "_Camp_Enchanting_MISC": {
+    "name": "Materiales para encantamientos"
+  },
+  "_Camp_Kindling": {
+    "name": "astillas"
+  },
+  "_Camp_PaperRollConvertItem": {
+    "name": "Rollos de papel (4)"
+  },
+  "_Camp_TanningRackMISC": {
+    "name": "bastidor de curtido"
+  },
+  "_Camp_Tent_FurLarge1BR_MISC": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_FurLarge2BR_MISC": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_FurLarge3BR_MISC": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_FurLarge4BR_MISC": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_FurSmall1BR_MISC": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_FurSmall2BR_MISC": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_HayPile1BR_Misc": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_LeatherLarge1BR_MISC": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_LeatherLarge2BR_MISC": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_LeatherLarge3BR_MISC": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_LeatherSmall1BR_MISC": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_LeatherSmall2BR_MISC": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tinder": {
+    "name": "yesca"
+  },
+  "_Camp_TorchDeconstructObj": {
+    "name": "astillas, Envoltura de lino"
+  },
+  "_Camp_Torch_MISC": {
+    "name": "Antorcha"
+  },
+  "_Camp_WoodShavings": {
+    "name": "Virutas de madera"
+  },
+  "_Camp_ZZCampfireItem_WeatherFavorable": {
+    "name": "Tiempo favorable"
+  },
+  "_Camp_IndicatorTriggerActivator": {
+    "name": "Aquí"
+  },
+  "_Camp_PerkExitBug": {
+    "name": "Habilidades"
+  },
+  "_Camp_PerkNextBug": {
+    "name": "Siguiente habilidad"
+  },
+  "_Camp_PerkNodePosRefDummy": {
+    "name": "Nodo de prueba"
+  },
+  "_Camp_PerkNode_DefaultForModdersCOPYME": {
+    "name": "Ingenioso"
+  },
+  "_Camp_PerkPrevBug": {
+    "name": "Habilidad anterior"
+  },
+  "_Camp_PN_Camping_1Resourceful": {
+    "name": "Ingenioso"
+  },
+  "_Camp_PN_Camping_2Trailblazer": {
+    "name": "Trailblazer"
+  },
+  "_Camp_PN_Camping_3Firecraft": {
+    "name": "Firecraft"
+  },
+  "_Camp_PN_Camping_4HighSpirits": {
+    "name": "High Spirits"
+  },
+  "_Camp_PN_Camping_5KeenSenses": {
+    "name": "Sentidos agudos"
+  },
+  "_Camp_Tent_HayPile1BR_ACT": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_InteractTrigger": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_LargeFur1BR_ACT": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_LargeFur2BR_ACT": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_LargeFur3BR_ACT": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_LargeFur4BR_ACT": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_LargeLeather1BR_ACT": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_LargeLeather2BR_ACT": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_LargeLeather3BR_ACT": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_SmallFur1BR_ACT": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_SmallFur2BR_ACT": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_SmallLeather1BR_ACT": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_Tent_SmallLeather2BR_ACT": {
+    "name": "Tienda de campaña"
+  },
+  "WoodChoppingBlock": {
+    "name": "Bloque para cortar leña"
+  },
+  "WoodChoppingBlockSnow": {
+    "name": "Bloque para cortar leña"
+  },
+  "_Camp_BedNPC_Common": {
+    "name": "Cama auxiliar"
+  },
+  "_Camp_BedNPC_Dwe": {
+    "name": "Cama auxiliar"
+  },
+  "_Camp_BedNPC_Noble": {
+    "name": "Cama auxiliar"
+  },
+  "_Camp_BedNPC_Orc": {
+    "name": "Cama auxiliar"
+  },
+  "_Camp_BedNPC_Upper": {
+    "name": "Cama auxiliar"
+  },
+  "_Camp_Bedroll_ActualF": {
+    "name": "Saco de dormir"
+  },
+  "_Camp_Bedroll_NPC_F": {
+    "name": "Saco de dormir de repuesto"
+  },
+  "_Camp_Bedroll_SpouseF": {
+    "name": "Saco de dormir"
+  },
+  "_Camp_Campfire": {
+    "name": "Campfire"
+  },
+  "_Camp_CampfireConjuredShelter": {
+    "name": "Chimenea"
+  },
+  "_Camp_CampfireLightFlamesMarker": {
+    "name": "Siéntate"
+  },
+  "_Camp_CampfireLightStoneMarker": {
+    "name": "Siéntate"
+  },
+  "_Camp_CampfireQuickLightFlamesMarker": {
+    "name": "Siéntate"
+  },
+  "_Camp_CampfireQuickLightStoneMarker": {
+    "name": "Siéntate"
+  },
+  "_Camp_CampfireSitMarkerPlayer": {
+    "name": "Siéntate"
+  },
+  "_Camp_CampfireSitMarkerPlayerVR": {
+    "name": "Siéntate"
+  },
+  "_Camp_CampfireSitMarkerSandbox": {
+    "name": "Siéntate"
+  },
+  "_Camp_CookingPot": {
+    "name": "olla de cocina"
+  },
+  "_Camp_CookingPotHangingConjuredShelter": {
+    "name": "olla de cocina"
+  },
+  "_Camp_CraftingObject": {
+    "name": "Habilidad de Supervivencia"
+  },
+  "_Camp_Enchanting": {
+    "name": "Círculo del encantador"
+  },
+  "_Camp_MortarAndPestleFurniture": {
+    "name": "Mortero y maja"
+  },
+  "_Camp_TanningRack": {
+    "name": "bastidor de curtido"
+  },
+  "_Camp_TentLayDownMarker": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_TentSitMarker": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_TentSitMarkerSandbox": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_TentSitMarkerVR": {
+    "name": "Tienda de campaña"
+  },
+  "_Camp_LongBow": {
+    "name": "Arco largo"
+  },
+  "_Camp_StoneWarAxe": {
+    "name": "Hacha de piedra"
+  },
+  "_Camp_StoneArrow": {
+    "name": "Flecha de piedra"
+  },
+  "_Camp_ContainerBackpacks": {
+    "name": "Barril de mochilas"
+  },
+  "_Camp_dunHunterQstPerk": {
+    "name": "Bendición de Kyne, menor"
+  },
+  "_Camp_InspiredPerk": {
+    "name": "Inspirado"
+  },
+  "_Camp_InspiredPerk2": {
+    "name": "Inspirado"
+  },
+  "CampfireStrings": {
+    "properties": {
+      "AnimalNameGeneric": "Tu compañero",
+      "Follower_gathered": " encontrado ",
+      "FollowerHarvestBranches": " rama adicional.",
+      "FollowerHarvestBranchesPlural": " ramas adicionales.",
+      "FollowerHarvestDeadwood": " fragmento adicional de madera muerta.",
+      "FollowerHarvestDeadwoodPlural": " piezas adicionales de madera muerta.",
+      "FollowerNameGeneric": "Tu compañero de viaje",
+      "FrostfallCriticalError1": "Error de Campfire: se ha detectado una versión antigua de Frostfall. Se ha detectado Frostfall 2.6 o una versión anterior, que es incompatible con Campfire. Comprueba si tienes el archivo Chesko_Frostfall.esp o un parche de compatibilidad con la versión antigua de Frostfall, y desactívalo. Si has actualizado de la versión 2.6 a la 3.x, asegúrate de haber seguido la Guía de inicio rápido de Frostfall 3. NO GUARDES LA PARTIDA, sal ahora mismo y actualiza o desactiva Frostfall. Este mensaje se repetirá.",
+      "FrostfallCriticalError2": "           (Detalles: Encontrado ",
+      "FrostfallCriticalError2NoSKSE": "           (No hay más detalles disponibles porque no se ha encontrado SKSE.)",
+      "FrostfallCriticalError3": " en la posición del complemento activado ",
+      "FrostfallCriticalError4": " del orden de carga. Autor detectado: ",
+      "FrostfallCriticalErrorUnknown1": "Error de Campfire: se ha detectado Frostfall 2.6 o una versión anterior, pero Campfire no ha podido resolverlo como un complemento habilitado en tu orden de carga. Se desconoce la causa, pero podría deberse a una actualización incorrecta de Frostfall 2.6 a la versión 3.x. Asegúrate de haber seguido la Guía de inicio rápido de Frostfall 3 y de haber guardado la partida de forma limpia. Puedes seguir jugando, pero es posible que necesites una partida guardada limpia de Frostfall.",
+      "FrostfallCriticalErrorUnknown2": " (Detalles: Game.GetFormFromFile(0x0286F3, «Chesko_Frostfall.esp») ha detectado un formulario Frostfall heredado ",
+      "FrostfallCriticalErrorUnknown3": ", pero Game.GetModByName(\"Chesko_Frostfall.esp\") no ha podido encontrar el complemento.)",
+      "HotkeyConflict1": "Esta tecla ya está asignada a ",
+      "HotkeyConflict2": " en ",
+      "HotkeyConflict3_game": " en Skyrim. Selecciona otra clave.",
+      "HotkeyConflict3_mod": ". Pueden producirse comportamientos indeseados; utilízalo con precaución o asígnalo a otra tecla.\\n\\n¿Continuar?",
+      "HotkeyDescription_BuildCampfire": "Habilidad de Supervivencia: Montar hoguera",
+      "HotkeyDescription_CreateItem": "Habilidad de Supervivencia: Crear objeto",
+      "HotkeyDescription_HarvestWood": "Habilidad de Supervivencia: Recoger leña",
+      "HotkeyDescription_Instincts": "Habilidad de Supervivencia: Instintos",
+      "IngredientRequired": " obligatorio."
+    }
+  },
+  "_Camp_SkyUIConfigPanel": {
+    "properties": {
+      "ModName": "Campfire"
+    }
+  }
+}
