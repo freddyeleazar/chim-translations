@@ -592,19 +592,24 @@
     "name": "Tos de túnel mortal"
   },
   "_Seed_DiseaseWitbane1": {
-    "name": "Demencia lunar leve"
+    "name": "Demencia lunar leve",
+    "description": "La magia se recupera un <mag>% más despacio."
   },
   "_Seed_DiseaseWitbane2": {
-    "name": "Demencia lunar moderada"
+    "name": "Demencia lunar moderada",
+    "description": "La magia se recupera un <mag>% más despacio."
   },
   "_Seed_DiseaseWitbane3": {
-    "name": "Demencia lunar grave"
+    "name": "Demencia lunar grave",
+    "description": "La magia se recupera un <mag>% más despacio."
   },
   "_Seed_DiseaseWitbane4": {
-    "name": "Demencia lunar incapacitante"
+    "name": "Demencia lunar incapacitante",
+    "description": "La magia se recupera un <mag>% más despacio."
   },
   "_Seed_DiseaseWitbane5": {
-    "name": "Demencia lunar mortal"
+    "name": "Demencia lunar mortal",
+    "description": "La magia ya no se recupera."
   },
   "_Seed_DiseaseWither": {
     "name": "Marchitez"
@@ -3411,7 +3416,8 @@
     "description": "hombre lobo Feed."
   },
   "DA11CannibalismAbility": {
-    "name": "La bendición de Namira"
+    "name": "La bendición de Namira",
+    "description": "La salud se regenera un <50>% más rápido durante <5> minutos."
   },
   "DiseaseAtaxia": {
     "name": "Ataxia"
@@ -3471,19 +3477,23 @@
     "name": "hombre lobo Feed"
   },
   "_Seed_AutoDrink": {
-    "name": "Provisiones: Bebida"
+    "name": "Provisiones: Bebida",
+    "description": "Bebe una bebida de tus provisiones."
   },
   "_Seed_AutoEat": {
-    "name": "Provisiones: Comer"
+    "name": "Provisiones: Comer",
+    "description": "Come alimentos de tus provisiones."
   },
   "_Seed_BlessedSpell": {
     "name": "Bendito"
   },
   "_Seed_CheckNeedsSpell": {
-    "name": "Bienestar"
+    "name": "Bienestar",
+    "description": "Muestra tu bienestar actual y el de tus seguidores."
   },
   "_Seed_ConfigMenuDUPLICATE001": {
-    "name": "Opciones: Last Seed"
+    "name": "Opciones: Last Seed",
+    "description": "Examina alimentos y bebidas para conocer sus propiedades."
   },
   "_Seed_CureDiseasePotionSpell": {
     "name": "Poción para curar enfermedades"
@@ -3597,7 +3607,8 @@
     "name": "Decaimiento mortal"
   },
   "_Seed_DrinkFromStreamSpell": {
-    "name": "Llenar botellas o beber"
+    "name": "Llenar botellas o beber",
+    "description": "Llena todas las botellas o bebe directamente de una fuente de agua."
   },
   "_Seed_DrunkSpell1": {
     "name": "Relajado"
@@ -3615,7 +3626,8 @@
     "name": "Resaca"
   },
   "_Seed_ExamineFood": {
-    "name": "Examinar alimentos"
+    "name": "Examinar alimentos",
+    "description": "Examina alimentos y bebidas para conocer sus propiedades."
   },
   "_Seed_FocusDungeonSpell": {
     "name": "En Dungeon"
@@ -3624,10 +3636,12 @@
     "name": "Centrado"
   },
   "_Seed_Intensity": {
-    "name": "Intensidad sin límites"
+    "name": "Intensidad sin límites",
+    "description": "Causa <40> puntos de daño a la vitalidad. La velocidad, el daño y la defensa aumentan mucho durante <10> segundos. Ignora todos los efectos negativos del bienestar."
   },
   "_Seed_IntensityPlayerSpell": {
-    "name": "Intensidad sin límites"
+    "name": "Intensidad sin límites",
+    "description": "Sacrifica tu vitalidad para aumentar mucho la velocidad, el daño y la defensa durante <10> segundos, e ignora todos los efectos negativos del bienestar."
   },
   "_Seed_LichDeathGrip": {
     "name": "Consume vida"
@@ -3636,7 +3650,8 @@
     "name": "Death Grip (Daño)"
   },
   "_Seed_ProvisionsSpell": {
-    "name": "Provisiones: Gestionar"
+    "name": "Provisiones: Gestionar",
+    "description": "Accede a tus provisiones."
   },
   "_Seed_SkoomaSpell1": {
     "name": "Colocón"
