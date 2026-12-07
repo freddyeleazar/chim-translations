@@ -328,6 +328,26 @@ for (const [id, title] of Object.entries({
   if (entry?.description) entry.description = entry.description.replace(/^[^\r\n]*/, title);
 }
 
+// --- Spell descriptions (the magic menu shows them; the sweep only took names).
+const spellDescriptions = {
+  DA11CannibalismAbility: 'La salud se regenera un <50>% más rápido durante <5> minutos.',
+  _Seed_AutoDrink: 'Bebe una bebida de tus provisiones.',
+  _Seed_AutoEat: 'Come alimentos de tus provisiones.',
+  _Seed_CheckNeedsSpell: 'Muestra tu bienestar actual y el de tus seguidores.',
+  _Seed_ConfigMenuDUPLICATE001: 'Examina alimentos y bebidas para conocer sus propiedades.',
+  _Seed_DiseaseWitbane1: 'La magia se recupera un <mag>% más despacio.',
+  _Seed_DiseaseWitbane2: 'La magia se recupera un <mag>% más despacio.',
+  _Seed_DiseaseWitbane3: 'La magia se recupera un <mag>% más despacio.',
+  _Seed_DiseaseWitbane4: 'La magia se recupera un <mag>% más despacio.',
+  _Seed_DiseaseWitbane5: 'La magia ya no se recupera.',
+  _Seed_DrinkFromStreamSpell: 'Llena todas las botellas o bebe directamente de una fuente de agua.',
+  _Seed_ExamineFood: 'Examina alimentos y bebidas para conocer sus propiedades.',
+  _Seed_Intensity: 'Causa <40> puntos de daño a la vitalidad. La velocidad, el daño y la defensa aumentan mucho durante <10> segundos. Ignora todos los efectos negativos del bienestar.',
+  _Seed_IntensityPlayerSpell: 'Sacrifica tu vitalidad para aumentar mucho la velocidad, el daño y la defensa durante <10> segundos, e ignora todos los efectos negativos del bienestar.',
+  _Seed_ProvisionsSpell: 'Accede a tus provisiones.',
+};
+for (const [id, description] of Object.entries(spellDescriptions)) setDesc(id, description);
+
 // --- Skill name consistency in descriptions.
 for (const entry of Object.values(map)) {
   if (entry.description) entry.description = entry.description.replace(/\bCarteo\b/g, 'Carterismo');
