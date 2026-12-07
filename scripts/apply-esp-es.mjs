@@ -127,6 +127,32 @@ for (const file of yamlFiles(source)) {
       fields += replaced;
     }
   }
+  if (entry.properties && typeof entry.properties === 'object') {
+    const lines = text.split(/\r?\n/);
+    let replaced = 0;
+    for (let i = 0; i < lines.length; i++) {
+      if (!/^\s+- MutagenObjectType: ScriptStringProperty\s*$/.test(lines[i])) continue;
+      let name = null;
+      let dataIndex = -1;
+      for (let j = i + 1; j < lines.length; j++) {
+        if (/^\s+- MutagenObjectType:/.test(lines[j])) break;
+        const nameMatch = /^\s+Name:\s*(.+)$/.exec(lines[j]);
+        if (nameMatch) name = nameMatch[1].trim();
+        const dataMatch = /^(\s+)Data:\s*(.*)$/.exec(lines[j]);
+        if (dataMatch) { dataIndex = j; break; }
+      }
+      if (!name || dataIndex < 0) continue;
+      if (!Object.prototype.hasOwnProperty.call(entry.properties, name)) continue;
+      const indent = /^(\s+)Data:/.exec(lines[dataIndex])[1];
+      lines[dataIndex] = `${indent}Data: ${render(entry.properties[name])}`;
+      replaced++;
+    }
+    if (replaced) {
+      text = lines.join('\n');
+      touched = true;
+      fields += replaced;
+    }
+  }
   if (touched) {
     fs.writeFileSync(file, text, 'utf8');
     files++;
