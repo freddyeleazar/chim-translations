@@ -210,6 +210,46 @@ if (map._Frost_FirstStartup_1?.description) {
   );
 }
 
+// --- VMAD strings of FrostfallStrings (Weathersense, labels, equipment descriptors).
+map.FrostfallStrings = map.FrostfallStrings ?? {};
+map.FrostfallStrings.properties = {
+  ExposurePrompt: 'Exposición: ',
+  WetnessPrompt: 'Humedad: ',
+  LevelOblivion: 'Este plano de Oblivion es cálido.',
+  LevelIndoors: 'No puedes sentir el tiempo del exterior.',
+  Level10: 'El sol es radiante.',
+  Level9: 'El aire es cálido.',
+  Level8: 'El aire es agradable.',
+  Level7: 'El aire es templado.',
+  Level6: 'El aire es fresco.',
+  Level5: 'El aire es frío.',
+  Level4: 'El aire es muy frío.',
+  Level3: 'El aire es cortante.',
+  Level2: 'El aire cala hasta los huesos.',
+  Level1: 'El aire es gélido y mortífero.',
+  ArmorBanditCuirass1Name: 'Armadura de piel (sin camisa)',
+  ArmorBanditCuirass2Name: 'Armadura de piel (sin camisa, con chal)',
+  ArmorBanditCuirass3Name: 'Armadura de piel (sin mangas)',
+  warmth: 'Calor:',
+  coverage: 'Cobertura:',
+  TotalWarmth: 'Calor total:',
+  TotalCoverage: 'Cobertura total:',
+  FrostfallBodyExtraPartDesc: ' (equipo corporal)',
+  FrostfallHeadExtraPartDesc: ' (equipo de cabeza)',
+  FrostfallHandsExtraPartDesc: ' (equipo de manos)',
+  FrostfallFeetExtraPartDesc: ' (equipo de pies)',
+  FrostfallCloakExtraPartDesc: ' (capa)',
+  FrostfallAccessoryExtraPartDesc: ' (accesorio)',
+  FrostfallBodyUnnamed: 'Equipo corporal',
+  FrostfallHeadUnnamed: 'Equipo de cabeza',
+  FrostfallHandsUnnamed: 'Equipo de manos',
+  FrostfallFeetUnnamed: 'Equipo de pies',
+  FrostfallCloakUnnamed: 'Una capa',
+  FrostfallShieldUnnamed: 'Un escudo',
+  FrostfallAccessoryUnnamed: 'Un accesorio',
+  FrostfallNoProtectionUnnamed: 'Equipo oculto',
+};
+
 // --- A handful of descriptions that still had English terms.
 setDesc('_Frost_KindleEffect', map._Frost_KindleEffect?.description ?? '');
 setDesc('_Frost_VaporBlast', map._Frost_VaporBlast?.description ?? '');
