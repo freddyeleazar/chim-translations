@@ -1310,7 +1310,7 @@
     ]
   },
   "_Seed_Campfire_Skill_Provisioning": {
-    "description": "ABASTECIMIENTO\nSkyrim es una tierra implacable, pero estas habilidades te ayudarán a mantenerte sano y descansado durante tus viajes.\nRecupera por completo tus necesidades para conseguir ventajas y mantén tu Vitalidad alta para conseguirlas más rápido.\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
+    "description": "APROVISIONAMIENTO\nSkyrim es una tierra implacable, pero estas habilidades te ayudarán a mantenerte sano y descansado durante tus viajes.\nRecupera por completo tus necesidades para conseguir ventajas y mantén tu Vitalidad alta para conseguirlas más rápido.\nVentajas que aumentar: %.0f\nProgreso de la siguiente ventaja: %.0f%%",
     "buttons": [
       "Atrás"
     ]
@@ -2228,7 +2228,7 @@
     "description": "Disfrutas de una comida caliente y sustanciosa."
   },
   "_Seed_PerkAdvancement": {
-    "description": "Ha aumentado el progreso de la ventaja de Abastecimiento."
+    "description": "Ha aumentado el progreso de la ventaja de Aprovisionamiento."
   },
   "_Seed_PerkEarned": {
     "description": "Perks de aprovisionamiento disponibles"
@@ -2333,144 +2333,144 @@
     "name": "Opciones de Semilla Eterna"
   },
   "_Seed_CureAshChancreEffect": {
-    "name": "Cura del chancro de ceniza",
-    "description": "Curas para el chancro de ceniza"
+    "name": "Cura: Chancro de ceniza",
+    "description": "Cura el Chancro de ceniza."
   },
   "_Seed_CureAshWoeBlightEffect": {
-    "name": "Cura la plaga de Ash Woe",
-    "description": "Cura «Ash Woe Blight»."
+    "name": "Cura: Plaga de aflicción de ceniza",
+    "description": "Cura la Plaga de aflicción de ceniza."
   },
   "_Seed_CureAstralVaporsEffect": {
-    "name": "Cura los vapores astrales",
-    "description": "Cura los vapores astrales."
+    "name": "Cura: Vapores astrales",
+    "description": "Cura los Vapores astrales."
   },
   "_Seed_CureAtaxiaEffect": {
-    "name": "Curar ataxia",
-    "description": "Cura la ataxia."
+    "name": "Cura: Ataxia",
+    "description": "Cura la Ataxia."
   },
   "_Seed_CureBlackHeartBlightEffect": {
-    "name": "Cura la plaga del corazón negro",
-    "description": "Cura la plaga del Corazón Negro."
+    "name": "Cura: Plaga de corazón negro",
+    "description": "Cura la Plaga de corazón negro."
   },
   "_Seed_CureBloodLungEffect": {
-    "name": "Cura pulmón sangrante",
-    "description": "Cura el pulmón sangrante."
+    "name": "Cura: Pulmón de sangre",
+    "description": "Cura el Pulmón de sangre."
   },
   "_Seed_CureBoneBreakFeverEffect": {
-    "name": "Cura la fiebre por fractura ósea",
-    "description": "Cura la fiebre por fractura ósea."
+    "name": "Cura: Fiebre de hueso roto",
+    "description": "Cura la Fiebre de hueso roto."
   },
   "_Seed_CureBrainRotEffect": {
-    "name": "Curar podredumbre cerebral",
-    "description": "Cura la «podredumbre cerebral»."
+    "name": "Cura: Podredumbre cerebral",
+    "description": "Cura la Podredumbre cerebral."
   },
   "_Seed_CureBrownRotEffect": {
-    "name": "Cura la podredumbre parda",
-    "description": "Cura la podredumbre parda."
+    "name": "Cura: Podredumbre parda",
+    "description": "Cura la Podredumbre parda."
   },
   "_Seed_CureChanthraxBlightEffect": {
-    "name": "Cura la plaga de Chanthrax",
-    "description": "Cura la plaga de Chanthrax."
+    "name": "Cura: Plaga de chanthrax",
+    "description": "Cura la Plaga de chanthrax."
   },
   "_Seed_CureChillsEffect": {
-    "name": "Curar escalofríos",
-    "description": "Cura los escalofríos."
+    "name": "Cura: Escalofríos",
+    "description": "Cura los Escalofríos."
   },
   "_Seed_CureColliwobblesEffect": {
-    "name": "Cure Colliwobbles",
-    "description": "Cura los retortijones."
+    "name": "Cura: Retortijones",
+    "description": "Cura los Retortijones."
   },
   "_Seed_CureDampwormEffect": {
-    "name": "Curar lombriz de humedad",
-    "description": "Cura el gusano húmedo."
+    "name": "Cura: Gusano de humedad",
+    "description": "Cura el Gusano de humedad."
   },
   "_Seed_CureDisease": {
     "name": "Curar enfermedad",
     "description": "Ayuda a curar enfermedades."
   },
   "_Seed_CureDroopsEffect": {
-    "name": "Curar decaimiento",
-    "description": "Cura la flacidez."
+    "name": "Cura: Decaimiento",
+    "description": "Cura el Decaimiento."
   },
   "_Seed_CureFeebleLimbEffect": {
-    "name": "Curar extremidad débil",
-    "description": "Cura «Miembro débil»."
+    "name": "Cura: Extremidad débil",
+    "description": "Cura la Extremidad débil."
   },
   "_Seed_CureGreensporeEffect": {
-    "name": "Curar espora verde",
-    "description": "Cures Greenspore"
+    "name": "Cura: Espora verde",
+    "description": "Cura la Espora verde."
   },
   "_Seed_CureHelljointEffect": {
-    "name": "Curar articulación infernal",
-    "description": "Cura Helljoint."
+    "name": "Cura: Articulación infernal",
+    "description": "Cura la Articulación infernal."
   },
   "_Seed_CureRattlesEffect": {
-    "name": "Curar traqueteo",
-    "description": "Cura los traqueteos."
+    "name": "Cura: Traqueteo",
+    "description": "Cura el Traqueteo."
   },
   "_Seed_CureRedRageEffect": {
-    "name": "Curar rabia roja",
-    "description": "Cura la «Red Rage»."
+    "name": "Cura: Rabia roja",
+    "description": "Cura la Rabia roja."
   },
   "_Seed_CureRockjointEffect": {
-    "name": "Curar articulaciones rígidas",
-    "description": "Cura Rockjoint."
+    "name": "Cura: Articulaciones rígidas",
+    "description": "Cura las Articulaciones rígidas."
   },
   "_Seed_CureRotboneEffect": {
-    "name": "Curar hueso podrido",
-    "description": "Cura el hueso putrefacto."
+    "name": "Cura: Hueso podrido",
+    "description": "Cura el Hueso podrido."
   },
   "_Seed_CureRustChancreEffect": {
-    "name": "Rust Chancre",
+    "name": "Chancro de óxido",
     "description": "Cura el chancro del óxido."
   },
   "_Seed_CureScalonSunburnEffect": {
-    "name": "Cura la quemadura solar de Scalon",
-    "description": "Cura la quemadura solar de Scalon."
+    "name": "Cura: Quemadura solar de Scalon",
+    "description": "Cura la Quemadura solar de Scalon."
   },
   "_Seed_CureSerpiginousDementiaEffect": {
-    "name": "Cura de la demencia serpiginosa",
-    "description": "Cura la demencia serpiginosa."
+    "name": "Cura: Demencia serpiginosa",
+    "description": "Cura la Demencia serpiginosa."
   },
   "_Seed_CureShakesEffect": {
-    "name": "Curar temblores",
-    "description": "Cura los temblores."
+    "name": "Cura: Temblores",
+    "description": "Cura los Temblores."
   },
   "_Seed_CureStomachRotEffect": {
-    "name": "Cura la putrefacción estomacal",
-    "description": "Cura la putrefacción estomacal."
+    "name": "Cura: Podredumbre estomacal",
+    "description": "Cura la Podredumbre estomacal."
   },
   "_Seed_CureSwampFeverEffect": {
-    "name": "Cura la fiebre del pantano",
-    "description": "Cura la fiebre del pantano"
+    "name": "Cura: Fiebre del pantano",
+    "description": "Cura la Fiebre del pantano."
   },
   "_Seed_CureTicklebritchEffect": {
-    "name": "Curar comezón",
-    "description": "Soluciona el problema de «Ticklebritch»."
+    "name": "Cura: Comezón",
+    "description": "Cura la Comezón."
   },
   "_Seed_CureTunnelCoughEffect": {
-    "name": "Cura la tos del túnel",
-    "description": "Cura la «tos del túnel»."
+    "name": "Cura: Tos de túnel",
+    "description": "Cura la Tos de túnel."
   },
   "_Seed_CureVampirismEffect": {
-    "name": "Cura para el Sanguinare Vampiris",
+    "name": "Cura: Sanguinare Vampiris",
     "description": "Cura el Sanguinare Vampiris."
   },
   "_Seed_CureWitbaneEffect": {
-    "name": "Curar demencia lunar",
-    "description": "Cura «Witbane»."
+    "name": "Cura: Demencia lunar",
+    "description": "Cura la Demencia lunar."
   },
   "_Seed_CureWitherEffect": {
-    "name": "Curar marchitez",
-    "description": "Cura el «Wither»."
+    "name": "Cura: Marchitez",
+    "description": "Cura la Marchitez."
   },
   "_Seed_CureWitlessPoxEffect": {
-    "name": "Cura la viruela tonta",
-    "description": "Cura la «Witless Pox»."
+    "name": "Cura: Viruela de la insensatez",
+    "description": "Cura la Viruela de la insensatez."
   },
   "_Seed_CureYellowTickEffect": {
-    "name": "Curar garrapata amarilla",
-    "description": "Soluciona el problema de la «Yellow Tick»."
+    "name": "Cura: Garrapata amarilla",
+    "description": "Cura la Garrapata amarilla."
   },
   "_Seed_DeathGripChokeEffect": {
     "name": "Death Grip (Capa)"
@@ -2490,68 +2490,68 @@
     "description": "Alivia la sed, pero puede provocar enfermedades. Se puede hervir para obtener agua potable."
   },
   "_Seed_DisAddictionScript": {
-    "name": "skooma Adicción",
+    "name": "Adicción al skooma",
     "description": "Sufres una adicción a skooma."
   },
   "_Seed_DiseaseAddiction1": {
-    "name": "Síndrome de abstinencia leve de skooma",
+    "name": "Abstinencia de skooma leve",
     "description": "Tu eficacia al hablar se reduce en un <mag>%. La fatiga aumenta un <50> % más rápido."
   },
   "_Seed_DiseaseAddiction2": {
-    "name": "Retirada moderada de skooma",
+    "name": "Abstinencia de skooma moderada",
     "description": "Tu eficacia en la conversación se reduce en un <mag>%. Tu eficacia en el combate, la magia y las habilidades artesanales se reduce en un <5>%. La fatiga aumenta un <50>% más rápido."
   },
   "_Seed_DiseaseAddiction3": {
-    "name": "Síndrome de abstinencia grave de skooma",
+    "name": "Abstinencia de skooma grave",
     "description": "Tu eficacia al hablar se reduce en un <mag>%. Tu eficacia en combate, magia y habilidades artesanales es de <10>%. La fatiga aumenta un <50>% más rápido."
   },
   "_Seed_DiseaseAddiction4": {
-    "name": "Abstinencia incapacitante de skooma",
+    "name": "Abstinencia de skooma incapacitante",
     "description": "Tu eficacia al hablar se reduce en un <mag>%. Tu eficacia en combate, magia y habilidades artesanales es inferior al <20>%. La fatiga aumenta un <50>% más rápido."
   },
   "_Seed_DiseaseAddiction5": {
-    "name": "Abstinencia mortal de skooma",
+    "name": "Abstinencia de skooma mortal",
     "description": "Tu eficacia al hablar se reduce en un <mag>%. Tu eficacia en combate, magia y habilidades artesanales es inferior al <50>%. La fatiga aumenta un <50>% más rápido. Sufres ataques leves frecuentes."
   },
   "_Seed_DiseaseAddiction_Alchemy": {
-    "name": "skooma Abstinencia"
+    "name": "Abstinencia de skooma"
   },
   "_Seed_DiseaseAddiction_Enchanting": {
-    "name": "skooma Abstinencia"
+    "name": "Abstinencia de skooma"
   },
   "_Seed_DiseaseAddiction_Move": {
-    "name": "skooma Abstinencia"
+    "name": "Abstinencia de skooma"
   },
   "_Seed_DiseaseAddiction_Smithing": {
-    "name": "skooma Abstinencia"
+    "name": "Abstinencia de skooma"
   },
   "_Seed_DiseaseAshChancre_EnemyEffect": {
-    "name": "Enfermedad: Ántrax de ceniza",
+    "name": "Enfermedad: Chancro de ceniza",
     "description": "Tengo el cuerpo cubierto de ronchas que pican, y mi mente se siente fragmentada y desorientada. Los hechizos de alteración son <mag> menos eficaces."
   },
   "_Seed_DiseaseAshChancre_EnemyScriptEffect": {
-    "name": "Enfermedad: Ántrax de ceniza"
+    "name": "Enfermedad: Chancro de ceniza"
   },
   "_Seed_DiseaseAshChancre_TrapEffect": {
-    "name": "Enfermedad: Ántrax de ceniza",
+    "name": "Enfermedad: Chancro de ceniza",
     "description": "Tengo el cuerpo cubierto de ronchas que pican, y mi mente se siente fragmentada y desorientada. Los hechizos de alteración son <mag> menos efectivos."
   },
   "_Seed_DiseaseAshChancre_TrapScriptEffect": {
-    "name": "Enfermedad: Ántrax de ceniza"
+    "name": "Enfermedad: Chancro de ceniza"
   },
   "_Seed_DiseaseAshWoeBlight_EnemyEffect": {
-    "name": "Enfermedad: Plaga de la Ceniza",
+    "name": "Enfermedad: Plaga de aflicción de ceniza",
     "description": "El mundo me parece gris y triste, y soy incapaz de sentir la pasión que antes sentías. Los hechizos de destrucción son <mag> menos efectivos."
   },
   "_Seed_DiseaseAshWoeBlight_EnemyScriptEffect": {
-    "name": "Enfermedad: Plaga de la Ceniza"
+    "name": "Enfermedad: Plaga de aflicción de ceniza"
   },
   "_Seed_DiseaseAshWoeBlight_TrapEffect": {
-    "name": "Enfermedad: Plaga de la Ceniza",
+    "name": "Enfermedad: Plaga de aflicción de ceniza",
     "description": "El mundo me parece gris y triste, y soy incapaz de sentir la pasión que antes sentías. Los hechizos de destrucción son <mag> menos efectivos."
   },
   "_Seed_DiseaseAshWoeBlight_TrapScriptEffect": {
-    "name": "Enfermedad: Plaga de la Ceniza"
+    "name": "Enfermedad: Plaga de aflicción de ceniza"
   },
   "_Seed_DiseaseAstralVapors_EnemyEffect": {
     "name": "Enfermedad: Vapores astrales",
@@ -2586,42 +2586,42 @@
     "description": "Me he quedado sin resistencia, e incluso las tareas físicas más ligeras me resultan agotadoras. Restan <mag> puntos de «Capacidad de carga»."
   },
   "_Seed_DiseaseBlackHeartBlight_EnemyScriptEffect": {
-    "name": "Enfermedad: Plaga del Corazón Negro"
+    "name": "Enfermedad: Plaga de corazón negro"
   },
   "_Seed_DiseaseBlackHeartBlight_TrapEffect": {
     "name": "Daño Peso transportable",
     "description": "Me he quedado sin resistencia, e incluso las tareas físicas más ligeras me resultan agotadoras. Restan <mag> puntos de «Capacidad de carga»."
   },
   "_Seed_DiseaseBlackHeartBlight_TrapScriptEffect": {
-    "name": "Enfermedad: Plaga del Corazón Negro"
+    "name": "Enfermedad: Plaga de corazón negro"
   },
   "_Seed_DiseaseBloodLung_EnemyEffect": {
-    "name": "Enfermedad: Pulmón sangrante",
+    "name": "Enfermedad: Pulmón de sangre",
     "description": "Me ha dado una tos seca y terrible, y mi voz se ha reducido a un susurro ronco. Los gritos tardan un <mag>% más en recuperarse."
   },
   "_Seed_DiseaseBloodLung_EnemyScriptEffect": {
-    "name": "Enfermedad: Pulmón sangrante"
+    "name": "Enfermedad: Pulmón de sangre"
   },
   "_Seed_DiseaseBloodLung_TrapEffect": {
-    "name": "Enfermedad: Pulmón sangrante",
+    "name": "Enfermedad: Pulmón de sangre",
     "description": "Me ha dado una tos seca y terrible, y mi voz se ha reducido a un susurro ronco. Los gritos tardan un <mag>% más en recuperarse."
   },
   "_Seed_DiseaseBloodLung_TrapScriptEffect": {
-    "name": "Enfermedad: Pulmón sangrante"
+    "name": "Enfermedad: Pulmón de sangre"
   },
   "_Seed_DiseaseBoneBreakFever_EnemyEffect": {
-    "name": "Enfermedad: Fiebre de la fractura ósea",
+    "name": "Enfermedad: Fiebre de hueso roto",
     "description": "Tengo mucha fiebre y me siento agotado. Consume <mag> puntos de Resistencia."
   },
   "_Seed_DiseaseBoneBreakFever_EnemyScriptEffect": {
-    "name": "Enfermedad: Fiebre de la fractura ósea"
+    "name": "Enfermedad: Fiebre de hueso roto"
   },
   "_Seed_DiseaseBoneBreakFever_TrapEffect": {
-    "name": "Enfermedad: Fiebre de la fractura ósea",
+    "name": "Enfermedad: Fiebre de hueso roto",
     "description": "Tengo mucha fiebre y me siento agotado. Consume <mag> puntos de Resistencia."
   },
   "_Seed_DiseaseBoneBreakFever_TrapScriptEffect": {
-    "name": "Enfermedad: Fiebre de la fractura ósea"
+    "name": "Enfermedad: Fiebre de hueso roto"
   },
   "_Seed_DiseaseBrainRot_EnemyEffect": {
     "name": "Enfermedad: Podredumbre cerebral",
@@ -2672,18 +2672,18 @@
     "name": "Enfermedad: Podredumbre parda"
   },
   "_Seed_DiseaseChanthraxBlight_EnemyEffect": {
-    "name": "Enfermedad: Plaga de Chanthrax",
+    "name": "Enfermedad: Plaga de chanthrax",
     "description": "Siento las piernas rígidas y pesadas, lo que hace que los movimientos ágiles me resulten cada vez más difíciles. La armadura ligera reduce el daño en un <25> %."
   },
   "_Seed_DiseaseChanthraxBlight_EnemyScriptEffect": {
-    "name": "Enfermedad: Plaga de Chanthrax"
+    "name": "Enfermedad: Plaga de chanthrax"
   },
   "_Seed_DiseaseChanthraxBlight_TrapEffect": {
-    "name": "Enfermedad: Plaga de Chanthrax",
+    "name": "Enfermedad: Plaga de chanthrax",
     "description": "Siento las piernas rígidas y pesadas, lo que hace que los movimientos ágiles me resulten cada vez más difíciles. La armadura ligera reduce el daño en un <25> %."
   },
   "_Seed_DiseaseChanthraxBlight_TrapScriptEffect": {
-    "name": "Enfermedad: Plaga de Chanthrax"
+    "name": "Enfermedad: Plaga de chanthrax"
   },
   "_Seed_DiseaseChills_EnemyEffect": {
     "name": "Enfermedad: Escalofríos",
@@ -2700,158 +2700,158 @@
     "name": "Enfermedad: Escalofríos"
   },
   "_Seed_DiseaseCollywobbles_EnemyEffect": {
-    "name": "Enfermedad: Collywobbles",
+    "name": "Enfermedad: Retortijones",
     "description": "Siento las piernas débiles e inestables, y me cuesta mantener el equilibrio cuando me golpean. La armadura pesada reduce el daño en un <25> %."
   },
   "_Seed_DiseaseCollywobbles_EnemyScriptEffect": {
-    "name": "Enfermedad: Collywobbles"
+    "name": "Enfermedad: Retortijones"
   },
   "_Seed_DiseaseCollywobbles_TrapEffect": {
-    "name": "Enfermedad: Collywobbles",
+    "name": "Enfermedad: Retortijones",
     "description": "Siento las piernas débiles e inestables, y me cuesta mantener el equilibrio cuando me golpean. La armadura pesada reduce el daño en un <25> %."
   },
   "_Seed_DiseaseCollywobbles_TrapScriptEffect": {
-    "name": "Enfermedad: Collywobbles"
+    "name": "Enfermedad: Retortijones"
   },
   "_Seed_DiseaseDampworm_EnemyEffect": {
-    "name": "Enfermedad: Gusano húmedo",
+    "name": "Enfermedad: Gusano de humedad",
     "description": "Mi cuerpo está cubierto de un sudor pegajoso y mis músculos se contraen sin que pueda controlarlo. Soy un <mag>% más vulnerable a las descargas eléctricas."
   },
   "_Seed_DiseaseDampworm_EnemyScriptEffect": {
-    "name": "Enfermedad: Gusano húmedo"
+    "name": "Enfermedad: Gusano de humedad"
   },
   "_Seed_DiseaseDampworm_TrapEffect": {
-    "name": "Enfermedad: Gusano húmedo",
+    "name": "Enfermedad: Gusano de humedad",
     "description": "Mi cuerpo está cubierto de un sudor pegajoso y mis músculos se contraen sin que pueda controlarlo. Soy un <mag>% más vulnerable a las descargas eléctricas."
   },
   "_Seed_DiseaseDampworm_TrapScriptEffect": {
-    "name": "Enfermedad: Gusano húmedo"
+    "name": "Enfermedad: Gusano de humedad"
   },
   "_Seed_DiseaseDroops_EnemyEffect": {
-    "name": "Enfermedad: Droops",
+    "name": "Enfermedad: Decaimiento",
     "description": "Mis músculos no tienen fuerza y siento las extremidades flácidas. El daño de las armas de una y dos manos es un <mag> % menor."
   },
   "_Seed_DiseaseDroops_EnemyScriptEffect": {
-    "name": "Enfermedad: Droops"
+    "name": "Enfermedad: Decaimiento"
   },
   "_Seed_DiseaseDroops_TrapEffect": {
-    "name": "Enfermedad: Droops",
+    "name": "Enfermedad: Decaimiento",
     "description": "Mis músculos no tienen fuerza y siento las extremidades flácidas. El daño de las armas de una y dos manos es un <mag> % menor."
   },
   "_Seed_DiseaseDroops_TrapScriptEffect": {
-    "name": "Enfermedad: Droops"
+    "name": "Enfermedad: Decaimiento"
   },
   "_Seed_DiseaseFeebleLimb_EnemyEffect": {
-    "name": "Enfermedad: «Feeble Limb»",
+    "name": "Enfermedad: Extremidad débil",
     "description": "Siento los brazos débiles y temblorosos, y me cuesta levantar objetos pesados. Bloquear es un <mag>% menos eficaz."
   },
   "_Seed_DiseaseFeebleLimb_EnemyScriptEffect": {
-    "name": "Enfermedad: «Feeble Limb»"
+    "name": "Enfermedad: Extremidad débil"
   },
   "_Seed_DiseaseFeebleLimb_TrapEffect": {
-    "name": "Enfermedad: «Feeble Limb»",
+    "name": "Enfermedad: Extremidad débil",
     "description": "Siento los brazos débiles y temblorosos, y me cuesta levantar objetos pesados. Bloquear es un <mag>% menos eficaz."
   },
   "_Seed_DiseaseFeebleLimb_TrapScriptEffect": {
-    "name": "Enfermedad: «Feeble Limb»"
+    "name": "Enfermedad: Extremidad débil"
   },
   "_Seed_DiseaseGreenspore_EnemyEffect": {
-    "name": "Enfermedad: Espora Verde",
+    "name": "Enfermedad: Espora verde",
     "description": "Mi estado de ánimo es sombrío, y cada vez estoy más enfadado e irritable. Los precios son un <mag> % más caros. La persuasión y la intimidación son un <mag> % más difíciles."
   },
   "_Seed_DiseaseGreenspore_EnemyScriptEffect": {
-    "name": "Enfermedad: Espora Verde"
+    "name": "Enfermedad: Espora verde"
   },
   "_Seed_DiseaseGreenspore_TrapEffect": {
-    "name": "Enfermedad: Espora Verde",
+    "name": "Enfermedad: Espora verde",
     "description": "Mi estado de ánimo es sombrío, y cada vez estoy más enfadado e irritable. Los precios son un <mag> % más caros. La persuasión y la intimidación son un <mag> % más difíciles."
   },
   "_Seed_DiseaseGreenspore_TrapScriptEffect": {
-    "name": "Enfermedad: Espora Verde"
+    "name": "Enfermedad: Espora verde"
   },
   "_Seed_DiseaseHelljoint_EnemyEffect": {
-    "name": "Enfermedad: Helljoint",
+    "name": "Enfermedad: Articulación infernal",
     "description": "Tengo las articulaciones rígidas e hinchadas, y cualquier movimiento brusco me provoca un dolor ardiente en las extremidades. La herrería es un <mag>% menos eficaz."
   },
   "_Seed_DiseaseHelljoint_EnemyScriptEffect": {
-    "name": "Enfermedad: Helljoint"
+    "name": "Enfermedad: Articulación infernal"
   },
   "_Seed_DiseaseHelljoint_TrapEffect": {
-    "name": "Enfermedad: Helljoint",
+    "name": "Enfermedad: Articulación infernal",
     "description": "Tengo las articulaciones rígidas e hinchadas, y cualquier movimiento brusco me provoca un dolor ardiente en las extremidades. La herrería es un <mag>% menos eficaz."
   },
   "_Seed_DiseaseHelljoint_TrapScriptEffect": {
-    "name": "Enfermedad: Helljoint"
+    "name": "Enfermedad: Articulación infernal"
   },
   "_Seed_DiseaseRattles_EnemyEffect": {
-    "name": "Enfermedad: Rattles",
+    "name": "Enfermedad: Traqueteo",
     "description": "Mis músculos se contraen de forma incontrolable, y realizar incluso las tareas más sencillas me exige un enorme esfuerzo. La resistencia se regenera un <mag> % más lentamente."
   },
   "_Seed_DiseaseRattles_EnemyScriptEffect": {
-    "name": "Enfermedad: Rattles"
+    "name": "Enfermedad: Traqueteo"
   },
   "_Seed_DiseaseRattles_TrapEffect": {
-    "name": "Enfermedad: Rattles",
+    "name": "Enfermedad: Traqueteo",
     "description": "Mis músculos se contraen de forma incontrolable, y realizar incluso las tareas más sencillas me exige un enorme esfuerzo. La resistencia se regenera un <mag> % más lentamente."
   },
   "_Seed_DiseaseRattles_TrapScriptEffect": {
-    "name": "Enfermedad: Rattles"
+    "name": "Enfermedad: Traqueteo"
   },
   "_Seed_DiseaseRedRage_EnemyEffect": {
-    "name": "Enfermedad: Furia Roja",
+    "name": "Enfermedad: Rabia roja",
     "description": "Me pongo nervioso cuando la gente se me acerca y me cuesta sentir cualquier tipo de benevolencia hacia los demás. Los hechizos de restauración son <mag> menos efectivos."
   },
   "_Seed_DiseaseRedRage_EnemyScriptEffect": {
-    "name": "Enfermedad: Furia Roja"
+    "name": "Enfermedad: Rabia roja"
   },
   "_Seed_DiseaseRedRage_TrapEffect": {
-    "name": "Enfermedad: Furia Roja",
+    "name": "Enfermedad: Rabia roja",
     "description": "Me pongo nervioso cuando la gente se me acerca y me cuesta sentir cualquier tipo de benevolencia hacia los demás. Los hechizos de restauración son <mag> menos eficaces."
   },
   "_Seed_DiseaseRedRage_TrapScriptEffect": {
-    "name": "Enfermedad: Furia Roja"
+    "name": "Enfermedad: Rabia roja"
   },
   "_Seed_DiseaseRockjoint_EnemyEffect": {
-    "name": "Enfermedad: Rockjoint",
+    "name": "Enfermedad: Articulaciones rígidas",
     "description": "Tengo las articulaciones hinchadas y rígidas, lo que me provoca un dolor crónico. Tu eficacia con las armas cuerpo a cuerpo se reduce en un <mag>%."
   },
   "_Seed_DiseaseRockjoint_EnemyScriptEffect": {
-    "name": "Enfermedad: Rockjoint"
+    "name": "Enfermedad: Articulaciones rígidas"
   },
   "_Seed_DiseaseRockjoint_TrapEffect": {
-    "name": "Enfermedad: Rockjoint",
+    "name": "Enfermedad: Articulaciones rígidas",
     "description": "Tengo las articulaciones hinchadas y rígidas, lo que me provoca un dolor crónico. Tu eficacia con las armas cuerpo a cuerpo se reduce en un <mag>%."
   },
   "_Seed_DiseaseRockjoint_TrapScriptEffect": {
-    "name": "Enfermedad: Rockjoint"
+    "name": "Enfermedad: Articulaciones rígidas"
   },
   "_Seed_DiseaseRotbone_EnemyEffect": {
-    "name": "Enfermedad: Huesos podridos",
+    "name": "Enfermedad: Hueso podrido",
     "description": "Siento un dolor punzante en los huesos, e incluso los golpes más leves me resultan increíblemente dolorosos. Los ataques sin armas infligen <mag> menos daño."
   },
   "_Seed_DiseaseRotbone_EnemyScriptEffect": {
-    "name": "Enfermedad: Huesos podridos"
+    "name": "Enfermedad: Hueso podrido"
   },
   "_Seed_DiseaseRotbone_TrapEffect": {
-    "name": "Enfermedad: Huesos podridos",
+    "name": "Enfermedad: Hueso podrido",
     "description": "Siento un dolor punzante en los huesos, e incluso los golpes más leves me resultan increíblemente dolorosos. Los ataques sin armas infligen <mag> menos daño."
   },
   "_Seed_DiseaseRotbone_TrapScriptEffect": {
-    "name": "Enfermedad: Huesos podridos"
+    "name": "Enfermedad: Hueso podrido"
   },
   "_Seed_DiseaseRustChancre_EnemyEffect": {
-    "name": "Enfermedad: Cancro de la roya",
+    "name": "Enfermedad: Chancro de óxido",
     "description": "Tengo la piel hinchada y cubierta de llagas abiertas, y los músculos me dan espasmos dolorosos. Soy un <mag>% más vulnerable al veneno."
   },
   "_Seed_DiseaseRustChancre_EnemyScriptEffect": {
-    "name": "Enfermedad: Cancro de la roya"
+    "name": "Enfermedad: Chancro de óxido"
   },
   "_Seed_DiseaseRustChancre_TrapEffect": {
-    "name": "Enfermedad: Cancro de la roya",
+    "name": "Enfermedad: Chancro de óxido",
     "description": "Tengo la piel hinchada y cubierta de llagas abiertas, y los músculos me dan espasmos dolorosos. Soy un <mag>% más vulnerable al veneno."
   },
   "_Seed_DiseaseRustChancre_TrapScriptEffect": {
-    "name": "Enfermedad: Cancro de la roya"
+    "name": "Enfermedad: Chancro de óxido"
   },
   "_Seed_DiseaseScalonSunburn_EnemyEffect": {
     "name": "Enfermedad: Quemadura solar de Scalon",
@@ -2964,88 +2964,88 @@
     "name": "Enfermedad: Fiebre del pantano"
   },
   "_Seed_DiseaseTicklebritch_EnemyEffect": {
-    "name": "Enfermedad: Ticklebritch",
+    "name": "Enfermedad: Comezón",
     "description": "Tengo las piernas cubiertas de un sarpullido que pica, y me siento irracionalmente inseguro de mí mismo y de tus habilidades. Los hechizos de ilusión son <mag> menos efectivos."
   },
   "_Seed_DiseaseTicklebritch_EnemyScriptEffect": {
-    "name": "Enfermedad: Ticklebritch"
+    "name": "Enfermedad: Comezón"
   },
   "_Seed_DiseaseTicklebritch_TrapEffect": {
-    "name": "Enfermedad: Ticklebritch",
+    "name": "Enfermedad: Comezón",
     "description": "Tengo las piernas cubiertas de un sarpullido que pica, y me siento irracionalmente inseguro de mí mismo y de tus habilidades. Los hechizos de ilusión son <mag> menos efectivos."
   },
   "_Seed_DiseaseTicklebritch_TrapScriptEffect": {
-    "name": "Enfermedad: Ticklebritch"
+    "name": "Enfermedad: Comezón"
   },
   "_Seed_DiseaseTunnelCough_EnemyEffect": {
-    "name": "Enfermedad: Tos del túnel",
+    "name": "Enfermedad: Tos de túnel",
     "description": "Siento la garganta en llamas y tengo una tos seca incontrolable. Moverse a escondidas es un <mag>% menos eficaz."
   },
   "_Seed_DiseaseTunnelCough_EnemyScriptEffect": {
-    "name": "Enfermedad: Tos del túnel"
+    "name": "Enfermedad: Tos de túnel"
   },
   "_Seed_DiseaseTunnelCough_TrapEffect": {
-    "name": "Enfermedad: Tos del túnel",
+    "name": "Enfermedad: Tos de túnel",
     "description": "Siento la garganta en llamas y tengo una tos seca incontrolable. Moverse a hurtadillas es un <mag>% menos eficaz."
   },
   "_Seed_DiseaseTunnelCough_TrapScriptEffect": {
-    "name": "Enfermedad: Tos del túnel"
+    "name": "Enfermedad: Tos de túnel"
   },
   "_Seed_DiseaseWitbane_EnemyEffect": {
-    "name": "Enfermedad: Witbane",
+    "name": "Enfermedad: Demencia lunar",
     "description": "Me siento desorientado y me cuesta recordar cosas. La Magicka se regenera un <mag> % más lentamente."
   },
   "_Seed_DiseaseWitbane_EnemyScriptEffect": {
-    "name": "Enfermedad: Witbane"
+    "name": "Enfermedad: Demencia lunar"
   },
   "_Seed_DiseaseWitbane_TrapEffect": {
-    "name": "Enfermedad: Witbane",
+    "name": "Enfermedad: Demencia lunar",
     "description": "Me siento desorientado y me cuesta recordar cosas. La Magicka se regenera un <mag>% más lentamente."
   },
   "_Seed_DiseaseWitbane_TrapScriptEffect": {
-    "name": "Enfermedad: Witbane"
+    "name": "Enfermedad: Demencia lunar"
   },
   "_Seed_DiseaseWither_EnemyEffect": {
-    "name": "Enfermedad: Wither",
+    "name": "Enfermedad: Marchitez",
     "description": "Me siento débil y letárgico, e incluso las tareas más sencillas me dejan agotado. Me resta <mag> puntos de salud."
   },
   "_Seed_DiseaseWither_EnemyScriptEffect": {
-    "name": "Enfermedad: Wither"
+    "name": "Enfermedad: Marchitez"
   },
   "_Seed_DiseaseWither_TrapEffect": {
-    "name": "Enfermedad: Wither",
+    "name": "Enfermedad: Marchitez",
     "description": "Me siento débil y letárgico, e incluso las tareas más sencillas me dejan agotado. Me resta <mag> puntos de salud."
   },
   "_Seed_DiseaseWither_TrapScriptEffect": {
-    "name": "Enfermedad: Wither"
+    "name": "Enfermedad: Marchitez"
   },
   "_Seed_DiseaseWitlessPox_EnemyEffect": {
-    "name": "Enfermedad: Viruela estúpida",
+    "name": "Enfermedad: Viruela de la insensatez",
     "description": "Mi mente está aturdida y me cuesta recordar incluso la información más básica. La alquimia es un <mag>% menos eficaz."
   },
   "_Seed_DiseaseWitlessPox_EnemyScriptEffect": {
-    "name": "Enfermedad: Viruela estúpida"
+    "name": "Enfermedad: Viruela de la insensatez"
   },
   "_Seed_DiseaseWitlessPox_TrapEffect": {
-    "name": "Enfermedad: Viruela estúpida",
+    "name": "Enfermedad: Viruela de la insensatez",
     "description": "Mi mente está aturdida y te cuesta recordar incluso la información más básica. La alquimia es un <mag>% menos eficaz."
   },
   "_Seed_DiseaseWitlessPox_TrapScriptEffect": {
-    "name": "Enfermedad: Viruela estúpida"
+    "name": "Enfermedad: Viruela de la insensatez"
   },
   "_Seed_DiseaseYellowTick_EnemyEffect": {
-    "name": "Enfermedad: Niguilla amarilla",
+    "name": "Enfermedad: Garrapata amarilla",
     "description": "Me siento débil y tengo el cuerpo cubierto de marcas oscuras parecidas a moratones. La salud se regenera un <mag> % más lentamente."
   },
   "_Seed_DiseaseYellowTick_EnemyScriptEffect": {
-    "name": "Enfermedad: Niguilla amarilla"
+    "name": "Enfermedad: Garrapata amarilla"
   },
   "_Seed_DiseaseYellowTick_TrapEffect": {
-    "name": "Enfermedad: Niguilla amarilla",
+    "name": "Enfermedad: Garrapata amarilla",
     "description": "Me siento débil y tengo el cuerpo cubierto de marcas oscuras parecidas a moratones. La salud se regenera un <mag> % más lentamente."
   },
   "_Seed_DiseaseYellowTick_TrapScriptEffect": {
-    "name": "Enfermedad: Niguilla amarilla"
+    "name": "Enfermedad: Garrapata amarilla"
   },
   "_Seed_DrinkFromStream": {
     "name": "Beber del arroyo"
@@ -3423,19 +3423,19 @@
     "name": "Ataxia"
   },
   "DiseaseBoneBreakFever": {
-    "name": "Fiebre de la fractura ósea"
+    "name": "Fiebre de hueso roto"
   },
   "DiseaseBrainRot": {
-    "name": "Brain Rot"
+    "name": "Podredumbre cerebral"
   },
   "DiseaseRattles": {
-    "name": "Sonajeros"
+    "name": "Traqueteo"
   },
   "DiseaseRockjoint": {
-    "name": "Rockjoint"
+    "name": "Articulaciones rígidas"
   },
   "DiseaseWitbane": {
-    "name": "Witbane"
+    "name": "Demencia lunar"
   },
   "DLC2DiseaseBlackHeartBlight": {
     "name": "Plaga de corazón negro"
@@ -3453,19 +3453,19 @@
     "name": "Ataxia"
   },
   "TrapDiseaseBoneBreakFever": {
-    "name": "Fiebre de la fractura ósea"
+    "name": "Fiebre de hueso roto"
   },
   "TrapDiseaseBrainRot": {
-    "name": "Brain Rot"
+    "name": "Podredumbre cerebral"
   },
   "TrapDiseaseRattles": {
-    "name": "Sonajeros"
+    "name": "Traqueteo"
   },
   "TrapDiseaseRockjoint": {
-    "name": "Rockjoint"
+    "name": "Articulaciones rígidas"
   },
   "TrapDiseaseWitbane": {
-    "name": "Witbane"
+    "name": "Demencia lunar"
   },
   "VampireCureDisease": {
     "name": "Cura todas las enfermedades antes de realizar cambios"
@@ -3502,103 +3502,103 @@
     "name": "Poción para curar enfermedades"
   },
   "_Seed_DiseaseAddictionDUPLICATE002": {
-    "name": "Síndrome de abstinencia leve de skooma"
+    "name": "Abstinencia de skooma leve"
   },
   "_Seed_DiseaseAddictionDUPLICATE003": {
-    "name": "Retirada moderada de skooma"
+    "name": "Abstinencia de skooma moderada"
   },
   "_Seed_DiseaseAddictionDUPLICATE004": {
-    "name": "Síndrome de abstinencia grave de skooma"
+    "name": "Abstinencia de skooma grave"
   },
   "_Seed_DiseaseAddictionDUPLICATE005": {
-    "name": "skooma: síndrome de abstinencia incapacitante"
+    "name": "Abstinencia de skooma incapacitante"
   },
   "_Seed_DiseaseAddictionDUPLICATE006": {
-    "name": "Abstinencia mortal de skooma"
+    "name": "Abstinencia de skooma mortal"
   },
   "_Seed_DiseaseAshChancreTrap": {
-    "name": "Ash-Chancre"
+    "name": "Chancro de ceniza"
   },
   "_Seed_DiseaseAshWoeBlightTrap": {
-    "name": "Ash Woe Blight"
+    "name": "Plaga de aflicción de ceniza"
   },
   "_Seed_DiseaseAstralVaporsTrap": {
-    "name": "Vapores Astrales"
+    "name": "Vapores astrales"
   },
   "_Seed_DiseaseBloodLungTrap": {
-    "name": "Blood Lung"
+    "name": "Pulmón de sangre"
   },
   "_Seed_DiseaseBrownRotTrap": {
-    "name": "Brown Rot"
+    "name": "Podredumbre parda"
   },
   "_Seed_DiseaseChanthraxBlightTrap": {
-    "name": "Chanthrax Blight"
+    "name": "Plaga de chanthrax"
   },
   "_Seed_DiseaseChillsTrap": {
     "name": "Escalofríos"
   },
   "_Seed_DiseaseCollywobblesTrap": {
-    "name": "Collywobbles"
+    "name": "Retortijones"
   },
   "_Seed_DiseaseDampwormTrap": {
-    "name": "Dampworm"
+    "name": "Gusano de humedad"
   },
   "_Seed_DiseaseFeebleLimbTrap": {
-    "name": "Feeble Limb"
+    "name": "Extremidad débil"
   },
   "_Seed_DiseaseGreensporeTrap": {
-    "name": "Greenspore"
+    "name": "Espora verde"
   },
   "_Seed_DiseaseHelljointTrap": {
-    "name": "Helljoint"
+    "name": "Articulación infernal"
   },
   "_Seed_DiseaseRedRageTrap": {
-    "name": "Red Rage"
+    "name": "Rabia roja"
   },
   "_Seed_DiseaseRotboneTrap": {
-    "name": "Rotbone"
+    "name": "Hueso podrido"
   },
   "_Seed_DiseaseRustChancreTrap": {
-    "name": "Rust Chancre"
+    "name": "Chancro de óxido"
   },
   "_Seed_DiseaseScalonSunburnTrap": {
-    "name": "Scalon Sunburn"
+    "name": "Quemadura solar de Scalon"
   },
   "_Seed_DiseaseSerpiginousDementiaTrap": {
     "name": "Demencia serpiginosa"
   },
   "_Seed_DiseaseShakesTrap": {
-    "name": "Shakes"
+    "name": "Temblores"
   },
   "_Seed_DiseaseStomachRotTrap": {
-    "name": "*Gastroenteritis*"
+    "name": "Podredumbre estomacal"
   },
   "_Seed_DiseaseSwampFeverTrap": {
     "name": "Fiebre del pantano"
   },
   "_Seed_DiseaseTicklebritchTrap": {
-    "name": "Ticklebritch"
+    "name": "Comezón"
   },
   "_Seed_DiseaseTunnelCoughTrap": {
-    "name": "Tos del túnel"
+    "name": "Tos de túnel"
   },
   "_Seed_DiseaseWitherTrap": {
-    "name": "Wither"
+    "name": "Marchitez"
   },
   "_Seed_DiseaseWitlessPoxTrap": {
-    "name": "Witless Pox"
+    "name": "Viruela de la insensatez"
   },
   "_Seed_DiseaseYellowTickTrap": {
-    "name": "Marca amarilla"
+    "name": "Garrapata amarilla"
   },
   "_Seed_DLC2DiseaseDroops1": {
     "name": "Decaimiento leve"
   },
   "_Seed_DLC2DiseaseDroops2": {
-    "name": "Moderado Droops"
+    "name": "Decaimiento moderado"
   },
   "_Seed_DLC2DiseaseDroops3": {
-    "name": "Caídas severas"
+    "name": "Decaimiento grave"
   },
   "_Seed_DLC2DiseaseDroops4": {
     "name": "Decaimiento incapacitante"
@@ -3759,7 +3759,7 @@
     "name": "Poción de cura: Escalofríos"
   },
   "_Seed_CureColliwobbles": {
-    "name": "Poción para curar el malestar estomacal"
+    "name": "Poción de cura: Retortijones"
   },
   "_Seed_CureDampworm": {
     "name": "Poción de cura: Gusano de humedad"
@@ -3816,7 +3816,7 @@
     "name": "Poción de cura: Tos de túnel"
   },
   "_Seed_CureVampirism": {
-    "name": "Poción de cura para Sanguinare Vampiris"
+    "name": "Poción de cura: Sanguinare Vampiris"
   },
   "_Seed_CureWitbane": {
     "name": "Poción de cura: Demencia lunar"
