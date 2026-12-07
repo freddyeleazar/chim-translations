@@ -1,0 +1,50 @@
+name: build-campfire-esp
+
+on:
+  workflow_dispatch:
+    inputs:
+      baseline:
+        description: Build without applying translations (baseline check)
+        type: boolean
+        default: false
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout translation project
+        uses: actions/checkout@v4
+
+      - name: Checkout Campfire source
+        uses: actions/checkout@v4
+        with:
+          repository: CageTV/Campfire-2026
+          ref: v1.2.1
+          path: src
+
+      - name: Download Spriggit CLI
+        shell: pwsh
+        run: |
+          Invoke-WebRequest -Uri "https://github.com/Mutagen-Modding/Spriggit/releases/download/0.41.0/SpriggitCLI.zip" -OutFile spriggit.zip
+          Expand-Archive spriggit.zip -DestinationPath spriggit
+          $exe = Get-ChildItem spriggit -Recurse -Filter Spriggit.CLI.exe | Select-Object -First 1
+          Write-Host "Spriggit: $($exe.FullName)"
+
+      - name: Apply ESP translation
+        if: ${{ !inputs.baseline }}
+        run: node scripts/apply-esp-es.mjs --source src/src/esp/Campfire --map translations/campfire/esp-es.json
+
+      - name: Deserialize ESP
+        shell: pwsh
+        run: |
+          $exe = (Get-ChildItem spriggit -Recurse -Filter Spriggit.CLI.exe | Select-Object -First 1).FullName
+          New-Item -ItemType Directory -Force -Path out | Out-Null
+          & $exe deserialize --InputPath src/src/esp/Campfire --OutputPath out/Campfire.esm --PackageName Spriggit.Yaml.Skyrim --PackageVersion 0.41.0
+          if (!(Test-Path out/Campfire.esm)) { throw "Campfire.esm was not produced" }
+          Get-Item out/Campfire.esm | Select-Object FullName, Length
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: campfire-esp
+          path: out/Campfire.esm
