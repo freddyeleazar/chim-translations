@@ -212,6 +212,13 @@ for (const id of Object.keys(map)) {
   if (m && diseases[m[1]]) setName(id, `Curar ${diseases[m[1]].toLowerCase()}`);
 }
 
+// --- Dialogue topics (the options the player picks at innkeepers and shrines).
+setName('_Seed_InnMealTopic', 'Quisiera pedir una comida.');
+setName('_Seed_InnRefillTopic', 'Quisiera que me rellenaran los odres y las botellas vacías.');
+setName('_Seed_CureDiseaseTopic', 'Por favor, cúrame las enfermedades.');
+setName('DialogueGenericVigilantsOfStendarrCureDiseaseTopic', 'Por favor, cúrame las enfermedades.');
+setName('WEDL12GivePotion', 'Tengo una poción para curar enfermedades.');
+
 // --- Skill name consistency in descriptions.
 for (const entry of Object.values(map)) {
   if (entry.description) entry.description = entry.description.replace(/\bCarteo\b/g, 'Carterismo');
