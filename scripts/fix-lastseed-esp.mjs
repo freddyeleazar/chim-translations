@@ -267,7 +267,7 @@ map._Seed_TranslationHandlerQuest.properties = {
   foodMedium: ' (Normal)',
   foodFilling: ' (Contundente)',
   foodHearty: ' (Abundante)',
-  drinkWeak: ' (Débil)',
+  drinkWeak: ' (Suave)',
   drinkModerate: ' (Grado medio)',
   drinkStrong: ' (Fuerte)',
   DiseaseContracted: 'He contraído ',
@@ -314,6 +314,19 @@ map._Seed_TranslationHandlerQuest.properties = {
   DiseaseWitlessPox: 'Viruela de la insensatez',
   DiseaseYellowTick: 'Garrapata amarilla',
 };
+
+// --- Perk messages that kept an English tree name.
+setDesc('_Seed_PerkAdvancement', 'Ha aumentado el progreso de la ventaja de Abastecimiento.');
+setName('_Seed_PN_Provisioning_3_SkoomaFiend', 'Adicto al skooma');
+
+// --- Provisioning skill page titles (EditorIDs do not always match the perk name).
+for (const [id, title] of Object.entries({
+  _Seed_Campfire_Skill_IronStomach: 'PELEÓN BORRACHO',
+  _Seed_Campfire_Skill_Outdoorsman: 'AMANTE DE LA NATURALEZA',
+})) {
+  const entry = map[id];
+  if (entry?.description) entry.description = entry.description.replace(/^[^\r\n]*/, title);
+}
 
 // --- Skill name consistency in descriptions.
 for (const entry of Object.values(map)) {
