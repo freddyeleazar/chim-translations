@@ -1,0 +1,8 @@
+MutagenObjectType: GameSettingString
+FormKey: 0D449C:Skyrim.esm
+VersionControl: 1978415
+EditorID: sRemoveItemfromInventory
+Version2: 2
+Data:
+  TargetLanguage: English
+  Value: 'Eliminado/a'
