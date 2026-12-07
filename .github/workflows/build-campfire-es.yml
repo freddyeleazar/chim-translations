@@ -1,0 +1,46 @@
+name: build-campfire-es
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout translation project
+        uses: actions/checkout@v4
+
+      - name: Checkout Campfire source
+        uses: actions/checkout@v4
+        with:
+          repository: CageTV/Campfire-2026
+          ref: v1.2.1
+          path: src
+
+      - uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: x64
+
+      - uses: lukka/run-vcpkg@v11
+        with:
+          vcpkgJsonGlob: src/plugin/build-local/vcpkg.json
+
+      - name: Apply UI translation
+        run: node scripts/apply-es.mjs --source src --translation translations/campfire/es.json --files plugin/src/Menu.cpp,plugin/src/McmTable.h,plugin/src/NativeMcm.cpp,plugin/src/CutUp.cpp,plugin/src/Hotkeys.cpp --cmake plugin/CMakeLists.txt
+
+      - name: Validate translations
+        run: node scripts/validate-es.mjs --translation translations/campfire/es.json
+
+      - name: Configure
+        working-directory: src/plugin
+        run: cmake --preset release
+
+      - name: Build
+        working-directory: src/plugin
+        run: cmake --build --preset release
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: campfire-es
+          path: src/plugin/build/release/Campfire.dll
