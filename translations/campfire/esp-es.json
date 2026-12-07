@@ -124,7 +124,7 @@
     ]
   },
   "_Camp_CriticalError_SKSE": {
-    "description": "Error de Campfire: SKSE desactualizado\nSe ha detectado Script Extender, pero está desactualizado. Algunas funciones de Campfire no funcionarán. Actualiza a la última versión de SKSE.\nVersión detectada: %.4f\nVersión esperada: %.4f o superior",
+    "description": "Error de Campfire: SKSE desactualizado\nSe ha detectado Skyrim Script Extender, pero está desactualizado. Algunas funciones de Campfire no funcionarán. Actualiza a la última versión de SKSE.\nVersión detectada: %.4f\nVersión esperada: %.4f o superior",
     "buttons": [
       "De acuerdo"
     ]
@@ -880,19 +880,19 @@
     ]
   },
   "_Camp_Tutorial_FireBuilding_2": {
-    "description": "CÓMO HACER HOGARRAS\nLas hogueras se crean combinando tres elementos: combustible, yesca y una chispa.\nSelecciona «Hacer hoguera - Añadir combustible». Puedes usar ramas, astillas o libros destrozados como combustible inicial.",
+    "description": "CÓMO HACER HOGUERAS\nLas hogueras se crean combinando tres elementos: combustible, yesca y una chispa.\nSelecciona «Montar hoguera: añadir combustible (astillas)». Puedes usar ramas, astillas o libros destrozados como combustible inicial.",
     "buttons": [
       "De acuerdo"
     ]
   },
   "_Camp_Tutorial_FireBuilding_3": {
-    "description": "A continuación, selecciona «Encender fuego - Añadir yesca».\nyesca se utiliza para atrapar una chispa con la que prender el combustible. Se pueden utilizar muchos objetos diferentes como yesca.\nCada receta de «Añadir yesca» muestra la calidad del yesca. Cuanto mayor sea la calidad, más rápido se encenderá tu hoguera. La yesca que elijas es lo que determina el tiempo que tarda en encenderse el fuego.",
+    "description": "A continuación, selecciona «Montar hoguera: añadir yesca».\nLa yesca se utiliza para atrapar una chispa con la que prender el combustible. Se pueden utilizar muchos objetos diferentes como yesca.\nCada receta de «Añadir yesca» muestra la calidad de la yesca. Cuanto mayor sea la calidad, más rápido se encenderá tu hoguera. La yesca que elijas determina el tiempo que tarda en encenderse el fuego.",
     "buttons": [
       "De acuerdo"
     ]
   },
   "_Camp_Tutorial_FireBuilding_4": {
-    "description": "Por último, selecciona «Encender fuego - Iluminar».\nPuedes encender el fuego golpeando una piedra o utilizando magia.\nSi te mueves o recibes un golpe, el proceso de encendido se cancela y perderás tu yesca.",
+    "description": "Por último, selecciona «Montar hoguera: encender con magia» o «Montar hoguera: encender con piedra».\nPuedes encender el fuego golpeando una piedra o utilizando magia.\nSi te mueves o recibes un golpe, el proceso de encendido se cancela y perderás la yesca.",
     "buttons": [
       "De acuerdo"
     ]
@@ -911,13 +911,13 @@
     ]
   },
   "_Camp_Tutorial_SkillSystem_2": {
-    "description": "SISTEMA DE HABILIDADES\nSe puede acceder a árboles de habilidades especiales desde hogueras encendidas. Por defecto, la habilidad «Camping» está disponible. (Otros mods pueden añadir sus propias habilidades. Por ejemplo, «Frostfall» añade la habilidad «Resistencia»).\nAl igual que con las habilidades normales, haz clic en un nodo del árbol para obtener información sobre él y, posiblemente, desbloquearlo. Debes empezar por el nodo situado más abajo. Solo se requiere un rango en un nodo para avanzar al siguiente nodo del árbol.",
+    "description": "SISTEMA DE HABILIDADES\nSe puede acceder a árboles de habilidades especiales desde hogueras encendidas. Por defecto, la habilidad «Acampada» está disponible. (Otros mods pueden añadir sus propias habilidades. Por ejemplo, «Frostfall» añade la habilidad «Resistencia»).\nAl igual que con las habilidades normales, haz clic en un nodo del árbol para obtener información sobre él y, posiblemente, desbloquearlo. Debes empezar por el nodo situado más abajo. Solo se requiere un rango en un nodo para avanzar al siguiente nodo del árbol.",
     "buttons": [
       "De acuerdo"
     ]
   },
   "_Camp_Tutorial_SkillSystem_3": {
-    "description": "Estas habilidades tienen métodos de progresión únicos. Haz clic en la opción «Acerca de la habilidad» al seleccionar un nodo para obtener más información sobre la habilidad y cómo mejorarla.\nSi hay más de una habilidad disponible, aparecerán unos insectos-antorcha especiales. Al seleccionarlos, se mostrará la habilidad anterior o la siguiente.\nPara salir del sistema de habilidades, selecciona el icono rojo de la antorcha o, simplemente, aléjate de la hoguera.",
+    "description": "Estas habilidades tienen métodos de progresión únicos. Haz clic en la opción «Acerca de la habilidad» al seleccionar un nodo para obtener más información sobre la habilidad y cómo mejorarla.\nSi hay más de una habilidad disponible, aparecerán unos luciérnagas especiales. Al seleccionarlos, se mostrará la habilidad anterior o la siguiente.\nPara salir del sistema de habilidades, selecciona el icono rojo de la antorcha o, simplemente, aléjate de la hoguera.",
     "buttons": [
       "OK (Tutorial completo)"
     ]
@@ -992,16 +992,16 @@
     "description": "Alimenta las llamas reponiendo el combustible consumido. Arde durante 3 horas."
   },
   "_Camp_CampfireType_Fragile_Books": {
-    "name": "Montar hoguera: Añadir combustible (libros)",
-    "description": "Empieza a encender una hoguera débil que arde durante 1 hora. Emite un calor tenue."
+    "name": "Montar hoguera: añadir combustible (libros)",
+    "description": "Empieza a construir una hoguera débil que arde durante 1 hora. Emite un calor tenue."
   },
   "_Camp_CampfireType_Fragile_Branches": {
-    "name": "Montar hoguera: Añadir combustible (ramas)",
-    "description": "Empieza a encender una hoguera débil que arde durante 1 hora. Emite un calor tenue."
+    "name": "Montar hoguera: añadir combustible (ramas)",
+    "description": "Empieza a construir una hoguera débil que arde durante 1 hora. Emite un calor tenue."
   },
   "_Camp_CampfireType_Fragile_Kindling": {
-    "name": "Montar hoguera: Añadir combustible (astillas)",
-    "description": "Empieza a encender una hoguera débil que arde durante 1 hora. Emite un calor tenue."
+    "name": "Montar hoguera: añadir combustible (astillas)",
+    "description": "Empieza a construir una hoguera débil que arde durante 1 hora. Emite un calor tenue."
   },
   "_Camp_CampfireType_Roaring_Deadwood": {
     "name": "Hoguera rugiente",
@@ -1020,108 +1020,108 @@
     "description": "Alimenta las llamas reponiendo el combustible consumido. Arde durante 12 horas."
   },
   "_Camp_LightFireFlamesBook": {
-    "name": "Montar hoguera: Luz (Magia del fuego)",
+    "name": "Montar hoguera: encender con magia",
     "description": "Enciende el fuego canalizando con cuidado el calor hacia la yesca. La Destrucción mejora la velocidad de encendido. Aumenta la Destrucción."
   },
   "_Camp_LightFireStoneBook": {
-    "name": "Montar hoguera: Encender (golpear la piedra)",
-    "description": "Enciende el fuego golpeando una piedra. La habilidad «Firecraft» mejora la velocidad de encendido. Aumenta la habilidad «Camping»."
+    "name": "Montar hoguera: encender con piedra",
+    "description": "Enciende el fuego golpeando una piedra. La habilidad «Arte del fuego» mejora la velocidad de encendido. Aumenta la habilidad «Acampada»."
   },
   "_Camp_QuickLightFireFlamesDeadwoodBook": {
-    "name": "Encender y mantener una hoguera (magia)",
+    "name": "Montar y encender hoguera (magia)",
     "description": "Enciende una hoguera y préndele fuego con magia. Aumenta la Destrucción."
   },
   "_Camp_QuickLightFireFlamesFirewoodBook": {
-    "name": "Encender y mantener una hoguera (magia)",
+    "name": "Montar y encender hoguera (magia)",
     "description": "Enciende una hoguera y préndele fuego con magia. Aumenta la Destrucción."
   },
   "_Camp_QuickLightFireStoneDeadwoodBook": {
-    "name": "Hacer y encender una hoguera (golpear la piedra)",
+    "name": "Montar y encender hoguera (piedra)",
     "description": "Enciende una hoguera golpeando una piedra. Aumenta la habilidad de Acampada."
   },
   "_Camp_QuickLightFireStoneFirewoodBook": {
-    "name": "Hacer y encender una hoguera (golpear la piedra)",
+    "name": "Montar y encender hoguera (piedra)",
     "description": "Enciende una hoguera golpeando una piedra. Aumenta la habilidad de Acampada."
   },
   "_Camp_TinderType_BeehiveHusk": {
     "name": "Montar hoguera: añadir yesca (Cáscara de colmena)",
-    "description": "yesca de alta calidad. Muy fácil de encender en las condiciones meteorológicas actuales."
+    "description": "Yesca de alta calidad. Muy fácil de encender en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_BW_BeehiveHusk": {
     "name": "Montar hoguera: añadir yesca (Cáscara de colmena)",
-    "description": "yesca de alta calidad. Resulta algo complicado encenderla en las condiciones meteorológicas actuales."
+    "description": "Yesca de alta calidad. Resulta algo complicado encenderla en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_BW_CanisRoot": {
     "name": "Montar hoguera: añadir yesca (raíz de Canis)",
-    "description": "Calidad aceptable, yesca. Muy difícil de encender en las condiciones meteorológicas actuales."
+    "description": "Yesca de calidad aceptable. Muy difícil de encender en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_BW_Cotton": {
     "name": "Montar hoguera: añadir yesca (algodón de la tundra)",
-    "description": "yesca de buena calidad. Difícil de encender en las condiciones meteorológicas actuales."
+    "description": "Yesca de buena calidad. Difícil de encender en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_BW_DwarvenOil": {
     "name": "Montar hoguera: añadir yesca (aceite enano)",
-    "description": "Excelente calidad yesca. Fácil de encender en las condiciones meteorológicas actuales."
+    "description": "Yesca de excelente calidad. Fácil de encender en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_BW_HangingMoss": {
     "name": "Montar hoguera: añadir yesca (Musgo colgante)",
-    "description": "yesca de buena calidad. Difícil de encender en las condiciones meteorológicas actuales."
+    "description": "Yesca de buena calidad. Difícil de encender en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_BW_LinenWraps": {
     "name": "Montar hoguera: añadir yesca (vendas de lino)",
-    "description": "yesca de buena calidad. Difícil de encender en las condiciones meteorológicas actuales."
+    "description": "Yesca de buena calidad. Difícil de encender en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_BW_MoraTapinella": {
-    "name": "Montar hoguera: Añadir yesca (Mora Tapinella)",
-    "description": "Calidad aceptable yesca. Muy difícil de encender en las condiciones meteorológicas actuales."
+    "name": "Montar hoguera: añadir yesca (Mora Tapinella)",
+    "description": "Yesca de calidad aceptable. Muy difícil de encender en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_BW_Paper": {
     "name": "Montar hoguera: añadir yesca (rollo de papel)",
-    "description": "Calidad aceptable yesca. Muy difícil de encender en las condiciones meteorológicas actuales."
+    "description": "Yesca de calidad aceptable. Muy difícil de encender en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_BW_Shavings": {
     "name": "Montar hoguera: añadir yesca (virutas de madera)",
-    "description": "yesca de mala calidad. Extremadamente difícil de encender en las condiciones meteorológicas actuales."
+    "description": "Yesca de mala calidad. Extremadamente difícil de encender en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_BW_Straw": {
     "name": "Montar hoguera: añadir yesca (paja)",
-    "description": "yesca de alta calidad. Resulta algo complicado encenderla en las condiciones meteorológicas actuales."
+    "description": "Yesca de alta calidad. Resulta algo complicado encenderla en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_CanisRoot": {
     "name": "Montar hoguera: añadir yesca (raíz de Canis)",
-    "description": "Calidad aceptable, yesca. Resulta algo complicado encenderla en las condiciones meteorológicas actuales."
+    "description": "Yesca de calidad aceptable. Resulta algo complicado encenderla en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_Cotton": {
     "name": "Montar hoguera: añadir yesca (algodón de la tundra)",
-    "description": "yesca de buena calidad. Fácil de encender en las condiciones meteorológicas actuales."
+    "description": "Yesca de buena calidad. Fácil de encender en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_DwarvenOil": {
     "name": "Montar hoguera: añadir yesca (aceite enano)",
-    "description": "Excelente calidad, yesca. Es muy fácil de encender en las condiciones meteorológicas actuales."
+    "description": "Yesca de excelente calidad. Es muy fácil de encender en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_HangingMoss": {
     "name": "Montar hoguera: añadir yesca (musgo colgante)",
-    "description": "yesca de buena calidad. Fácil de encender en las condiciones meteorológicas actuales."
+    "description": "Yesca de buena calidad. Fácil de encender en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_LinenWraps": {
     "name": "Montar hoguera: añadir yesca (vendas de lino)",
-    "description": "yesca de buena calidad. Fácil de encender en las condiciones meteorológicas actuales."
+    "description": "Yesca de buena calidad. Fácil de encender en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_MoraTapinella": {
-    "name": "Montar hoguera: Añadir yesca (Mora Tapinella)",
-    "description": "Calidad aceptable, yesca. Resulta algo complicado encenderla en las condiciones meteorológicas actuales."
+    "name": "Montar hoguera: añadir yesca (Mora Tapinella)",
+    "description": "Yesca de calidad aceptable. Resulta algo complicado encenderla en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_Paper": {
     "name": "Montar hoguera: añadir yesca (rollo de papel)",
-    "description": "Calidad aceptable, yesca. Resulta algo complicado encenderla en las condiciones meteorológicas actuales."
+    "description": "Yesca de calidad aceptable. Resulta algo complicado encenderla en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_Shavings": {
     "name": "Montar hoguera: añadir yesca (virutas de madera)",
-    "description": "yesca de mala calidad. Difícil de encender en las condiciones meteorológicas actuales."
+    "description": "Yesca de mala calidad. Difícil de encender en las condiciones meteorológicas actuales."
   },
   "_Camp_TinderType_Straw": {
     "name": "Montar hoguera: añadir yesca (paja)",
-    "description": "yesca de alta calidad. Muy fácil de encender en las condiciones meteorológicas actuales."
+    "description": "Yesca de alta calidad. Muy fácil de encender en las condiciones meteorológicas actuales."
   },
   "_Camp_CampfireSpell": {
     "name": "Montar hoguera",
@@ -1406,103 +1406,103 @@
     "name": "Guanteletes de piel"
   },
   "_Camp_Backpack_Black": {
-    "name": "mochila, Pelo negro"
+    "name": "Mochila, piel negra"
   },
   "_Camp_Backpack_Black_Akatosh": {
-    "name": "mochila, Pelo negro (Akatosh)"
+    "name": "Mochila, piel negra (Akatosh)"
   },
   "_Camp_Backpack_Black_Arkay": {
-    "name": "mochila, Pelo negro (Arkay)"
+    "name": "Mochila, piel negra (Arkay)"
   },
   "_Camp_Backpack_Black_Dibella": {
-    "name": "mochila, Pelo negro (Dibella)"
+    "name": "Mochila, piel negra (Dibella)"
   },
   "_Camp_Backpack_Black_Dragon": {
-    "name": "mochila, Pelo negro (Kyne)"
+    "name": "Mochila, piel negra (Kyne)"
   },
   "_Camp_Backpack_Black_Julianos": {
-    "name": "mochila, Pelo negro (Julianos)"
+    "name": "Mochila, piel negra (Julianos)"
   },
   "_Camp_Backpack_Black_Kynareth": {
-    "name": "mochila, Pelo negro (Kynareth)"
+    "name": "Mochila, piel negra (Kynareth)"
   },
   "_Camp_Backpack_Black_Mara": {
-    "name": "mochila, Pelo negro (Mara)"
+    "name": "Mochila, piel negra (Mara)"
   },
   "_Camp_Backpack_Black_Stendarr": {
-    "name": "mochila, Pelo negro (Stendarr)"
+    "name": "Mochila, piel negra (Stendarr)"
   },
   "_Camp_Backpack_Black_Talos": {
-    "name": "mochila, Pelo negro (Talos)"
+    "name": "Mochila, piel negra (Talos)"
   },
   "_Camp_Backpack_Black_Zenithar": {
-    "name": "mochila, Pelo negro (Zenithar)"
+    "name": "Mochila, piel negra (Zenithar)"
   },
   "_Camp_Backpack_Brown": {
-    "name": "mochila, Pelo marrón"
+    "name": "Mochila, piel marrón"
   },
   "_Camp_Backpack_Brown_Akatosh": {
-    "name": "mochila, Pelo marrón (Akatosh)"
+    "name": "Mochila, piel marrón (Akatosh)"
   },
   "_Camp_Backpack_Brown_Arkay": {
-    "name": "mochila, Pelo marrón (Arkay)"
+    "name": "Mochila, piel marrón (Arkay)"
   },
   "_Camp_Backpack_Brown_Dibella": {
-    "name": "mochila, Piel marrón (Dibella)"
+    "name": "Mochila, piel marrón (Dibella)"
   },
   "_Camp_Backpack_Brown_Dragon": {
-    "name": "mochila, Pelo marrón (Kyne)"
+    "name": "Mochila, piel marrón (Kyne)"
   },
   "_Camp_Backpack_Brown_Julianos": {
-    "name": "mochila, Piel marrón (Julianos)"
+    "name": "Mochila, piel marrón (Julianos)"
   },
   "_Camp_Backpack_Brown_Kynareth": {
-    "name": "mochila, Piel marrón (Kynareth)"
+    "name": "Mochila, piel marrón (Kynareth)"
   },
   "_Camp_Backpack_Brown_Mara": {
-    "name": "mochila, Piel marrón (Mara)"
+    "name": "Mochila, piel marrón (Mara)"
   },
   "_Camp_Backpack_Brown_Stendarr": {
-    "name": "mochila, Piel marrón (Stendarr)"
+    "name": "Mochila, piel marrón (Stendarr)"
   },
   "_Camp_Backpack_Brown_Talos": {
-    "name": "mochila, Piel marrón (Talos)"
+    "name": "Mochila, piel marrón (Talos)"
   },
   "_Camp_Backpack_Brown_Zenithar": {
-    "name": "mochila, Piel marrón (Zenithar)"
+    "name": "Mochila, piel marrón (Zenithar)"
   },
   "_Camp_Backpack_White": {
-    "name": "mochila, Pelo blanco"
+    "name": "Mochila, piel blanca"
   },
   "_Camp_Backpack_White_Akatosh": {
-    "name": "mochila, Pelo blanco (Akatosh)"
+    "name": "Mochila, piel blanca (Akatosh)"
   },
   "_Camp_Backpack_White_Arkay": {
-    "name": "mochila, Pelo blanco (Arkay)"
+    "name": "Mochila, piel blanca (Arkay)"
   },
   "_Camp_Backpack_White_Dibella": {
-    "name": "mochila, Pelo blanco (Dibella)"
+    "name": "Mochila, piel blanca (Dibella)"
   },
   "_Camp_Backpack_White_Dragon": {
-    "name": "mochila, Pelo blanco (Kyne)"
+    "name": "Mochila, piel blanca (Kyne)"
   },
   "_Camp_Backpack_White_Julianos": {
-    "name": "mochila, Pelo blanco (Julianos)"
+    "name": "Mochila, piel blanca (Julianos)"
   },
   "_Camp_Backpack_White_Kynareth": {
-    "name": "mochila, Pelo blanco (Kynareth)"
+    "name": "Mochila, piel blanca (Kynareth)"
   },
   "_Camp_Backpack_White_Mara": {
-    "name": "mochila, Pelo blanco (Mara)"
+    "name": "Mochila, piel blanca (Mara)"
   },
   "_Camp_Backpack_White_Stendarr": {
-    "name": "mochila, Pelo blanco (Stendarr)"
+    "name": "Mochila, piel blanca (Stendarr)"
   },
   "_Camp_Backpack_White_Talos": {
-    "name": "mochila, Pelo blanco (Talos)"
+    "name": "Mochila, piel blanca (Talos)"
   },
   "_Camp_Backpack_White_Zenithar": {
-    "name": "mochila, Pelo blanco (Zenithar)"
+    "name": "Mochila, piel blanca (Zenithar)"
   },
   "_Camp_Cloak_BasicBurlap": {
     "name": "Capa de viaje, arpillera"
@@ -1517,94 +1517,94 @@
     "name": "Capa de viaje, de lino"
   },
   "_Camp_Reclaim_Backpack_Black_Akatosh": {
-    "name": "Separar: mochila, Piel negra - Amuleto de Akatosh"
+    "name": "Separar: Mochila, piel negra - Amuleto de Akatosh"
   },
   "_Camp_Reclaim_Backpack_Black_Arkay": {
-    "name": "Separar: mochila, Pelo negro - Amuleto de Arkay"
+    "name": "Separar: Mochila, piel negra - Amuleto de Arkay"
   },
   "_Camp_Reclaim_Backpack_Black_Dibella": {
-    "name": "Separar: mochila, Piel negra - Amuleto de Dibella"
+    "name": "Separar: Mochila, piel negra - Amuleto de Dibella"
   },
   "_Camp_Reclaim_Backpack_Black_Dragon": {
-    "name": "Separar: mochila, Pelo negro - Hueso de dragón"
+    "name": "Separar: Mochila, piel negra - Hueso de dragón"
   },
   "_Camp_Reclaim_Backpack_Black_Julianos": {
-    "name": "Separar: mochila, Piel negra - Amuleto de Julianos"
+    "name": "Separar: Mochila, piel negra - Amuleto de Julianos"
   },
   "_Camp_Reclaim_Backpack_Black_Kynareth": {
-    "name": "Separar: mochila, Piel negra - Amuleto de Kynareth"
+    "name": "Separar: Mochila, piel negra - Amuleto de Kynareth"
   },
   "_Camp_Reclaim_Backpack_Black_Mara": {
-    "name": "Separar: mochila, Piel negra - Amuleto de Mara"
+    "name": "Separar: Mochila, piel negra - Amuleto de Mara"
   },
   "_Camp_Reclaim_Backpack_Black_Stendarr": {
-    "name": "Separar: mochila, Piel negra - Amuleto de Stendarr"
+    "name": "Separar: Mochila, piel negra - Amuleto de Stendarr"
   },
   "_Camp_Reclaim_Backpack_Black_Talos": {
-    "name": "Separar: mochila, Piel negra - Amuleto de Talos"
+    "name": "Separar: Mochila, piel negra - Amuleto de Talos"
   },
   "_Camp_Reclaim_Backpack_Black_Zenithar": {
-    "name": "Separar: mochila, Piel negra - Amuleto de Zenithar"
+    "name": "Separar: Mochila, piel negra - Amuleto de Zenithar"
   },
   "_Camp_Reclaim_Backpack_Brown_Akatosh": {
-    "name": "Separar: mochila, Piel marrón - Amuleto de Akatosh"
+    "name": "Separar: Mochila, piel marrón - Amuleto de Akatosh"
   },
   "_Camp_Reclaim_Backpack_Brown_Arkay": {
-    "name": "Separar: mochila, Piel marrón - Amuleto de Arkay"
+    "name": "Separar: Mochila, piel marrón - Amuleto de Arkay"
   },
   "_Camp_Reclaim_Backpack_Brown_Dibella": {
-    "name": "Separar: mochila, Piel marrón - Amuleto de Dibella"
+    "name": "Separar: Mochila, piel marrón - Amuleto de Dibella"
   },
   "_Camp_Reclaim_Backpack_Brown_Dragon": {
-    "name": "Separar: mochila, Piel marrón - Hueso de dragón"
+    "name": "Separar: Mochila, piel marrón - Hueso de dragón"
   },
   "_Camp_Reclaim_Backpack_Brown_Julianos": {
-    "name": "Separar: mochila, Piel marrón - Amuleto de Julianos"
+    "name": "Separar: Mochila, piel marrón - Amuleto de Julianos"
   },
   "_Camp_Reclaim_Backpack_Brown_Kynareth": {
-    "name": "Separado: mochila. Piel marrón - Amuleto de Kynareth"
+    "name": "Separar: Mochila, piel marrón - Amuleto de Kynareth"
   },
   "_Camp_Reclaim_Backpack_Brown_Mara": {
-    "name": "Separar: mochila, Piel marrón - Amuleto de Mara"
+    "name": "Separar: Mochila, piel marrón - Amuleto de Mara"
   },
   "_Camp_Reclaim_Backpack_Brown_Stendarr": {
-    "name": "Separar: mochila, Piel marrón - Amuleto de Stendarr"
+    "name": "Separar: Mochila, piel marrón - Amuleto de Stendarr"
   },
   "_Camp_Reclaim_Backpack_Brown_Talos": {
-    "name": "Separar: mochila, Piel marrón - Amuleto de Talos"
+    "name": "Separar: Mochila, piel marrón - Amuleto de Talos"
   },
   "_Camp_Reclaim_Backpack_Brown_Zenithar": {
-    "name": "Separar: mochila, Piel marrón - Amuleto de Zenithar"
+    "name": "Separar: Mochila, piel marrón - Amuleto de Zenithar"
   },
   "_Camp_Reclaim_Backpack_White_Akatosh": {
-    "name": "Separar: mochila, Piel blanca - Amuleto de Akatosh"
+    "name": "Separar: Mochila, piel blanca - Amuleto de Akatosh"
   },
   "_Camp_Reclaim_Backpack_White_Arkay": {
-    "name": "Separar: mochila, Pelo blanco - Amuleto de Arkay"
+    "name": "Separar: Mochila, piel blanca - Amuleto de Arkay"
   },
   "_Camp_Reclaim_Backpack_White_Dibella": {
-    "name": "Separar: mochila, Piel blanca - Amuleto de Dibella"
+    "name": "Separar: Mochila, piel blanca - Amuleto de Dibella"
   },
   "_Camp_Reclaim_Backpack_White_Dragon": {
-    "name": "Separar: mochila, Piel blanca - Hueso de dragón"
+    "name": "Separar: Mochila, piel blanca - Hueso de dragón"
   },
   "_Camp_Reclaim_Backpack_White_Julianos": {
-    "name": "Separar: mochila, Pelo blanco - Amuleto de Julianos"
+    "name": "Separar: Mochila, piel blanca - Amuleto de Julianos"
   },
   "_Camp_Reclaim_Backpack_White_Kynareth": {
-    "name": "Separar: mochila, Piel blanca - Amuleto de Kynareth"
+    "name": "Separar: Mochila, piel blanca - Amuleto de Kynareth"
   },
   "_Camp_Reclaim_Backpack_White_Mara": {
-    "name": "Separar: mochila, Piel blanca - Amuleto de Mara"
+    "name": "Separar: Mochila, piel blanca - Amuleto de Mara"
   },
   "_Camp_Reclaim_Backpack_White_Stendarr": {
-    "name": "Separar: mochila, Pelo blanco - Amuleto de Stendarr"
+    "name": "Separar: Mochila, piel blanca - Amuleto de Stendarr"
   },
   "_Camp_Reclaim_Backpack_White_Talos": {
-    "name": "Separar: mochila, Piel blanca - Amuleto de Talos"
+    "name": "Separar: Mochila, piel blanca - Amuleto de Talos"
   },
   "_Camp_Reclaim_Backpack_White_Zenithar": {
-    "name": "Separar: mochila, Piel blanca - Amuleto de Zenithar"
+    "name": "Separar: Mochila, piel blanca - Amuleto de Zenithar"
   },
   "_Camp_WalkingStickShield": {
     "name": "Bastón"
@@ -1619,7 +1619,7 @@
     "name": "Mortero y maja"
   },
   "_Camp_CampfireItem_DestructionSkill": {
-    "name": "Destruction 20 o superior"
+    "name": "Destrucción 20 o superior"
   },
   "_Camp_CampfireItem_GoodWeather": {
     "name": "Cielo despejado"
@@ -1628,73 +1628,73 @@
     "name": "Libro en ruinas"
   },
   "_Camp_CookingPot_MISC": {
-    "name": "olla de cocina"
+    "name": "Olla de cocina"
   },
   "_Camp_CraftingPelt": {
     "name": "Placa de piel"
   },
   "_Camp_CraftingSinew": {
-    "name": "Ocultar Lace"
+    "name": "Cordón de cuero"
   },
   "_Camp_DeadwoodBranch": {
-    "name": "Secciones"
+    "name": "Ramas"
   },
   "_Camp_DeadwoodLog": {
-    "name": "madera muerta"
+    "name": "Madera muerta"
   },
   "_Camp_Enchanting_MISC": {
     "name": "Materiales para encantamientos"
   },
   "_Camp_Kindling": {
-    "name": "astillas"
+    "name": "Astillas"
   },
   "_Camp_PaperRollConvertItem": {
     "name": "Rollos de papel (4)"
   },
   "_Camp_TanningRackMISC": {
-    "name": "bastidor de curtido"
+    "name": "Bastidor de curtido"
   },
   "_Camp_Tent_FurLarge1BR_MISC": {
-    "name": "Tienda de campaña"
+    "name": "Tienda de piel grande, saco de dormir"
   },
   "_Camp_Tent_FurLarge2BR_MISC": {
-    "name": "Tienda de campaña"
+    "name": "Tienda de piel grande, 2 sacos de dormir"
   },
   "_Camp_Tent_FurLarge3BR_MISC": {
-    "name": "Tienda de campaña"
+    "name": "Tienda de piel grande, 3 sacos de dormir"
   },
   "_Camp_Tent_FurLarge4BR_MISC": {
-    "name": "Tienda de campaña"
+    "name": "Tienda de piel grande, 4 sacos de dormir"
   },
   "_Camp_Tent_FurSmall1BR_MISC": {
-    "name": "Tienda de campaña"
+    "name": "Tienda de piel pequeña, saco de dormir"
   },
   "_Camp_Tent_FurSmall2BR_MISC": {
-    "name": "Tienda de campaña"
+    "name": "Tienda de piel pequeña, 2 sacos de dormir"
   },
   "_Camp_Tent_HayPile1BR_Misc": {
-    "name": "Tienda de campaña"
+    "name": "Lecho improvisado"
   },
   "_Camp_Tent_LeatherLarge1BR_MISC": {
-    "name": "Tienda de campaña"
+    "name": "Tienda de cuero grande, saco de dormir"
   },
   "_Camp_Tent_LeatherLarge2BR_MISC": {
-    "name": "Tienda de campaña"
+    "name": "Tienda de cuero grande, 2 sacos de dormir"
   },
   "_Camp_Tent_LeatherLarge3BR_MISC": {
-    "name": "Tienda de campaña"
+    "name": "Tienda de cuero grande, 3 sacos de dormir"
   },
   "_Camp_Tent_LeatherSmall1BR_MISC": {
-    "name": "Tienda de campaña"
+    "name": "Tienda de cuero pequeña, saco de dormir"
   },
   "_Camp_Tent_LeatherSmall2BR_MISC": {
-    "name": "Tienda de campaña"
+    "name": "Tienda de cuero pequeña, 2 sacos de dormir"
   },
   "_Camp_Tinder": {
-    "name": "yesca"
+    "name": "Yesca"
   },
   "_Camp_TorchDeconstructObj": {
-    "name": "astillas, Envoltura de lino"
+    "name": "Astillas, envoltorio de lino"
   },
   "_Camp_Torch_MISC": {
     "name": "Antorcha"
@@ -1727,13 +1727,13 @@
     "name": "Ingenioso"
   },
   "_Camp_PN_Camping_2Trailblazer": {
-    "name": "Trailblazer"
+    "name": "Abrecaminos"
   },
   "_Camp_PN_Camping_3Firecraft": {
-    "name": "Firecraft"
+    "name": "Arte del fuego"
   },
   "_Camp_PN_Camping_4HighSpirits": {
-    "name": "High Spirits"
+    "name": "Ánimo alto"
   },
   "_Camp_PN_Camping_5KeenSenses": {
     "name": "Sentidos agudos"
