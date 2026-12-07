@@ -249,5 +249,14 @@
   "zumo": "juice",
   "agua": "water",
   "comida": "meal",
-  "racion": "meal"
+  "racion": "meal",
+  "pocion": "potion",
+  "vacio": "empty",
+  "vacia": "empty",
+  "vacios": "empty",
+  "vacias": "empty",
+  "salazon": "salted",
+  "pastelito": "pastry",
+  "golosina": "treat",
+  "golosinas": "treat"
 }
