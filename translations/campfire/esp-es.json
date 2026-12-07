@@ -88,7 +88,7 @@
     ]
   },
   "_Camp_Campfire_Skill_Provisioning": {
-    "description": "ABASTECIMIENTO\nLas técnicas de cocina, caza con trampas y conservación de alimentos para mantenerse sano y descansado mientras se viaja o se está en plena naturaleza.\nCocina comida para conseguir ventajas. Cada nueva ventaja requiere unas cuantas comidas más.\nVentajas que aumentar: %.0f\nProgreso hacia la siguiente ventaja: %.0f%%",
+    "description": "APROVISIONAMIENTO\nLas técnicas de cocina, caza con trampas y conservación de alimentos para mantenerse sano y descansado mientras se viaja o se está en plena naturaleza.\nCocina comida para conseguir ventajas. Cada nueva ventaja requiere unas cuantas comidas más.\nVentajas que aumentar: %.0f\nProgreso hacia la siguiente ventaja: %.0f%%",
     "buttons": [
       "Atrás"
     ]
