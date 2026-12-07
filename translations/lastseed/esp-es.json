@@ -4147,5 +4147,20 @@
   "_Seed_RobLetterSettlement_Winterhold": {
     "name": "Nota del jinete",
     "bookText": "<font face=\"$HandwrittenFont\">Te vimos a un trecho de la carretera mientras íbamos de camino a Hibernalia. Pensamos que estabas muerto, pero como no lo estabas, decidimos meterte en el carro. En cuanto lleguemos, te dejaremos en la posada local. A partir de ahí, serás problema de otra persona.\n\n\nEs una pena que no haya podido quedarme con esa bonita armadura tuya, así que, en su lugar, te quitaré unos cuantos septims. ¡Considera que ya has pagado el viaje! ¡Ja!"
+  },
+  "_Seed_InnMealTopic": {
+    "name": "Quisiera pedir una comida."
+  },
+  "_Seed_InnRefillTopic": {
+    "name": "Quisiera que me rellenaran los odres y las botellas vacías."
+  },
+  "_Seed_CureDiseaseTopic": {
+    "name": "Por favor, cúrame las enfermedades."
+  },
+  "DialogueGenericVigilantsOfStendarrCureDiseaseTopic": {
+    "name": "Por favor, cúrame las enfermedades."
+  },
+  "WEDL12GivePotion": {
+    "name": "Tengo una poción para curar enfermedades."
   }
 }
