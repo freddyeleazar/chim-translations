@@ -1,0 +1,170 @@
+M002	Busca tu propio espacio mientras viajamos
+M003	Abre camino por nuestra ruta
+M004	Viaja a mi lado
+M005	Quédate en la retaguardia
+M006	Quédate aquí y ponte cómodo
+M007	Devuelve el viaje y el descanso a Skyrim o a tu sistema de seguidores
+M008	Viaja en la formación que dibujaste en los ajustes de Viaje
+M009	Tecla {}
+M010	No se pudieron guardar los ajustes. Comprueba el acceso al archivo y vuelve a cambiar el ajuste.
+M011	Los ajustes no están disponibles hasta que SKSE esté listo.
+M012	Primero dibuja una formación personalizada en los ajustes de Viaje.
+M013	Primero mira a un compañero
+M014	Acércate más a tu compañero
+M015	C O M P A Ñ E R O
+M016	Viajar juntos
+M017	Volver a su propio comportamiento de viaje y descanso
+M018	Usar las órdenes de viaje y descanso de tu grupo
+M019	Un empujón suave para ayudar a un compañero bloqueado a recuperarse. Se aplica al cerrar el menú.
+M021	Aquí aparecen los seguidores reclutados cercanos. Añade compañeros aquí o mediante el diálogo.
+M022	No se han detectado seguidores reclutados cerca.
+M023	\nGestionado por NFF
+M024	Control de viaje importado
+M025	Añadido manualmente
+M026	Gestionado por una integración
+M027	Añadido automáticamente
+M028	Sin añadir
+M030	Automático\0Equilibrado\0Sociable\0Curioso\0Reservado\0Vigilante\0
+M031	Abre la ventana de control de viaje de este compañero.
+M032	Este registro pertenece a otra integración.
+M033	Libera el control de Walk With Me y evita que se vuelva a añadir automáticamente. No despide al seguidor.
+M034	Permite que Walk With Me dirija el viaje y el descanso de este compañero. Funciona con cualquier seguidor, sea quien sea el que lo reclutó, y en cualquier estilo de viaje. La elección se guarda y puede quitarse aquí o en el diálogo.
+M036	Activar Walk With Me
+M037	Permite que Walk With Me gestione el grupo.
+M038	Órdenes del grupo
+M039	Control de compañeros...
+M040	Abre una ventana aparte para gestionar el viaje de un compañero personalizado cercano o liberar una importación anterior.
+M041	Límite de compañeros
+M042	Máximo de compañeros gestionados.
+M043	Añadir seguidores automáticamente
+M044	Añade seguidores reclutados cuando se cargan cerca. Los compañeros quitados siguen excluidos. El añadido manual sigue funcionando.
+M045	Incluir seguidores de NFF
+M046	Incluye a los seguidores activos de NFF en el alta automática.
+M047	Incluir seguidores personalizados
+M048	Incluye en el alta automática a los compañeros de equipo personalizados que hayas reclutado. La detección no garantiza la compatibilidad.
+M049	Estilo de viaje predeterminado
+M051	Distancia entre compañeros que viajan. Los valores altos los separan más; los interiores y los caminos estrechos siguen limitando el espacio. Los cambios se aplican al instante.
+M052	Ajustar el espaciado
+M053	Separar
+M054	Distancia de los rezagados
+M055	Retraso extra para uno o dos compañeros en modo Natural. Su separación mutua sigue siendo normal. La elección se mantiene estable al viajar; cero desactiva a los rezagados.
+M056	Formación personalizada
+M057	El nombre de la formación en la rueda del grupo, el HUD de órdenes y aquí.
+M059	El icono que se muestra para la formación en la rueda del grupo y el HUD de órdenes.
+M060	 en 
+M061	Dibuja por dónde camina cada compañero y, si quieres, quién se coloca en cada sitio. Aparece en la rueda del grupo al guardarla.
+M062	 sitio
+M063	 sitios
+M064	Ninguna todavía
+M065	Editar formación
+M066	Crear formación
+M067	Abre el editor de formaciones.
+M068	Primero carga una partida; el editor muestra tu grupo.
+M069	Recuperación y teletransporte
+M070	Respuesta de recuperación
+M071	Los valores bajos cierran las distancias más rápido.
+M072	Límite de velocidad de recuperación
+M073	Límite normal de recuperación. Los compañeros lejanos usan el doble de este valor y luego vuelven a tu ritmo.
+M074	El impulso lejano empieza a
+M075	Más allá de esta distancia al jugador, la recuperación usa el doble del límite de velocidad elegido.
+M076	Ritmo normal por debajo de
+M077	El impulso termina por debajo de esta distancia. Umbrales separados evitan cambios de velocidad repetidos.
+M078	Teletransportar compañeros lejanos
+M079	Trae de vuelta a los compañeros tras dos segundos de lejanía, o tres si se quedaron en otra celda. Funciona mientras montas, te agachas, luchas, te sientas, fabricas o estás quieto, y saca a un compañero de una silla o una cama si hace falta. Aparecen detrás de ti, luego en tu rastro y después en cualquier punto alcanzable cercano. Los compañeros que esperan, luchan, montan o están guionizados se quedan donde están, igual que todos en Sovngarde, Skuldafn, Apocrypha, el Cairn de Almas y la Forja Subterránea.
+M080	Teletransportar más allá de
+M081	Distancia respecto a ti antes del teletransporte de recuperación. Cada compañero tiene 8 segundos de espera.
+M082	Dejar en su sitio a los compañeros que descansan
+M083	Durante una orden de Descanso, los compañeros mantienen su campamento por lejos que vayas: nada los teletransporta, tampoco NFF. Desactivado: se recuperan como los demás y descansan donde caigan. El descanso temporal nunca retiene a nadie.
+M084	Asumir la recuperación de NFF
+M085	Mientras Walk With Me teletransporta, también teletransporta a los seguidores propios de NFF y aparca su temporizador de recuperación, así los dos nunca compiten y el campamento de Descanso se queda quieto. El valor de NFF se restaura antes de cada guardado, mientras el diario está abierto y siempre que esto esté desactivado. No cambia nada si la recuperación de NFF está desactivada.
+M086	Ajuste del movimiento
+M087	Con cuánta antelación predice el grupo tu ruta.
+M088	Evitar obstáculos
+M089	Hace pequeños desvíos limitados alrededor de las rocas al viajar cerca en el exterior. Las ciudades, los interiores y la recuperación lejana usan el pathfinding normal. Si un desvío local falla, se mantiene la ruta nativa. Tomarse de la mano usa sus propias comprobaciones de colisión.
+M090	Retardo de respuesta al girar
+M091	Espera un poco antes de seguir una dirección nueva, ignorando los zigzags pequeños y suavizando los pasos laterales. Los giros de verdad responden antes. Cero restaura el giro inmediato. No afecta al modo Vanilla.
+M092	Individualidad de los compañeros
+M093	Cada compañero tiene su tiempo de reacción, su respuesta al girar y su ritmo cómodo. Dejan crecer una pequeña distancia y luego se recuperan. Los valores altos hacen que el grupo esté menos sincronizado; cero restaura el movimiento compartido. Las distancias grandes se recuperan igual de rápido. No afecta a Vanilla ni al deambular.
+M094	Cambiar el lado preferido
+M095	Intercambia izquierda y derecha.
+M096	Solo en exteriores
+M097	Suelta el control de la formación dentro de edificios.
+M098	Tomarse de la mano (experimental)
+M099	Método para tomarse de la mano
+M101	Clásico restaura el sistema anterior de manos y no necesita animaciones de agarre generadas. TETHER usa un agarre físico y requiere clips de agarre de OAR generados. Cambiar de método suelta el agarre actual antes de reconectar.
+M102	Tomarse de la mano (experimental)
+M103	En desarrollo: las manos y muñecas todavía pueden retorcerse, y las animaciones de acercamiento y giro pueden verse raras. Desactivado por defecto. Elige un compañero para tomarse de la mano en tercera persona y en modo Compañía mientras caminas, trotas o corres. El sprint, las armas, el combate, los saltos, nadar, las escenas y el descanso sueltan el agarre.
+M104	Compañero para tomarse de la mano
+M105	Ninguno: elige uno
+M107	Solo este compañero es válido. Se acerca a tu lado con el pathfinding normal. Detente para que llegue, gire y conecte antes de caminar juntos. Tras un intento fallido, apártate antes de volver a probar. La selección se guarda automáticamente.
+M108	Retardo inicial
+M109	Tiempo en modo Compañía válido antes de buscar al seguidor elegido. Los menús en pausa no cuentan. Soltar el agarre reinicia este retardo.
+M110	Conectar a menos de
+M111	Detente y deja que el compañero elegido se acerque a tu lado. Clásico conecta cuando los brazos se alcanzan; TETHER espera a que las manos estén alineadas y cerca antes de su agarre físico.
+M112	Soltar a más de
+M113	Se suelta cuando la pareja se separa por encima de esta distancia. TETHER permite un breve margen. La reconexión vuelve a esperar el retardo inicial.
+M114	Separación de las manos
+M115	Clásico: distancia entre tú y tu compañero al tomarse de la mano. Alrededor de 40 junta los hombros; un valor mayor deja espacio. Un cambio suelta el agarre, que se forma de nuevo con la nueva separación.
+M116	Lado del compañero
+M118	Clásico: qué mano tuya toma el compañero. El más cercano usa el lado por el que llega. Si la cámara va sobre un hombro y el compañero se desvanece al tomarse de la mano, elige el otro lado. Un cambio suelta el agarre.
+M119	Restaurar los valores de viaje
+M120	Descanso y exploración
+M121	Descansa automáticamente cuando te quedas quieto y vuelve a seguirte al salir de la zona de descanso. Desactívalo para quitar el descanso automático; la orden Descanso sigue disponible. Se guarda al instante.
+M122	Empezar tras
+M123	Tiempo quieto antes del deambular automático. El viaje se reanuda cuando sales de la zona de reanudación.
+M124	Radio de descanso cercano
+M125	Solo en paradas automáticas, hasta que se abre el deambular libre. Los compañeros van enseguida a las actividades de dentro; las zonas muy pequeñas pueden dejarlos de pie sin hacer nada.
+M126	Radio de deambular libre
+M127	Zona de actividad que usa al instante una orden de Descanso, o tras terminar la fase automática cercana. Los compañeros salen de inmediato hacia asientos, marcadores de reposo o terreno abierto por toda ella.
+M128	Alcance en interiores y pueblos
+M129	Usa asientos y marcadores de actividad cercanos desde el principio en casas, posadas, otros interiores seguros y pueblos. Limitado por el radio de deambular libre. El exterior y las mazmorras mantienen la fase cercana; el descanso temporal conserva su distancia de reanudación.
+M130	Tiempos y límites del descanso
+M131	Altura de las actividades
+M132	Cuánto por encima o por debajo del ancla fija de descanso se buscan actividades. Hacen falta escaleras o rampas conectadas; los valores bajos limitan la búsqueda a la planta actual. No cambia los ajustes globales de deambular de Skyrim.
+M133	Deambular libre tras
+M134	Solo en paradas automáticas. Una transición al radio mayor, tras la cual los compañeros se reparten por él. Una orden de Descanso directa se salta esta espera.
+M135	Reanudar el seguimiento a más de
+M136	El descanso temporal continúa mientras sigas a esta distancia del punto donde te detuviste, diálogo incluido. Descanso ignora la distancia al jugador.
+M137	Retardo de recuperación del reposo
+M138	Tras una inactividad prolongada, permite un paseo corto dentro de la zona de descanso. La personalidad ajusta este retardo; escalonado hasta 15 segundos, un compañero a la vez. Cero desactiva la recuperación.
+M139	Conversaciones entre compañeros
+M140	De vez en cuando dos compañeros que descansan se emparejan y hablan durante dos o tres minutos, con gestos silenciosos. Si están separados, uno se acerca primero. Con las actividades por zona, el lugar lo define: en voz baja en cuevas y ruinas, con una bebida en la posada.
+M141	Actividades por zona
+M142	El descanso se adapta al lugar: calentarse junto al fuego, rezar en santuarios, la orilla del agua y los miradores en el exterior, barrer en casa, miradas nerviosas en cuevas y ruinas. En la posada comparten mesa, llaman al camarero para pedir bebida y aplauden al bardo.
+M143	Posturas de descanso extra
+M144	Posturas guionizadas opcionales. Desactivado por defecto: Skyrim elige sus muebles, reposos y actividades normales.
+M145	Sentarse en el suelo
+M146	Se sientan en terreno salvaje adecuado al aire libre. Nunca dentro de edificios o mazmorras.
+M147	Comer y beber
+M148	Comidas nativas y algún refrigerio para los compañeros inactivos en interiores seguros y pueblos. En las posadas beben más; en otros sitios comen más. No requiere las posturas de descanso extra. Desactivado en cuevas y mazmorras.
+M149	Leen durante los descansos tranquilos en lugares seguros.
+M150	Estiramientos breves ocasionales entre descansos largos.
+M151	Vida del grupo
+M152	Dar espacio a las conversaciones
+M153	Los demás compañeros inactivos se apartan durante el diálogo del jugador. El PNJ que habla, quien usa un mueble y las escenas activas no se tocan.
+M154	Caminar durante las charlas
+M155	Mantiene en marcha las conversaciones sencillas de dos seguidores. Los compañeros intentan intercambiar posiciones con otro cercano y caminar uno al lado del otro. Las escenas guionizadas y el diálogo del jugador conservan el control.
+M156	Personalidades de los compañeros
+M157	Tendencias automáticas estables que afectan a la sociabilidad, la exploración y la preferencia por vigilar. Cambia cada compañero en la página Grupo.
+M158	Vigilancia ocasional
+M159	Durante los descansos largos en el exterior o en mazmorras, un compañero libre vigila un rato. Requiere al menos tres compañeros para que dos puedan socializar.
+M160	Espacio de conversación
+M161	Espacio libre a tu alrededor, alrededor del PNJ y entre ambos. Solo se usan posiciones alcanzables.
+M162	Vigilar tras
+M163	Tiempo mínimo de descanso antes de vigilar. Las vigilancias duran 30-45 segundos, con 90-150 segundos entre ellas.
+M164	Restaurar los valores de descanso
+M165	Compañero elegido
+M166	 (no está cerca)
+M167	Este actor temporal no tiene una referencia persistente que recordar. Elige un compañero colocado en el mundo.
+M168	Primero incluye a este compañero en la página Grupo.
+M169	Señalar el botín
+M170	Tu buscador de botín revisa los cofres, cuerpos y objetos valiosos a la vista, va al más rico y se arrodilla para registrarlo. Un hallazgo por zona. Funciona al viajar o al estar quieto, no durante el descanso.
+M171	Buscador de botín
+M173	Solo va un compañero por hallazgo. Elige quién lo hace o deja Cualquier compañero para enviar al más cercano. La selección se guarda automáticamente.
+M174	Cofres, urnas, sacos y otros contenedores. Se ignoran los contenedores con dueño (robar) y tu propio almacenamiento. Se saltan los que solo tienen comida.
+M175	Cadáveres de personas y criaturas con botín de verdad. Se saltan los cuerpos que solo llevan pieles, carne o ingredientes.
+M176	Objetos valiosos sueltos
+M177	Objetos sin dueño tirados por el mundo, solo si valen más que el umbral de valor.
+M178	Dentro de casas y posadas
+M179	Desactivado: no se busca dentro de casas, posadas, templos, tiendas, castillos, gremios ni tu propia casa. Las cuevas, ruinas y el exterior no se ven afectados.
+M180	Ajuste de la búsqueda

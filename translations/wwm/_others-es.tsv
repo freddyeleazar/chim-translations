@@ -1,0 +1,83 @@
+﻿O004	Este compañero no te está siguiendo.
+O005	Se ha alcanzado el límite de compañeros de Walk With Me.
+O006	Compañero añadido a Walk With Me.
+O007	Compañero añadido. Se unirá a ti cuando elijas un estilo de viaje.
+O008	Compañero retirado de Walk With Me.
+O009	El PNJ no está disponible
+O010	El PNJ es hostil
+O011	Selecciona un PNJ vivo
+O012	Acércate a este PNJ
+O013	Controlado por una integración API
+O014	Este PNJ es hostil
+O015	El grupo está lleno
+O016	El control del viaje vuelve a la IA propia del PNJ.
+O017	Walk With Me dirigirá el viaje y el descanso de este PNJ.
+O018	Walk With Me dirigirá el viaje y el descanso de este PNJ cuando elijas un estilo de viaje.
+O031	Teletransporte del grupo cancelado: espera a estar listo para viajar.
+O032	Primero crea una formación personalizada en los ajustes de Viaje.
+O033	Ajustes de Walk With Me recargados
+O034	El alta automática de NFF está desactivada
+O035	Modelo 3D no cargado
+O036	Fight With Me tiene al grupo combatiendo
+O037	Espera a que termine la escena
+O038	Recupérate primero
+O039	IA desactivada
+O040	Primero carga una partida
+O041	El compañero no está disponible
+O042	Acércate a este compañero
+O043	Espera a que termine el combate
+O044	Espera a que termine la conversación o la escena
+O045	La IA de este compañero está desactivada
+O046	Espera a que este compañero esté de pie en el suelo
+O047	Suelta las manos y deja que termine la conexión
+O048	Espera un momento antes de otro empujón.
+O049	Empujón de desatasco aplicado.
+O050	Desatasco cancelado: el compañero ya no está listo.
+O051	Desatasco no disponible: no se pudo iniciar el script de recuperación.
+O052	No hay compañeros de viaje disponibles para teletransportar.
+O053	Teletransporte del grupo cancelado: el movimiento del jugador está bloqueado.
+O055	No hay compañeros de viaje que teletransportar.
+O056	Teletransporte: {} compañero{}.
+O057	 Se quedaron: {}{}
+O058	No se pudo guardar el ajuste de descanso temporal.
+O059	Descanso temporal activado.
+O060	Descanso temporal desactivado.
+O061	Tomando el control
+O062	 (no se pudo reiniciar su cuenta atrás)
+O064	, dejando otro asiento
+O065	, con una bebida
+O066	Activa Walk With Me antes de dar órdenes al grupo
+O067	 (valioso)
+O068	Walk With Me está apagado
+O070	{} por delante, pero oculto a la vista
+O071	{} por delante, pero {}
+O072	{} por delante, pero {} no está en el grupo
+O073	{} por delante, pero ningún compañero viaja contigo
+O074	{} por delante, pero no hay terreno despejado al que correr
+O075	; la última parada
+O076	{} señala {} a {}.
+O077	No hay compañeros de viaje disponibles
+O078	IA de seguidores de Vanilla
+O079	Listo: muévete para viajar
+O080	Espera un momento antes de otro empujón
+O081	El PNJ no está cargado
+O082	Control en pausa: Walk With Me está desactivado
+O083	Control en pausa: modo Vanilla
+O084	En pausa hasta que vuelva a seguirte{}
+O086	Control en pausa: 
+O087	Walk With Me controla el viaje y el descanso
+O088	Listo para el control de viaje explícito
+O089	 - vigilando
+O090	Dejado a la IA de seguidores
+O091	Añadido: se une al elegir un estilo de viaje
+O092	Añadido: en pausa hasta que vuelva a seguirte
+O093	Te sigue, sin añadir
+O094	Añadido: no te sigue ahora
+O095	Detectado, sin añadir
+O096	Esperando un hueco libre en el grupo
+O097	Ha encontrado algo valioso
+O098	Ha encontrado algo
+O099	Viaja contigo
+O107	Walk With Me: esta DLL no admite Skyrim 
+O108	. En GOG, actualiza el juego a 1.6.1179.
+O109	. Instala la versión de Walk With Me que corresponda a tu versión del juego.

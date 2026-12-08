@@ -1,0 +1,83 @@
+name: build-wwm-es
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout translation project
+        uses: actions/checkout@v4
+
+      - name: Checkout Walk With Me 0.3.1
+        uses: actions/checkout@v4
+        with:
+          repository: fatalCMD/walk-with-me
+          ref: 1ccaa82c53e65a2feaca171a6182445df4f03993
+          path: src
+
+      - name: Checkout CommonLibSSE-NG 7.5.1
+        uses: actions/checkout@v4
+        with:
+          repository: alandtse/CommonLibSSE-NG
+          ref: bedcb1e05418baba7b316a650b6180c2dd6007a8
+          path: commonlib
+
+      - name: Check CommonLib revision
+        shell: pwsh
+        run: |
+          $revision = git -C commonlib rev-parse HEAD
+          if ($revision -ne 'bedcb1e05418baba7b316a650b6180c2dd6007a8') { throw "Unexpected CommonLib revision $revision" }
+
+      - name: Install dependencies
+        shell: pwsh
+        run: |
+          $vcpkg = Join-Path $env:VCPKG_INSTALLATION_ROOT 'vcpkg.exe'
+          Write-Host "vcpkg: $vcpkg"
+          & $vcpkg version
+          & $vcpkg install "--x-manifest-root=$env:GITHUB_WORKSPACE/commonlib" "--x-install-root=$env:GITHUB_WORKSPACE/deps" --triplet=x64-windows-static-md --x-no-default-features
+          if ($LASTEXITCODE -ne 0) { throw 'Dependency installation failed' }
+
+      - name: Apply UI translation
+        run: node scripts/apply-wwm-es.mjs --source src --translation translations/wwm/es.json --files src/menu_ui.cpp,src/dialogue_management.cpp,src/formation_controller.cpp,src/plugin.cpp --cmake CMakeLists.txt
+
+      - name: Validate translation
+        shell: pwsh
+        run: |
+          $hits = Select-String -Path src/src/*.cpp -Pattern 'logger::.*[^\x00-\x7F]' -Encoding UTF8
+          if ($hits) { $hits | ForEach-Object { Write-Host $_.Line }; throw 'A log message was translated' }
+          $check = Select-String -Path src/src/menu_ui.cpp -Pattern 'Recuperaci' -Encoding UTF8
+          if (-not $check) { throw 'menu_ui.cpp has no translated text' }
+
+      - name: Configure
+        shell: pwsh
+        run: |
+          $prefix = Join-Path $env:GITHUB_WORKSPACE 'deps/x64-windows-static-md'
+          cmake -S src -B src/build/modern -G 'Visual Studio 17 2022' -A x64 `
+            "-DWAYFARER_COMMONLIB_SOURCE=$env:GITHUB_WORKSPACE/commonlib" `
+            "-DCMAKE_PREFIX_PATH=$prefix" `
+            "-DSIMPLEINI_INCLUDE_DIRS=$prefix/include" `
+            -DBUILD_TESTS=OFF -DENABLE_SKYRIM_SE=ON -DENABLE_SKYRIM_AE=ON -DENABLE_SKYRIM_VR=OFF `
+            -DSKSE_SUPPORT_XBYAK=ON -DSKSE_SUPPORT_PATCH_SAFETY=OFF -DCMAKE_MSVC_RUNTIME_LIBRARY=MultiThreadedDLL
+          if ($LASTEXITCODE -ne 0) { throw 'Configure failed' }
+
+      - name: Build
+        shell: pwsh
+        run: |
+          cmake --build src/build/modern --config Release --parallel 8
+          if ($LASTEXITCODE -ne 0) { throw 'Build failed' }
+
+      - name: Show artifact
+        shell: pwsh
+        run: |
+          $dll = Get-ChildItem src/build/modern -Recurse -Filter Wayfarer.dll | Select-Object -First 1
+          if (-not $dll) { throw 'Wayfarer.dll was not produced' }
+          Get-Item $dll.FullName | Select-Object FullName, Length
+          Copy-Item $dll.FullName wayfarer-es.dll
+
+      - name: Upload DLL
+        uses: actions/upload-artifact@v4
+        with:
+          name: wwm-es-dll
+          path: wayfarer-es.dll

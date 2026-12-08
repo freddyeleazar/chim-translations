@@ -1,0 +1,5774 @@
+{
+  "source": "_src\\wwm",
+  "files": 30,
+  "paragraphs": 2149,
+  "visible": 961,
+  "entries": [
+    {
+      "file": "src/command_gesture.cpp",
+      "line": 104,
+      "text": "OpenAnimationReplacer.dll",
+      "fragments": 1
+    },
+    {
+      "file": "src/command_gesture.cpp",
+      "line": 259,
+      "text": "iGPMAOffsetType",
+      "fragments": 1
+    },
+    {
+      "file": "src/command_gesture.cpp",
+      "line": 265,
+      "text": "OffsetGPMA",
+      "fragments": 1
+    },
+    {
+      "file": "src/command_gesture.cpp",
+      "line": 267,
+      "text": "OffsetGPMAStop",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 60,
+      "text": "Wayfarer.dll",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 105,
+      "text": "bRequirePlayerTeammate",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 112,
+      "text": "bReleaseInCombat",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 114,
+      "text": "bReleaseWhenSneaking",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 116,
+      "text": "bReleaseWhenWeaponDrawn",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 118,
+      "text": "bReleaseWhenControlsDisabled",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 120,
+      "text": "bRequireTravelPackage",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 215,
+      "text": "fUpdateInterval",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 216,
+      "text": "fScanInterval",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 218,
+      "text": "fStartSpeed",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 219,
+      "text": "fStopSpeed",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 220,
+      "text": "fStartDelay",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 221,
+      "text": "fStopDelay",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 223,
+      "text": "fDirectionSharpness",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 227,
+      "text": "fMaxPredictionDistance",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 231,
+      "text": "fGoalChangeDistance",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 232,
+      "text": "fTravelRefreshSeconds",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 233,
+      "text": "fArrivalRadius",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 234,
+      "text": "fStuckSeconds",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 235,
+      "text": "fRecoverySeconds",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 237,
+      "text": "fCatchUpSpeedBonus",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 319,
+      "text": "bAutoDiscover",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 320,
+      "text": "iEnrollmentVersion",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 321,
+      "text": "bEnforceNFF",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 322,
+      "text": "bWalkingBanter",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 323,
+      "text": "bVictoryCelebrations",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 324,
+      "text": "bEnforceCustomFollowers",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 334,
+      "text": "sExcludedPlugins",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 335,
+      "text": "Safety",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 335,
+      "text": "bDisableIndoors",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 336,
+      "text": "bShowOrderHUD",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 337,
+      "text": "bRestDialogueIcons",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 338,
+      "text": "bAnimateChatIcons",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 339,
+      "text": "bHUDPanel",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 340,
+      "text": "bCommandGestures",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 341,
+      "text": "bPointingSignal",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 342,
+      "text": "bCompanionSignal",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 343,
+      "text": "bGestureAwareness",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 345,
+      "text": "sMethod",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 347,
+      "text": "sPartner",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 348,
+      "text": "sPartnerName",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 349,
+      "text": "fLeadInSeconds",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 350,
+      "text": "fConnectDistance",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 351,
+      "text": "fReleaseDistance",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 352,
+      "text": "fPalmX",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 353,
+      "text": "fPalmY",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 354,
+      "text": "fPalmZ",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 355,
+      "text": "fGripWristGap",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 356,
+      "text": "fClassicSpacing",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 357,
+      "text": "HandHolding",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 357,
+      "text": "sClassicSide",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 361,
+      "text": "Hotkeys",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 361,
+      "text": "iGamepadWheelBinding",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 362,
+      "text": "bLogDiagnostics",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 363,
+      "text": "Debug",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 363,
+      "text": "bTraceMovement",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 364,
+      "text": "fSpacingScale",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 365,
+      "text": "fNaturalStragglerDistance",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 366,
+      "text": "fCatchUpSeconds",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 367,
+      "text": "fMaxTravelSpeedScale",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 368,
+      "text": "fIdleReleaseSeconds",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 369,
+      "text": "fLookAheadSeconds",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 370,
+      "text": "fTurnResponseDelay",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 371,
+      "text": "fCompanionIndividuality",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 372,
+      "text": "fHUDScale",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 373,
+      "text": "fHUDVertical",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 374,
+      "text": "iMaxFollowers",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 375,
+      "text": "iPreferredSide",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 376,
+      "text": "General",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 376,
+      "text": "iFormationMode",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 378,
+      "text": "fDistantCatchupStart",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 379,
+      "text": "fDistantCatchupEnd",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 383,
+      "text": "sTitle",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 384,
+      "text": "sEmblem",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 385,
+      "text": "iPositions",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 387,
+      "text": "{}Position{}{}",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 388,
+      "text": "fSide",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 389,
+      "text": "fAhead",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 392,
+      "text": "CustomFormation",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 392,
+      "text": "sName",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 396,
+      "text": "bTeleportCatchup",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 397,
+      "text": "bHoldRelaxingCompanions",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 398,
+      "text": "bPathfinder",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 400,
+      "text": "sCompanion",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 401,
+      "text": "sCompanionName",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 402,
+      "text": "fRange",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 403,
+      "text": "fRunAhead",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 404,
+      "text": "fRunToward",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 405,
+      "text": "fResume",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 406,
+      "text": "bLead",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 407,
+      "text": "bIcon",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 408,
+      "text": "fCooldown",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 409,
+      "text": "bWave",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 410,
+      "text": "bNotice",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 411,
+      "text": "Compatibility",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 411,
+      "text": "bReplaceNFFCatchup",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 412,
+      "text": "bForwardCollision",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 413,
+      "text": "Movement",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 413,
+      "text": "fTeleportDistance",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 414,
+      "text": "bAutomatic",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 415,
+      "text": "fStartRadius",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 416,
+      "text": "fMaxRadius",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 417,
+      "text": "fSettledActivityRadius",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 418,
+      "text": "fActivityHeight",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 419,
+      "text": "fFullSandboxAfter",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 420,
+      "text": "fIdleRecoveryAfter",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 421,
+      "text": "bConversationAwareness",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 422,
+      "text": "bPersonalities",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 423,
+      "text": "bLookouts",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 424,
+      "text": "fConversationClearance",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 425,
+      "text": "PartyLife",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 425,
+      "text": "fLookoutAfter",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 429,
+      "text": "Personalities",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 432,
+      "text": "bExtraRestPoses",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 433,
+      "text": "fGrowInterval",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 434,
+      "text": "fGrowStep",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 435,
+      "text": "fResumeDistance",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 436,
+      "text": "bGroundSitting",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 437,
+      "text": "bMeals",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 438,
+      "text": "bReading",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 439,
+      "text": "bStretching",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 440,
+      "text": "bAreaActivities",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 441,
+      "text": "Sandbox",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 441,
+      "text": "bSocialIdles",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 442,
+      "text": "bEnabled",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 443,
+      "text": "fSearchRadius",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 444,
+      "text": "fLeaveDistance",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 445,
+      "text": "iValuableGold",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 446,
+      "text": "fSearchSeconds",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 447,
+      "text": "fAreaDistance",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 448,
+      "text": "bContainers",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 449,
+      "text": "bBodies",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 450,
+      "text": "bLooseItems",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 451,
+      "text": "bIcons",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 452,
+      "text": "bInhabitedInteriors",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 453,
+      "text": "sFinder",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 454,
+      "text": "Loot",
+      "fragments": 1
+    },
+    {
+      "file": "src/config.cpp",
+      "line": 454,
+      "text": "sFinderName",
+      "fragments": 1
+    },
+    {
+      "file": "src/dialogue_management.cpp",
+      "line": 118,
+      "text": "This companion is not following you.",
+      "fragments": 1
+    },
+    {
+      "file": "src/dialogue_management.cpp",
+      "line": 123,
+      "text": "Walk With Me's companion limit has been reached.",
+      "fragments": 1
+    },
+    {
+      "file": "src/dialogue_management.cpp",
+      "line": 128,
+      "text": "Companion added to Walk With Me.",
+      "fragments": 1
+    },
+    {
+      "file": "src/dialogue_management.cpp",
+      "line": 129,
+      "text": "Companion added. They join you once a travel style is chosen.",
+      "fragments": 1
+    },
+    {
+      "file": "src/dialogue_management.cpp",
+      "line": 136,
+      "text": "Companion removed from Walk With Me.",
+      "fragments": 1
+    },
+    {
+      "file": "src/dialogue_management.cpp",
+      "line": 141,
+      "text": "Enabled",
+      "fragments": 1
+    },
+    {
+      "file": "src/dialogue_management.cpp",
+      "line": 148,
+      "text": "NPC is unavailable",
+      "fragments": 1
+    },
+    {
+      "file": "src/dialogue_management.cpp",
+      "line": 151,
+      "text": "NPC is hostile",
+      "fragments": 1
+    },
+    {
+      "file": "src/dialogue_management.cpp",
+      "line": 165,
+      "text": "Select a living NPC",
+      "fragments": 1
+    },
+    {
+      "file": "src/dialogue_management.cpp",
+      "line": 170,
+      "text": "Move closer to this NPC",
+      "fragments": 1
+    },
+    {
+      "file": "src/dialogue_management.cpp",
+      "line": 173,
+      "text": "Controlled by an API integration",
+      "fragments": 1
+    },
+    {
+      "file": "src/dialogue_management.cpp",
+      "line": 176,
+      "text": "This NPC is hostile",
+      "fragments": 1
+    },
+    {
+      "file": "src/dialogue_management.cpp",
+      "line": 192,
+      "text": "The party is full",
+      "fragments": 1
+    },
+    {
+      "file": "src/dialogue_management.cpp",
+      "line": 212,
+      "text": "Travel control returned to the NPC's own AI.",
+      "fragments": 1
+    },
+    {
+      "file": "src/dialogue_management.cpp",
+      "line": 227,
+      "text": "Walk With Me will direct this NPC's travel and rest.",
+      "fragments": 1
+    },
+    {
+      "file": "src/dialogue_management.cpp",
+      "line": 228,
+      "text": "Walk With Me will direct this NPC's travel and rest once a travel style is chosen.",
+      "fragments": 1
+    },
+    {
+      "file": "src/follower_diagnostics.cpp",
+      "line": 96,
+      "text": "transition ",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2,
+      "text": "RE/C/CrosshairPickData.h",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 14,
+      "text": "RE/B/BGSPackageDataBool.h",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 15,
+      "text": "RE/B/BGSPackageDataLocation.h",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 16,
+      "text": "RE/B/BGSScene.h",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 17,
+      "text": "RE/B/BGSSceneAction.h",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 18,
+      "text": "RE/B/BGSSceneActionDialogue.h",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 19,
+      "text": "RE/E/ExtraSayToTopicInfo.h",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 21,
+      "text": "RE/P/PackageLocation.h",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 22,
+      "text": "RE/T/TESCustomPackageData.h",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 106,
+      "text": "warpCDTime",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 382,
+      "text": "Sovngarde",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 383,
+      "text": "Skyrim.esm",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 383,
+      "text": "Skuldafn",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 384,
+      "text": "Dragonborn.esm",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 384,
+      "text": "Apocrypha",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 385,
+      "text": "Dawnguard.esm",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 542,
+      "text": "Party teleport cancelled: wait until you are ready to travel.",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 558,
+      "text": "dialogue protected; AI updates suspended",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 612,
+      "text": "controller disabled",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 654,
+      "text": "waiting for sustained movement",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 806,
+      "text": "RequestTetherHandoff",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 989,
+      "text": "Create a custom formation in Travel settings first.",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1076,
+      "text": "Walk With Me settings reloaded",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1179,
+      "text": "excluded through the Walk With Me API",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1239,
+      "text": "iMaxFollowers already reached",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1246,
+      "text": "no free formation slot",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1273,
+      "text": "bAutoDiscover is off",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1285,
+      "text": "source plugin listed in sExcludedPlugins",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1293,
+      "text": "NFF automatic enrollment is off",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1296,
+      "text": "custom follower enforcement is off",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1320,
+      "text": "3D not loaded",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1326,
+      "text": "in a different cell or worldspace than the player",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1329,
+      "text": "no actor state",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1346,
+      "text": "bleeding out",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1360,
+      "text": "sitting or sleeping",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1363,
+      "text": "waiting for player",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1370,
+      "text": "restrained by another behavior",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1373,
+      "text": "weapon drawn",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1376,
+      "text": "no longer an eligible follower",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1395,
+      "text": "no AI package running (bRequireTravelPackage)",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1397,
+      "text": "busy with package {} (bRequireTravelPackage)",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1417,
+      "text": "no player actor state",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1420,
+      "text": "game paused",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1427,
+      "text": "player cell unavailable",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1430,
+      "text": "player in combat",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1435,
+      "text": "Fight With Me has the party fighting",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1438,
+      "text": "player sneaking",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1441,
+      "text": "player weapon drawn",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1444,
+      "text": "player swimming",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1447,
+      "text": "player mounted",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1451,
+      "text": "player sitting or sleeping",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1458,
+      "text": "player movement controls disabled",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1464,
+      "text": "interior cell and bDisableIndoors is on",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1795,
+      "text": "Wait until the scene ends",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1800,
+      "text": "Recover first",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1814,
+      "text": "player unavailable",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1821,
+      "text": "player is flying",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1824,
+      "text": "player is in the air",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1860,
+      "text": "AI disabled",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1866,
+      "text": "in a scene",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1891,
+      "text": "pointing out a place",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 1897,
+      "text": "looting for NFF",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2067,
+      "text": "Load a game first",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2070,
+      "text": "Companion is not available",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2074,
+      "text": "Move closer to this companion",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2077,
+      "text": "Wait until combat ends",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2081,
+      "text": "Wait until the conversation or scene ends",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2084,
+      "text": "This companion's AI is disabled",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2091,
+      "text": "Wait until this companion is standing on the ground",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2094,
+      "text": "Release hands and let the connection finish first",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2114,
+      "text": "Wait a moment before another push.",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2149,
+      "text": "Unstick push applied.",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2150,
+      "text": "Unstick cancelled: companion is no longer ready.",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2157,
+      "text": "Push",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2163,
+      "text": "Unstick unavailable: recovery script could not be started.",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2199,
+      "text": "No travelling companions are available to teleport.",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2209,
+      "text": "Party teleport cancelled: player movement is locked.",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2230,
+      "text": "{} ({})",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2245,
+      "text": "No travelling companions to teleport.",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2246,
+      "text": "Teleported {} companion{}.",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2248,
+      "text": " Stayed: {}{}",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2249,
+      "text": " and {} more",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2263,
+      "text": "Could not save temporary relaxation setting.",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2270,
+      "text": "Temporary relaxation enabled.",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2271,
+      "text": "Temporary relaxation disabled.",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2299,
+      "text": "Taking over",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2299,
+      "text": "Returning",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2328,
+      "text": " (its countdown could not be restarted)",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2392,
+      "text": "relaxing at camp",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2398,
+      "text": "iMaxFollowers reached",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2417,
+      "text": "in another cell",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2439,
+      "text": "another cell",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2441,
+      "text": " for NFF",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 2842,
+      "text": "no usable travel corridor; yielding",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 3649,
+      "text": " at the ",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 3998,
+      "text": "the water's edge",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 3999,
+      "text": "high ground",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 4000,
+      "text": "a quiet spot",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 4211,
+      "text": "Sandbox location input unavailable; verify matching ESP",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 4349,
+      "text": "free roam",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 4583,
+      "text": "WayfarerQuestScript",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 4583,
+      "text": "SyncRequested",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 5023,
+      "text": "PathToReference",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 5066,
+      "text": "left the inn or stopped resting",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 5114,
+      "text": "everyone got up",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 5154,
+      "text": "the party",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 5154,
+      "text": ", leaving another seat",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 5211,
+      "text": "PlayIdle",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 5436,
+      "text": "walking over first",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 5436,
+      "text": "already together",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 5444,
+      "text": ", over a drink",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 5642,
+      "text": "Enable Walk With Me before issuing party orders",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 5791,
+      "text": "paused inside",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 5791,
+      "text": "resumed; left",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6080,
+      "text": " (valuable)",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6140,
+      "text": "switched off",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6143,
+      "text": "Walk With Me is off",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6147,
+      "text": "not in this travel style",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6150,
+      "text": "the party is resting, regrouping or just loaded",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6157,
+      "text": "in combat",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6322,
+      "text": "not nearby",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6325,
+      "text": "not travelling in formation",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6328,
+      "text": "scouting loot",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6331,
+      "text": "holding hands",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6334,
+      "text": "too far from you",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6341,
+      "text": "{}: {}",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6363,
+      "text": "{} ahead, but hidden from view",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6366,
+      "text": "{} ahead, but {}",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6369,
+      "text": "{} ahead, but {} is not in the party",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6373,
+      "text": "{} ahead, but no companion is travelling with you",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6379,
+      "text": "{} ahead, but no open ground to run to",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6395,
+      "text": "in plain view",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6395,
+      "text": "they saw it first",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6452,
+      "text": "far enough ahead",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6453,
+      "text": "no longer gaining ground",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6454,
+      "text": "out of time",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6457,
+      "text": "; the last stop",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6484,
+      "text": "{} points out {} to the {}.",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6489,
+      "text": "waves you on again",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6491,
+      "text": "idle accepted",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6491,
+      "text": "idle refused",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6629,
+      "text": "No travelling companions available",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6641,
+      "text": "Disabled",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6642,
+      "text": "Vanilla follower AI",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6645,
+      "text": "Travelling",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6646,
+      "text": "Ready - move to travel",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6670,
+      "text": "Wait a moment before another push",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6674,
+      "text": "NPC is not loaded",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6676,
+      "text": "Control paused: Walk With Me is disabled",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6677,
+      "text": "Control paused: Vanilla mode",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6679,
+      "text": "Paused until they follow you again{}",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6680,
+      "text": " ({})",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6681,
+      "text": "Control paused: ",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6683,
+      "text": "Walk With Me controls travel and rest",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6686,
+      "text": "Ready for explicit travel control",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6730,
+      "text": " - keeping watch",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6744,
+      "text": "Left to follower AI",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6744,
+      "text": "Added - joins when a travel style is chosen",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6747,
+      "text": "Added - paused until they follow you again",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6750,
+      "text": "Following you - not added",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6753,
+      "text": "Added - not currently following",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6757,
+      "text": "Detected - not added",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6763,
+      "text": "Waiting for a free party slot",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6771,
+      "text": "Found something valuable",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6771,
+      "text": "Found something",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6772,
+      "text": "Sandboxing",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6773,
+      "text": "Travelling with you",
+      "fragments": 1
+    },
+    {
+      "file": "src/formation_controller.cpp",
+      "line": 6777,
+      "text": "Ready",
+      "fragments": 1
+    },
+    {
+      "file": "src/gesture_head_tracking.cpp",
+      "line": 2,
+      "text": "TDMHeadTrackingAPI.h",
+      "fragments": 1
+    },
+    {
+      "file": "src/gesture_head_tracking.cpp",
+      "line": 78,
+      "text": "IsNPC",
+      "fragments": 1
+    },
+    {
+      "file": "src/gesture_head_tracking.cpp",
+      "line": 81,
+      "text": "bHeadTrackSpine",
+      "fragments": 1
+    },
+    {
+      "file": "src/gesture_head_tracking.cpp",
+      "line": 141,
+      "text": "TrueDirectionalMovement.dll",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 5,
+      "text": "RE/M/MenuTopicManager.h",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 67,
+      "text": "actor busy",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 70,
+      "text": "bAnimationDriven",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 71,
+      "text": "bOffsetGPMA",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 72,
+      "text": "another arm animation",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 194,
+      "text": "WayfarerTether",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 194,
+      "text": "TryStep",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 226,
+      "text": "equipment changed",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 266,
+      "text": "missing; TETHER grip disabled (Classic available)",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 271,
+      "text": "controller reset",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 306,
+      "text": "follower movement released",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 365,
+      "text": "settings or context changed",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 373,
+      "text": "physics callback timed out; waiting for cleanup",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 459,
+      "text": "selected companion is not eligible",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 471,
+      "text": "third-person camera unavailable",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 475,
+      "text": "movement controls unavailable",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 479,
+      "text": "dialogue opened",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 483,
+      "text": "command gesture owns animation",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 490,
+      "text": "travel space changed",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 496,
+      "text": "invalid separation",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 514,
+      "text": "skeleton or travel transition",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 519,
+      "text": "separation limit",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 523,
+      "text": "player resumed travel before grip",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 553,
+      "text": "follower stalled after offset renewal",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 560,
+      "text": "package changed",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 561,
+      "text": "follower stalled",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 568,
+      "text": "movement handoff timed out after grip",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 622,
+      "text": "direct grip timed out; leave contact area before retry",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 630,
+      "text": "facing correction",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 631,
+      "text": "follower turn",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 632,
+      "text": "ragdoll bodies",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 633,
+      "text": "grip proximity",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 634,
+      "text": "constraint callback",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 676,
+      "text": "failed attempt; step away",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding_tether.cpp",
+      "line": 677,
+      "text": "WWM close approach; pause to connect",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 205,
+      "text": "Actor",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 242,
+      "text": "KeepOffsetFromActor",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 383,
+      "text": "NPC {} ForearmTwist{} [{}Lt{}]",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 393,
+      "text": "NPC {} Finger{}{} [{}F{}{}]",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 394,
+      "text": "L",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 394,
+      "text": "R",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 459,
+      "text": "actor unavailable or busy",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 526,
+      "text": "collision world unavailable",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 555,
+      "text": "collision query failed",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 559,
+      "text": "invalid collision result",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 562,
+      "text": "movement obstacle",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1035,
+      "text": "follower travel released",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1047,
+      "text": "hand spacing or side changed",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1094,
+      "text": "load or teleport",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1095,
+      "text": "first person",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1096,
+      "text": "controls, dialogue or gesture",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1103,
+      "text": "release interrupted",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1109,
+      "text": "selected companion unavailable",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1120,
+      "text": "skeleton changed",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1163,
+      "text": "separated beyond release distance",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1169,
+      "text": "attachment timing or movement discontinuity",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1183,
+      "text": "attachment left reachable ground",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1200,
+      "text": "attachment correction too large",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1259,
+      "text": "line of sight blocked",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1259,
+      "text": "native pathfinding",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1261,
+      "text": "ground step unavailable",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1278,
+      "text": "animated approach",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1279,
+      "text": "starting approach gait",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1280,
+      "text": "character controller unavailable",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1330,
+      "text": "arm skeleton unavailable",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1389,
+      "text": "arm pose interrupted",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1389,
+      "text": "arms out of reach",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1419,
+      "text": "Speed",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1421,
+      "text": "Direction",
+      "fragments": 1
+    },
+    {
+      "file": "src/hand_holding.cpp",
+      "line": 1423,
+      "text": "TurnDelta",
+      "fragments": 1
+    },
+    {
+      "file": "src/loot_scout.cpp",
+      "line": 502,
+      "text": "IdleKneeling",
+      "fragments": 1
+    },
+    {
+      "file": "src/loot_scout.cpp",
+      "line": 503,
+      "text": "IdleSearchingChest",
+      "fragments": 1
+    },
+    {
+      "file": "src/loot_scout.cpp",
+      "line": 504,
+      "text": "IdleSearchingTable",
+      "fragments": 1
+    },
+    {
+      "file": "src/loot_scout.cpp",
+      "line": 511,
+      "text": "brief reach instead",
+      "fragments": 1
+    },
+    {
+      "file": "src/loot_scout.cpp",
+      "line": 511,
+      "text": "waiting beside it",
+      "fragments": 1
+    },
+    {
+      "file": "src/loot_scout.cpp",
+      "line": 519,
+      "text": "IdleChairExitStart",
+      "fragments": 1
+    },
+    {
+      "file": "src/loot_scout.cpp",
+      "line": 519,
+      "text": "IdleStop",
+      "fragments": 1
+    },
+    {
+      "file": "src/loot_scout.cpp",
+      "line": 521,
+      "text": "exit animation",
+      "fragments": 1
+    },
+    {
+      "file": "src/loot_scout.cpp",
+      "line": 521,
+      "text": "no exit transition was active",
+      "fragments": 1
+    },
+    {
+      "file": "src/loot_scout.cpp",
+      "line": 529,
+      "text": "bIdlePlaying",
+      "fragments": 1
+    },
+    {
+      "file": "src/loot_scout.cpp",
+      "line": 554,
+      "text": "IdleForceDefaultState",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2,
+      "text": "SKSEMenuFramework.h",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 142,
+      "text": "Relax",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 145,
+      "text": "Find your own space as we travel",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 146,
+      "text": "Take the lead along our route",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 147,
+      "text": "Travel at my side",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 148,
+      "text": "Keep to the rear",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 149,
+      "text": "Stay here and make yourselves at home",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 150,
+      "text": "Return travel and rest to Skyrim or your follower framework",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 151,
+      "text": "Travel in the formation you drew in Travel settings",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 423,
+      "text": "Unbound",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 431,
+      "text": "Key {}",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 446,
+      "text": "Could not save settings. Check file access, then change the setting again.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 483,
+      "text": "Settings are unavailable until SKSE is ready.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 555,
+      "text": "Draw a custom formation in Travel settings first.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 571,
+      "text": "Look at a companion first",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 576,
+      "text": "Move closer to your companion",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 668,
+      "text": "C O M P A N I O N",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 675,
+      "text": "Independent",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 676,
+      "text": "Unavailable",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 716,
+      "text": "Release",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 716,
+      "text": "Travel together",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 724,
+      "text": "Return to their own travel and rest behavior",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 725,
+      "text": "Use your party's travel and rest orders",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 741,
+      "text": "Unstick",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 741,
+      "text": "X",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 741,
+      "text": "U",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 747,
+      "text": "Gentle push to help a frozen companion recover. Applies after the menu closes.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 750,
+      "text": "Cancel",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 750,
+      "text": "B",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 750,
+      "text": "Esc",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 783,
+      "text": "##WalkWithMeCompanion",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 831,
+      "text": "Nearby recruited followers appear here. Add companions here or through dialogue.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 833,
+      "text": "No recruited followers detected nearby.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 839,
+      "text": "Status",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 840,
+      "text": "Personality",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 841,
+      "text": "Manage",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 850,
+      "text": "\nManaged by NFF",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 853,
+      "text": "Travel control imported",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 854,
+      "text": "Added manually",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 855,
+      "text": "Managed by integration",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 856,
+      "text": "Added automatically",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 857,
+      "text": "Removed",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 858,
+      "text": "Not added",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 865,
+      "text": "##personality",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 866,
+      "text": "Automatic\\0Balanced\\0Sociable\\0Curious\\0Reserved\\0Watchful\\0",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 882,
+      "text": "Control",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 882,
+      "text": "Add",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 902,
+      "text": "Open this companion's travel control popup.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 903,
+      "text": "This registration is owned by another integration.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 904,
+      "text": "Release Walk With Me's control and prevent automatic re-addition. This does not dismiss the follower.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 906,
+      "text": "Allow Walk With Me to direct this companion's travel and relaxation. Works for any follower, whatever recruited them, and in any travel style. The choice is saved and can be removed here or in dialogue.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 953,
+      "text": "##value",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 964,
+      "text": "Setting",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 965,
+      "text": "Value",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 987,
+      "text": "WalkWithMeParty",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 988,
+      "text": "PARTY",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 989,
+      "text": "partyEnabled",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 990,
+      "text": "Enable Walk With Me",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 990,
+      "text": "Allow Walk With Me to manage the party.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 993,
+      "text": "Party orders",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 996,
+      "text": "COMPANIONS",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 999,
+      "text": "Companion control...",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1002,
+      "text": "Open a separate window to explicitly manage a nearby custom companion's travel or release a previous import.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1005,
+      "text": "Enrollment",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1007,
+      "text": "Companion limit",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1008,
+      "text": "Maximum managed companions.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1011,
+      "text": "enrollmentOptions",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1012,
+      "text": "Automatically add followers",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1013,
+      "text": "Add recruited followers as they load nearby. Removed companions remain excluded. Manual Add still works.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1017,
+      "text": "Include NFF followers",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1018,
+      "text": "Include active NFF followers in automatic enrollment.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1020,
+      "text": "Include custom followers",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1021,
+      "text": "Include recruited custom teammates in automatic enrollment. Detection is not a compatibility guarantee.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1033,
+      "text": "WalkWithMeTravel",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1034,
+      "text": "TRAVEL",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1035,
+      "text": "Formation",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1037,
+      "text": "Default travel style",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1044,
+      "text": "##mode",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1053,
+      "text": "Spacing",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1054,
+      "text": "Distance between travelling companions. Larger values spread them out; interiors and narrow paths still constrain space. Changes take effect immediately.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1057,
+      "text": "Adjust spacing",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1059,
+      "text": "Tighten",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1064,
+      "text": "Spread out",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1069,
+      "text": "Straggler distance",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1070,
+      "text": "Extra setback for one or two Natural-mode companions. Their mutual spacing stays normal. The choice stays stable while travelling; zero disables stragglers.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1075,
+      "text": "Custom formation",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1075,
+      "text": "customFormation",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1079,
+      "text": "Name",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1080,
+      "text": "What the formation is called on the party wheel, the orders HUD and here.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1090,
+      "text": "##customTitle",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1097,
+      "text": "Emblem",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1098,
+      "text": "The icon shown for the formation on the party wheel and the orders HUD.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1106,
+      "text": ", ",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1106,
+      "text": " at ",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1112,
+      "text": "Draw where each companion walks, and optionally who stands where. It appears on the party wheel once saved.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1116,
+      "text": " place",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1116,
+      "text": " places",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1117,
+      "text": " - ",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1119,
+      "text": "None yet",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1123,
+      "text": "Edit formation",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1123,
+      "text": "Create formation",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1126,
+      "text": "Open the formation editor.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1126,
+      "text": "Load a save first; the editor lists your party.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1130,
+      "text": "Catch-up & teleport",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1131,
+      "text": "Catch-up response",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1132,
+      "text": "Lower values close gaps more quickly.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1133,
+      "text": "Catch-up speed cap",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1134,
+      "text": "Normal catch-up limit. Distant companions use twice this value, then ease back to your pace.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1136,
+      "text": "Distant boost starts",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1138,
+      "text": "Beyond this player distance, catch-up uses twice your selected speed cap.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1139,
+      "text": "Normal pace within",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1141,
+      "text": "The boost ends inside this distance. Separate thresholds prevent repeated speed switching.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1143,
+      "text": "Teleport distant companions",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1144,
+      "text": "Bring companions back after two seconds far away, or three seconds left in another cell. Works while you ride, sneak, fight, sit, craft or stand still, and pulls a companion out of a chair or bed if need be. Lands them behind you, then on your trail, then anywhere reachable nearby. Waiting, fighting, riding and scripted companions stay put, and so does everyone in Sovngarde, Skuldafn, Apocrypha, the Soul Cairn and the Underforge.",
+      "fragments": 6
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1152,
+      "text": "Teleport beyond",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1153,
+      "text": "Distance from you before teleport catch-up. Each companion has an 8-second cooldown.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1155,
+      "text": "Leave relaxing companions in place",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1156,
+      "text": "During a Relax order, companions keep their camp however far you go: nothing teleports them, NFF included. Off: they catch up like everyone else and relax wherever they land. Temporary rest never holds anyone back.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1160,
+      "text": "Take over NFF's catch-up",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1161,
+      "text": "While Walk With Me teleports, it also teleports NFF's own followers and parks NFF's Catch Up timer, so the two never race and a Relax camp stays put. NFF's value is put back before every save, while the journal is open, and whenever this is off. Nothing changes if NFF's Catch Up is off.",
+      "fragments": 4
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1168,
+      "text": "Movement tuning",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1169,
+      "text": "Anticipation",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1170,
+      "text": "How far ahead the party predicts your route.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1171,
+      "text": "Avoid obstacles ahead",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1172,
+      "text": "Take short, bounded detours around rocks while traveling nearby in the wilderness. Towns, interiors and distant catch-up use normal pathfinding. If a local detour fails, keep the native travel route. Hand-holding uses its own collision checks.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1175,
+      "text": "Turn response delay",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1176,
+      "text": "Wait briefly before following a new direction, ignoring little zigzags and softening side steps. Real reversals respond sooner. Zero restores immediate steering. Does not affect Vanilla mode.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1179,
+      "text": "Companion individuality",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1180,
+      "text": "Each companion has their own reaction time, turn response and comfortable pace. They let a small gap grow, then catch up. Higher values make the party less synchronized; zero restores shared movement. Large gaps still recover promptly. Does not affect Vanilla or sandboxing.",
+      "fragments": 4
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1186,
+      "text": "Swap preferred side",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1186,
+      "text": "Swap left and right.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1188,
+      "text": "Outdoors only",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1188,
+      "text": "Release formation control inside buildings.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1191,
+      "text": "Hand holding (experimental)",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1191,
+      "text": "handHolding",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1194,
+      "text": "Hand-holding method",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1198,
+      "text": "##handHoldMethod",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1199,
+      "text": "Classic",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1203,
+      "text": "TETHER",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1209,
+      "text": "Classic restores the earlier procedural hand holding and needs no generated clasp animations. TETHER uses a physics grip and requires generated OAR clasp clips. Changing methods releases the current grip before reconnecting.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1212,
+      "text": "Hold hands (experimental)",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1213,
+      "text": "Work in progress: hands and wrists can still twist, and approach/turn animations may look awkward. Disabled by default. Choose one companion to hold hands in third-person Companion mode while walking, jogging or running. Sprinting, weapons, combat, jumping, swimming, scenes and rest release the grip.",
+      "fragments": 4
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1218,
+      "text": "Hand-holding companion",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1221,
+      "text": "None - choose one",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1230,
+      "text": "##handHoldPartner",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1231,
+      "text": "None",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1256,
+      "text": "Only this companion is eligible. They approach your side using normal pathfinding. Pause to let them arrive, turn and connect before walking together. After a failed attempt, step away before trying again. Selection saves automatically.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1259,
+      "text": "Lead-in delay",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1260,
+      "text": "Time in eligible Companion mode before looking for the selected follower. Paused menus do not count. Releasing the grip restarts this delay.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1262,
+      "text": "Connect within",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1263,
+      "text": "Pause and let the selected companion approach your side. Classic connects when the arms can reach; TETHER waits for aligned, close hands before its physics grip.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1266,
+      "text": "Release beyond",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1267,
+      "text": "Release when the pair separates beyond this distance. TETHER allows a brief grace period. Reconnection waits through the lead-in again.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1270,
+      "text": "Hand spacing",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1271,
+      "text": "Classic: distance between you and your companion while holding hands. Around 40 puts your shoulders together; wider leaves room between you. A change releases the grip, which then re-forms at the new spacing.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1275,
+      "text": "Companion side",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1278,
+      "text": "Nearest",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1280,
+      "text": "##handHoldSide",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1289,
+      "text": "Classic: which of your hands the companion takes. Nearest uses whichever side they arrive on. If your camera sits over one shoulder and the companion fades out while holding hands, choose the other side. A change releases the grip.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1295,
+      "text": "Restore travel defaults",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1316,
+      "text": "WalkWithMeRest",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1317,
+      "text": "REST",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1318,
+      "text": "Rest & exploration",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1320,
+      "text": "Automatically rest after you stand still, then resume following when you leave the rest area. Turn off to disable automatic rest; the Relax command remains available. Saves immediately.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1324,
+      "text": "Begin after",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1325,
+      "text": "Time standing still before automatic sandboxing. Travel resumes when you leave the resume area.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1328,
+      "text": "Nearby rest radius",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1330,
+      "text": "Automatic stops only, until free roam opens. Companions head for activities inside it straight away; very small areas can leave them standing idle.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1333,
+      "text": "Free-roam radius",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1335,
+      "text": "Activity area used immediately by a Relax order, or after the automatic nearby phase ends. Companions set out for seats, idle markers or open ground across it at once.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1337,
+      "text": "Indoor & town range",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1339,
+      "text": "Use nearby seats and activity markers from the start in homes, inns, other safe interiors and towns. Capped by Free-roam radius. Wilderness and dungeons keep the nearby phase; temporary rest keeps its resume distance.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1344,
+      "text": "Rest timing & limits",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1344,
+      "text": "restTuning",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1345,
+      "text": "Activity height",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1346,
+      "text": "How far above or below the fixed rest anchor to seek activities. Connected stairs or ramps are required; low values keep searches near the current floor. Does not change Skyrim's global sandbox settings.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1349,
+      "text": "Free roam after",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1350,
+      "text": "Automatic stops only. One transition to the larger radius, after which companions head out across it. A direct Relax order skips this wait.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1352,
+      "text": "Resume following beyond",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1353,
+      "text": "Temporary rest continues while you stay within this distance of where you stopped, including dialogue. Relax ignores player distance.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1355,
+      "text": "Idle recovery delay",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1356,
+      "text": "After sustained inactivity, allow a short walk inside the rest area. Personality adjusts this delay; staggered by up to 15 seconds, one companion at a time. Zero disables recovery.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1361,
+      "text": "Activities",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1363,
+      "text": "Companion conversations",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1364,
+      "text": "From time to time two resting companions pair up and talk for two to three minutes, with silent gestures. If they are apart, one walks over first. With Area activities the place shapes it: hushed in caves and ruins, over a drink at an inn.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1368,
+      "text": "Area activities",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1369,
+      "text": "Resting fits the place: warming hands at fires, praying at shrines, the water's edge and lookouts outdoors, sweeping at home, nervous glances in caves and ruins. At an inn they share a table, call a server for drinks and applaud the bard.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1372,
+      "text": "Extra rest poses",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1373,
+      "text": "Optional scripted poses. Off by default: Skyrim chooses its normal furniture, idles and activities.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1376,
+      "text": "Ground sitting",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1377,
+      "text": "Sit on suitable outdoor wilderness ground. Never used inside buildings or dungeons.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1380,
+      "text": "Eating & drinking",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1381,
+      "text": "Native meals plus occasional refreshments for idle companions in safe interiors and towns. Inns favor drinking; other places favor food. Does not require Extra rest poses. Disabled in caves and dungeons.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1385,
+      "text": "Reading",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1385,
+      "text": "Read during quiet rests in safe locations.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1388,
+      "text": "Stretching",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1389,
+      "text": "Occasional brief stretches between longer rests.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1393,
+      "text": "Party life",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1394,
+      "text": "partyLife",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1395,
+      "text": "Give conversations space",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1396,
+      "text": "Other idle companions step aside during player dialogue. The speaking NPC, furniture users and active scenes are untouched.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1400,
+      "text": "Walk during follower banter",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1401,
+      "text": "Keep simple two-follower conversations moving. Partners try to trade positions with a nearby companion and walk beside each other. Scripted movement scenes and player dialogue retain control.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1405,
+      "text": "Companion personalities",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1406,
+      "text": "Stable automatic tendencies affect socializing, exploration and lookout preference. Override each companion on the Party page.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1408,
+      "text": "Occasional lookout",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1409,
+      "text": "During longer wilderness or dungeon rests, one free companion watches briefly. Requires at least three companions so two can still socialize.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1413,
+      "text": "partyLifeTuning",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1415,
+      "text": "Conversation space",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1416,
+      "text": "Clearance around you, the NPC and the space between you. Only reachable positions are used.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1420,
+      "text": "Lookout after",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1421,
+      "text": "Minimum rest time before a lookout. Watches last 30-45 seconds, with 90-150 seconds between watches.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1427,
+      "text": "Restore rest defaults",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1438,
+      "text": "Selected companion",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1441,
+      "text": " (not nearby)",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1461,
+      "text": "This temporary actor has no persistent reference to remember. Choose a placed companion.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1463,
+      "text": "Include this companion on the Party page first.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1474,
+      "text": "WalkWithMeRoles",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1475,
+      "text": "ROLES",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1478,
+      "text": "Point out loot",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1479,
+      "text": "Your loot finder looks over the chests, bodies and valuable items in view, walks to the richest one and kneels to search it. One find per area. Works while travelling or standing still, not during rest or Relax.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1483,
+      "text": "lootFinder",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1485,
+      "text": "Loot finder",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1487,
+      "text": "##lootFinder",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1488,
+      "text": "Only one companion goes to a find at a time. Choose who does it, or leave Any companion to send whoever is nearest. Selection saves automatically.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1493,
+      "text": "lootFilters",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1495,
+      "text": "Containers",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1496,
+      "text": "Chests, urns, sacks and other containers. Owned containers (stealing) and your own storage are ignored. Food-only containers are skipped.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1498,
+      "text": "Bodies",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1499,
+      "text": "Dead people and creatures carrying real loot. Bodies with only pelts, meat or ingredients are skipped.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1501,
+      "text": "Loose valuables",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1502,
+      "text": "Unowned items lying in the world, but only when they are worth more than the valuable threshold.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1505,
+      "text": "Inside homes and inns",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1506,
+      "text": "Off: no scouting inside houses, inns, temples, shops, castles, guilds and your own home. Caves, ruins and the outdoors are unaffected.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1513,
+      "text": "Search tuning",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1513,
+      "text": "lootTuning",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1516,
+      "text": "Notice within",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1517,
+      "text": "How far from a companion a find can be. They must also have a clear line of sight to it.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1519,
+      "text": "Leave when you are beyond",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1523,
+      "text": "Valuable above",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1524,
+      "text": "If any single item in the find is worth more than this, the icon turns gold. Piles of septims count as a whole.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1526,
+      "text": "Search for",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1527,
+      "text": "How long the finder kneels at the find before standing up to wait beside it. Opening the find or moving away ends it sooner.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1529,
+      "text": "Search again after moving",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1530,
+      "text": "After the finder reaches one find, they stop looking until you are this far from it, or enter another interior or worldspace.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1535,
+      "text": "Restore loot tuning",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1546,
+      "text": "Point out new places",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1547,
+      "text": "In Natural, Lead, Companion and Custom, a companion who spots a place you have never found runs out toward it, turns to wave at you and points it out, then leads the way. Outdoors only, never while fighting, sneaking or riding.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1551,
+      "text": "pathfinderWho",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1555,
+      "text": "##pathfinder",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1556,
+      "text": "Any companion, curious first",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1557,
+      "text": "Who points places out. Any companion lets whoever can see it go, a curious one first.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1560,
+      "text": "pathfinderOptions",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1561,
+      "text": "Wave first",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1561,
+      "text": "Turn to you and wave before pointing, to catch your eye.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1562,
+      "text": "Name what they saw",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1563,
+      "text": "Show a notice naming what they saw and which way it lies.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1564,
+      "text": "Lead the way",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1565,
+      "text": "After pointing it out, keep going toward it. Whenever they get far enough ahead they stop and wave you on, and walk on once you come close. Go another way, or find it, and they come back.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1572,
+      "text": "Pathfinder tuning",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1572,
+      "text": "pathfinderTuning",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1575,
+      "text": "Notice places within",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1576,
+      "text": "How far away an undiscovered place can be spotted. Places closer than 1500 units are already on your compass.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1578,
+      "text": "Stop ahead of you at",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1579,
+      "text": "How far ahead of you, straight toward the place, the pathfinder gets before stopping to wave you on. They stop 450 units short of the place itself.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1582,
+      "text": "Walk on when you're within",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1583,
+      "text": "How close you come before they lead on. Never more than half the stopping distance.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1585,
+      "text": "Between sightings",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1586,
+      "text": "The shortest time between two places being pointed out.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1590,
+      "text": "Restore pathfinder tuning",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1604,
+      "text": "WalkWithMeInterface",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1605,
+      "text": "INTERFACE",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1606,
+      "text": "Follower icons",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1606,
+      "text": "followerIcons",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1608,
+      "text": "Show chat icons",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1609,
+      "text": "Show an ivory speech bubble above resting companions with unheard conversation options. Filters follower commands, trading, services and random chatter.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1612,
+      "text": "Animate chat icons",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1613,
+      "text": "Pop up and gently float chat icons above companions. Off keeps a still, slightly transparent icon.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1616,
+      "text": "Show loot icons",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1617,
+      "text": "An animated chest marks the loot finder: ivory for ordinary loot, gold for valuable items. Requires loot scouting on the Loot page.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1620,
+      "text": "Show pathfinder icons",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1621,
+      "text": "The Pathfinder emblem floats above a companion from the moment they spot a new place until they have pointed it out, or until they stop. Requires Pathfinder on the Roles page.",
+      "fragments": 3
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1626,
+      "text": "Order emblem",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1627,
+      "text": "hudOptions",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1628,
+      "text": "Show emblem",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1629,
+      "text": "Shows the current order on the right side of the screen.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1631,
+      "text": "Soft HUD backing",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1632,
+      "text": "Subtle dark backing behind the order. Disable for bare icon and text.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1636,
+      "text": "hudSize",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1638,
+      "text": "Size",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1638,
+      "text": "Scale the small order emblem.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1639,
+      "text": "Height",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1639,
+      "text": "Distance down the right edge.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1648,
+      "text": "Changes take effect and save automatically.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1650,
+      "text": "Troubleshooting",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1652,
+      "text": "Eligibility log",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1652,
+      "text": "Record why a companion is released.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1653,
+      "text": "Movement log",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1653,
+      "text": "Record movement samples once per second.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1663,
+      "text": "WalkWithMeControls",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1664,
+      "text": "CONTROLS",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1665,
+      "text": "KEY BINDINGS",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1666,
+      "text": "Select a binding, then hold Shift, Ctrl or Alt and press a key. Modifiers can be combined; either side works. Esc cancels; Delete clears.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1668,
+      "text": "Use the exact combination: G, Ctrl + G and Shift + G can each have their own action.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1671,
+      "text": "Action",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1672,
+      "text": "Key",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1682,
+      "text": "Press a key or chord...",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1702,
+      "text": "Wheel & signals",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1707,
+      "text": "Gamepad wheel",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1710,
+      "text": "##gamepadWheel",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1711,
+      "text": "Unbound\\0LB + Right-stick click\\0LB + Y\\0LB + D-pad up\\0",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1712,
+      "text": "Hold LB and press the chosen button. Right stick aims; A confirms; B cancels.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1715,
+      "text": "gestureOptions",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1716,
+      "text": "Command hand signal",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1717,
+      "text": "Third-person Lead, Companion and Rear gestures need OAR and generated GP Offset Movement Animation behaviors. First-person signals use installed First Person Interactions clips.",
+      "fragments": 4
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1722,
+      "text": "Glance toward followers",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1723,
+      "text": "Briefly turn toward the party during a signal. Third person only.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1724,
+      "text": "Point for Lead",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1725,
+      "text": "Use the bundled left-hand point in third person. First person keeps the installed FPI forward reach.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1728,
+      "text": "Invitation for Companion",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1729,
+      "text": "Use the bundled two-arm invitation in third person. First person uses the installed FPI wave.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1735,
+      "text": "Open party orders",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1738,
+      "text": "Commands pause in game menus. Avoid keys used by other mods or Skyrim quicksave / quickload.",
+      "fragments": 2
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1830,
+      "text": "Bring every travelling companion to clear ground beside you, even from another cell.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1831,
+      "text": "When you stop, the party settles in nearby. Off: they wait on their feet.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1832,
+      "text": "Take or return control of the companion you were looking at.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1833,
+      "text": "Switch party guidance on or off. Off hands everyone back to their own AI.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1834,
+      "text": "Walk hand in hand in Companion style with your partner, or the nearest companion.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1835,
+      "text": "Your finder points out chests, bodies and valuables worth a look.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1836,
+      "text": "Your pathfinder points out places you have never found, in Natural, Lead and Companion.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1837,
+      "text": "Give each companion a role, a focus and a place in battle. Comes with Fight With Me.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1992,
+      "text": "Walk With Me enabled",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1992,
+      "text": "Walk With Me disabled",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 1995,
+      "text": "Walk With Me could not save the enable setting",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2027,
+      "text": "No companion nearby to hold hands with",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2044,
+      "text": "Walk With Me could not save the hand-holding setting",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2048,
+      "text": "Hand holding off",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2058,
+      "text": "Holding hands with {}{}{}",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2058,
+      "text": " in Companion style",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2059,
+      "text": " (Classic: TETHER needs Open Animation Replacer)",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2067,
+      "text": "Walk With Me could not save the loot scouting setting",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2070,
+      "text": "Loot scouting on",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2070,
+      "text": "Loot scouting off",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2078,
+      "text": "Walk With Me could not save the pathfinder setting",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2081,
+      "text": "Pathfinder on",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2081,
+      "text": "Pathfinder off",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2115,
+      "text": "WalkWithMeOrders",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2252,
+      "text": "Teleport queued",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2255,
+      "text": "{} companion{} ready",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2258,
+      "text": "Teleport party",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2260,
+      "text": "Temporary rest",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2261,
+      "text": "Saving...",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2262,
+      "text": "Settle when you stop",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2263,
+      "text": "Keep to your feet",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2271,
+      "text": "Companion control",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2272,
+      "text": "Look at a companion",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2274,
+      "text": "Guiding",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2274,
+      "text": "Follower AI",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2276,
+      "text": "your partner",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2278,
+      "text": "Hold hands",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2279,
+      "text": "Nearest companion",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2280,
+      "text": "With ",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2281,
+      "text": "In Companion",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2283,
+      "text": "Loot scouting",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2284,
+      "text": "Any companion",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2290,
+      "text": "Pathfinder",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2291,
+      "text": "Not in this style",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2292,
+      "text": "Curious first",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2296,
+      "text": "Battle plan",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2296,
+      "text": "Roles and tactics",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2296,
+      "text": "Needs Fight With Me",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2366,
+      "text": "Find your own pace",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2366,
+      "text": "Take the road ahead",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2367,
+      "text": "Stay by my side",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2367,
+      "text": "Watch our backs",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2368,
+      "text": "Make yourselves at home",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2368,
+      "text": "Return to follower AI",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2369,
+      "text": "Walk as I drew it",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2384,
+      "text": "Draw one in Travel settings",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2389,
+      "text": "Available in game",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2391,
+      "text": "Walk With Me is disabled",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2393,
+      "text": "ACTIVE ORDER  /  {}",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2401,
+      "text": "P A R T Y   A C T I O N S",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2417,
+      "text": "P A R T Y   O R D E R S",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2427,
+      "text": "Draw a custom formation in Travel settings first",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2483,
+      "text": "Stick: aim    A: order    D-pad down: party actions    B: back",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2484,
+      "text": "Click / 1-7: order    Tab: party actions    Esc: back",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2485,
+      "text": "Stick / D-pad: choose    A: select    Up: party orders    B: back",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2486,
+      "text": "Click / arrows: choose    Enter: select    Tab: party orders    Esc: back",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2593,
+      "text": "W A L K   W I T H   M E",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2622,
+      "text": " m",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2634,
+      "text": "A H E A D",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2636,
+      "text": "B E H I N D",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2639,
+      "text": "LEFT",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2641,
+      "text": "RIGHT",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2649,
+      "text": "You",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2775,
+      "text": "Places",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2777,
+      "text": " / ",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2782,
+      "text": "Click the map to add a place, drag to move it.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2783,
+      "text": "Right-click or Delete removes; arrow keys nudge.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2791,
+      "text": "Place ",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2802,
+      "text": "Who stands here",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2807,
+      "text": "##who",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2808,
+      "text": "Anyone",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2820,
+      "text": "Mirror",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2827,
+      "text": "Remove",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2834,
+      "text": "Select a place to choose who stands there.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2834,
+      "text": "No places yet.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2836,
+      "text": "Click the map, or start from a style below.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2841,
+      "text": "Start from",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2865,
+      "text": "Flip left and right",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2868,
+      "text": "Clear",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2875,
+      "text": "Snap to a 35 cm grid",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2878,
+      "text": "Draw at least one place to use this formation.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2879,
+      "text": "Your companions will take these places in order.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2881,
+      "text": " companion falls",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2881,
+      "text": " companions fall",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2882,
+      "text": " in behind (dotted).",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2883,
+      "text": "Everyone in your party has a place.",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2891,
+      "text": "Unsaved changes",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2894,
+      "text": "Close",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2897,
+      "text": "Save",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2900,
+      "text": "Save and use",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2955,
+      "text": "Walk With Me could not save the custom formation",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2961,
+      "text": "Travelling in {}",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2964,
+      "text": "Custom formation saved",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 2964,
+      "text": "Custom formation cleared",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3082,
+      "text": "Custom",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3082,
+      "text": "Vanilla",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3082,
+      "text": "Lead",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3082,
+      "text": "Rear",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3082,
+      "text": "Companion",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3082,
+      "text": "Natural",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3082,
+      "text": "At Ease",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3083,
+      "text": "Travelling together",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3083,
+      "text": "Taking the lead",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3083,
+      "text": "By your side",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3084,
+      "text": "Watching your back",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3084,
+      "text": "Resting here",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3084,
+      "text": "Follower AI restored",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3085,
+      "text": "In your formation",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3283,
+      "text": "Walk With Me party menu requires SKSE Menu Framework 3",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3291,
+      "text": "Companion control requires SKSE Menu Framework 3",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3392,
+      "text": "GetMenuFrameworkVersion",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3395,
+      "text": "SKSEMenuFramework.dll",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3395,
+      "text": "DLL not loaded",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3396,
+      "text": "no version export",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3397,
+      "text": "older than 3",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3401,
+      "text": "Party",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3402,
+      "text": "Travel",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3403,
+      "text": "Rest",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3404,
+      "text": "Roles",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3405,
+      "text": "Interface",
+      "fragments": 1
+    },
+    {
+      "file": "src/menu_ui.cpp",
+      "line": 3406,
+      "text": "Controls",
+      "fragments": 1
+    },
+    {
+      "file": "src/movement_handoff.cpp",
+      "line": 89,
+      "text": "movement-permission granted",
+      "fragments": 1
+    },
+    {
+      "file": "src/movement_handoff.cpp",
+      "line": 90,
+      "text": "movement-permission released (alias retained)",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 12,
+      "text": "Wayfarer",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 192,
+      "text": "RegisterFollower",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 193,
+      "text": "WayfarerRecovery",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 193,
+      "text": "ConsumePush",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 194,
+      "text": "SetDialogueManagement",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 195,
+      "text": "UnregisterFollower",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 196,
+      "text": "ExcludeFollower",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 197,
+      "text": "IncludeFollower",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 198,
+      "text": "IsManaged",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 199,
+      "text": "SetEnabled",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 200,
+      "text": "GetEnabled",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 201,
+      "text": "SetFormationMode",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 202,
+      "text": "GetFormationMode",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 203,
+      "text": "GetManagedCount",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 204,
+      "text": "GetSlotFollower",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 205,
+      "text": "GetSlotMarker",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 206,
+      "text": "GetRestSeat",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 207,
+      "text": "GetGatherMarker",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 208,
+      "text": "ConsumeRestIdle",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 209,
+      "text": "ReportRestIdle",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 210,
+      "text": "GetSocialTarget",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 211,
+      "text": "HasRestActivities",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 212,
+      "text": "HasSocialGroup",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 214,
+      "text": "AliasSyncAllowed",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 215,
+      "text": "ReportAliasLook",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 216,
+      "text": "ReportAliasCleanup",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 217,
+      "text": "ReportAliasSync",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 218,
+      "text": "HoldState",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 219,
+      "text": "ReportSocialIdle",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 220,
+      "text": "ConsumeSocialIdle",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 221,
+      "text": "ReloadSettings",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 222,
+      "text": "TetherStepStatus",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 223,
+      "text": "GetTetherHandoffTicket",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 224,
+      "text": "GetTetherHandoffAlias",
+      "fragments": 1
+    },
+    {
+      "file": "src/papyrus_bridge.cpp",
+      "line": 225,
+      "text": "ConfirmTetherHandoff",
+      "fragments": 1
+    },
+    {
+      "file": "src/plugin.cpp",
+      "line": 2,
+      "text": "WayfarerAPI.h",
+      "fragments": 1
+    },
+    {
+      "file": "src/plugin.cpp",
+      "line": 98,
+      "text": "while the journal is open",
+      "fragments": 1
+    },
+    {
+      "file": "src/plugin.cpp",
+      "line": 128,
+      "text": "for the save",
+      "fragments": 1
+    },
+    {
+      "file": "src/plugin.cpp",
+      "line": 167,
+      "text": "Walk With Me: this DLL does not support Skyrim ",
+      "fragments": 1
+    },
+    {
+      "file": "src/plugin.cpp",
+      "line": 169,
+      "text": ". On GOG, update the game to 1.6.1179.",
+      "fragments": 1
+    },
+    {
+      "file": "src/plugin.cpp",
+      "line": 170,
+      "text": ". Install the Walk With Me build matching your game runtime.",
+      "fragments": 1
+    },
+    {
+      "file": "src/plugin.cpp",
+      "line": 176,
+      "text": "{} {} loading",
+      "fragments": 1
+    },
+    {
+      "file": "src/plugin.cpp",
+      "line": 182,
+      "text": "Papyrus API registration failed.",
+      "fragments": 1
+    },
+    {
+      "file": "src/plugin.cpp",
+      "line": 187,
+      "text": "SKSE messaging registration failed.",
+      "fragments": 1
+    },
+    {
+      "file": "src/plugin.cpp",
+      "line": 195,
+      "text": "Walk With Me",
+      "fragments": 1
+    },
+    {
+      "file": "src/plugin.cpp",
+      "line": 212,
+      "text": "C",
+      "fragments": 1
+    },
+    {
+      "file": "src/rest_dialogue.cpp",
+      "line": 136,
+      "text": "Data",
+      "fragments": 1
+    },
+    {
+      "file": "src/rest_dialogue.cpp",
+      "line": 278,
+      "text": "unheard conversation",
+      "fragments": 1
+    },
+    {
+      "file": "src/rest_dialogue.cpp",
+      "line": 376,
+      "text": "Console",
+      "fragments": 1
+    },
+    {
+      "file": "src/rest_dialogue.cpp",
+      "line": 376,
+      "text": "TweenMenu",
+      "fragments": 1
+    },
+    {
+      "file": "src/rest_dialogue.cpp",
+      "line": 379,
+      "text": "MessageBoxMenu",
+      "fragments": 1
+    },
+    {
+      "file": "src/tether_clasp.cpp",
+      "line": 17,
+      "text": "This actor's selected hand belongs to the active WWM TETHER grip.",
+      "fragments": 1
+    },
+    {
+      "file": "src/tether_clasp.cpp",
+      "line": 59,
+      "text": "unavailable; TETHER grip disabled (Classic available)",
+      "fragments": 1
+    },
+    {
+      "file": "src/tether_clasp.cpp",
+      "line": 65,
+      "text": "Left",
+      "fragments": 1
+    },
+    {
+      "file": "src/tether_clasp.cpp",
+      "line": 65,
+      "text": "Right",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_animation.cpp",
+      "line": 2,
+      "text": "Plugin.h",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_animation.cpp",
+      "line": 35,
+      "text": "This companion was selected for this one-shot sheathed post-combat reaction.",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_animation.cpp",
+      "line": 78,
+      "text": "unavailable; applause fallback",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_animation.cpp",
+      "line": 86,
+      "text": "Shoulder Recovery",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_animation.cpp",
+      "line": 86,
+      "text": "Victory",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_animation.cpp",
+      "line": 86,
+      "text": "Arm Stretch",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 1,
+      "text": "RE/C/CombatGroup.h",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 2,
+      "text": "RE/M/MiddleHighProcessData.h",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 3,
+      "text": "RE/T/TESCombatEvent.h",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 4,
+      "text": "RE/T/TESDeathEvent.h",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 316,
+      "text": "Bark",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 369,
+      "text": "not a managed eligible companion",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 377,
+      "text": "not loaded in the player's space",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 380,
+      "text": "still fighting or searching",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 383,
+      "text": "scene or speech in progress",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 387,
+      "text": "unsafe movement or furniture",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 392,
+      "text": "unsafe actor state",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 395,
+      "text": "not a humanoid animation rig",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 404,
+      "text": "movement alias still assigned",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 408,
+      "text": "previous reaction cleanup pending",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 417,
+      "text": "companion still moving",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 421,
+      "text": "animation process unavailable",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 636,
+      "text": "player moving too quickly; retaining pending reaction",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 637,
+      "text": "player state or controls not ready; retaining pending reaction",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 645,
+      "text": "waiting for player and companion to sheath naturally (10-second window)",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 651,
+      "text": "movement already blocked by another system",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 655,
+      "text": "WayfarerVictoryVoice",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 656,
+      "text": "Hold",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 659,
+      "text": "in-place hold helper unavailable",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 664,
+      "text": "waiting for in-place hold acknowledgement",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 666,
+      "text": "waiting for first completed movement cleanup pass while held in place",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 669,
+      "text": "waiting for stable sheathed graph before selecting animation",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 678,
+      "text": "selected shoulder recovery is waiting for fully sheathed weapons",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 680,
+      "text": "drawing or sheathing",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 681,
+      "text": "drawn equipment has no compatible victory idle; waiting for sheathe",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 693,
+      "text": "engine rejected idle start; retrying within window",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 737,
+      "text": "equipment changed or drawing/sheathing",
+      "fragments": 1
+    },
+    {
+      "file": "src/victory_celebration.cpp",
+      "line": 738,
+      "text": "duration complete",
+      "fragments": 1
+    }
+  ]
+}

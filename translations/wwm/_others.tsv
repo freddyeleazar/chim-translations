@@ -1,0 +1,121 @@
+O001	src/command_gesture.cpp:104	OpenAnimationReplacer.dll
+O002	src/config.cpp:60	Wayfarer.dll
+O003	src/config.cpp:387	{}Position{}{}
+O004	src/dialogue_management.cpp:118	This companion is not following you.
+O005	src/dialogue_management.cpp:123	Walk With Me's companion limit has been reached.
+O006	src/dialogue_management.cpp:128	Companion added to Walk With Me.
+O007	src/dialogue_management.cpp:129	Companion added. They join you once a travel style is chosen.
+O008	src/dialogue_management.cpp:136	Companion removed from Walk With Me.
+O009	src/dialogue_management.cpp:148	NPC is unavailable
+O010	src/dialogue_management.cpp:151	NPC is hostile
+O011	src/dialogue_management.cpp:165	Select a living NPC
+O012	src/dialogue_management.cpp:170	Move closer to this NPC
+O013	src/dialogue_management.cpp:173	Controlled by an API integration
+O014	src/dialogue_management.cpp:176	This NPC is hostile
+O015	src/dialogue_management.cpp:192	The party is full
+O016	src/dialogue_management.cpp:212	Travel control returned to the NPC's own AI.
+O017	src/dialogue_management.cpp:227	Walk With Me will direct this NPC's travel and rest.
+O018	src/dialogue_management.cpp:228	Walk With Me will direct this NPC's travel and rest once a travel style is chosen.
+O019	src/formation_controller.cpp:2	RE/C/CrosshairPickData.h
+O020	src/formation_controller.cpp:14	RE/B/BGSPackageDataBool.h
+O021	src/formation_controller.cpp:15	RE/B/BGSPackageDataLocation.h
+O022	src/formation_controller.cpp:16	RE/B/BGSScene.h
+O023	src/formation_controller.cpp:17	RE/B/BGSSceneAction.h
+O024	src/formation_controller.cpp:18	RE/B/BGSSceneActionDialogue.h
+O025	src/formation_controller.cpp:19	RE/E/ExtraSayToTopicInfo.h
+O026	src/formation_controller.cpp:21	RE/P/PackageLocation.h
+O027	src/formation_controller.cpp:22	RE/T/TESCustomPackageData.h
+O028	src/formation_controller.cpp:383	Skyrim.esm
+O029	src/formation_controller.cpp:384	Dragonborn.esm
+O030	src/formation_controller.cpp:385	Dawnguard.esm
+O031	src/formation_controller.cpp:542	Party teleport cancelled: wait until you are ready to travel.
+O032	src/formation_controller.cpp:989	Create a custom formation in Travel settings first.
+O033	src/formation_controller.cpp:1076	Walk With Me settings reloaded
+O034	src/formation_controller.cpp:1293	NFF automatic enrollment is off
+O035	src/formation_controller.cpp:1320	3D not loaded
+O036	src/formation_controller.cpp:1435	Fight With Me has the party fighting
+O037	src/formation_controller.cpp:1795	Wait until the scene ends
+O038	src/formation_controller.cpp:1800	Recover first
+O039	src/formation_controller.cpp:1860	AI disabled
+O040	src/formation_controller.cpp:2067	Load a game first
+O041	src/formation_controller.cpp:2070	Companion is not available
+O042	src/formation_controller.cpp:2074	Move closer to this companion
+O043	src/formation_controller.cpp:2077	Wait until combat ends
+O044	src/formation_controller.cpp:2081	Wait until the conversation or scene ends
+O045	src/formation_controller.cpp:2084	This companion's AI is disabled
+O046	src/formation_controller.cpp:2091	Wait until this companion is standing on the ground
+O047	src/formation_controller.cpp:2094	Release hands and let the connection finish first
+O048	src/formation_controller.cpp:2114	Wait a moment before another push.
+O049	src/formation_controller.cpp:2149	Unstick push applied.
+O050	src/formation_controller.cpp:2150	Unstick cancelled: companion is no longer ready.
+O051	src/formation_controller.cpp:2163	Unstick unavailable: recovery script could not be started.
+O052	src/formation_controller.cpp:2199	No travelling companions are available to teleport.
+O053	src/formation_controller.cpp:2209	Party teleport cancelled: player movement is locked.
+O054	src/formation_controller.cpp:2230	{} ({})
+O055	src/formation_controller.cpp:2245	No travelling companions to teleport.
+O056	src/formation_controller.cpp:2246	Teleported {} companion{}.
+O057	src/formation_controller.cpp:2248	 Stayed: {}{}
+O058	src/formation_controller.cpp:2263	Could not save temporary relaxation setting.
+O059	src/formation_controller.cpp:2270	Temporary relaxation enabled.
+O060	src/formation_controller.cpp:2271	Temporary relaxation disabled.
+O061	src/formation_controller.cpp:2299	Taking over
+O062	src/formation_controller.cpp:2328	 (its countdown could not be restarted)
+O063	src/formation_controller.cpp:4211	Sandbox location input unavailable; verify matching ESP
+O064	src/formation_controller.cpp:5154	, leaving another seat
+O065	src/formation_controller.cpp:5444	, over a drink
+O066	src/formation_controller.cpp:5642	Enable Walk With Me before issuing party orders
+O067	src/formation_controller.cpp:6080	 (valuable)
+O068	src/formation_controller.cpp:6143	Walk With Me is off
+O069	src/formation_controller.cpp:6341	{}: {}
+O070	src/formation_controller.cpp:6363	{} ahead, but hidden from view
+O071	src/formation_controller.cpp:6366	{} ahead, but {}
+O072	src/formation_controller.cpp:6369	{} ahead, but {} is not in the party
+O073	src/formation_controller.cpp:6373	{} ahead, but no companion is travelling with you
+O074	src/formation_controller.cpp:6379	{} ahead, but no open ground to run to
+O075	src/formation_controller.cpp:6457	; the last stop
+O076	src/formation_controller.cpp:6484	{} points out {} to the {}.
+O077	src/formation_controller.cpp:6629	No travelling companions available
+O078	src/formation_controller.cpp:6642	Vanilla follower AI
+O079	src/formation_controller.cpp:6646	Ready - move to travel
+O080	src/formation_controller.cpp:6670	Wait a moment before another push
+O081	src/formation_controller.cpp:6674	NPC is not loaded
+O082	src/formation_controller.cpp:6676	Control paused: Walk With Me is disabled
+O083	src/formation_controller.cpp:6677	Control paused: Vanilla mode
+O084	src/formation_controller.cpp:6679	Paused until they follow you again{}
+O085	src/formation_controller.cpp:6680	 ({})
+O086	src/formation_controller.cpp:6681	Control paused: 
+O087	src/formation_controller.cpp:6683	Walk With Me controls travel and rest
+O088	src/formation_controller.cpp:6686	Ready for explicit travel control
+O089	src/formation_controller.cpp:6730	 - keeping watch
+O090	src/formation_controller.cpp:6744	Left to follower AI
+O091	src/formation_controller.cpp:6744	Added - joins when a travel style is chosen
+O092	src/formation_controller.cpp:6747	Added - paused until they follow you again
+O093	src/formation_controller.cpp:6750	Following you - not added
+O094	src/formation_controller.cpp:6753	Added - not currently following
+O095	src/formation_controller.cpp:6757	Detected - not added
+O096	src/formation_controller.cpp:6763	Waiting for a free party slot
+O097	src/formation_controller.cpp:6771	Found something valuable
+O098	src/formation_controller.cpp:6771	Found something
+O099	src/formation_controller.cpp:6773	Travelling with you
+O100	src/gesture_head_tracking.cpp:2	TDMHeadTrackingAPI.h
+O101	src/gesture_head_tracking.cpp:141	TrueDirectionalMovement.dll
+O102	src/hand_holding_tether.cpp:5	RE/M/MenuTopicManager.h
+O103	src/hand_holding_tether.cpp:677	WWM close approach; pause to connect
+O104	src/hand_holding.cpp:383	NPC {} ForearmTwist{} [{}Lt{}]
+O105	src/hand_holding.cpp:393	NPC {} Finger{}{} [{}F{}{}]
+O106	src/plugin.cpp:2	WayfarerAPI.h
+O107	src/plugin.cpp:167	Walk With Me: this DLL does not support Skyrim 
+O108	src/plugin.cpp:169	. On GOG, update the game to 1.6.1179.
+O109	src/plugin.cpp:170	. Install the Walk With Me build matching your game runtime.
+O110	src/plugin.cpp:176	{} {} loading
+O111	src/plugin.cpp:182	Papyrus API registration failed.
+O112	src/plugin.cpp:187	SKSE messaging registration failed.
+O113	src/tether_clasp.cpp:17	This actor's selected hand belongs to the active WWM TETHER grip.
+O114	src/victory_animation.cpp:2	Plugin.h
+O115	src/victory_animation.cpp:35	This companion was selected for this one-shot sheathed post-combat reaction.
+O116	src/victory_animation.cpp:86	Shoulder Recovery
+O117	src/victory_animation.cpp:86	Arm Stretch
+O118	src/victory_celebration.cpp:1	RE/C/CombatGroup.h
+O119	src/victory_celebration.cpp:2	RE/M/MiddleHighProcessData.h
+O120	src/victory_celebration.cpp:3	RE/T/TESCombatEvent.h
+O121	src/victory_celebration.cpp:4	RE/T/TESDeathEvent.h

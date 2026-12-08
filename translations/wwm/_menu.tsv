@@ -1,0 +1,355 @@
+M001	2	SKSEMenuFramework.h
+M002	145	Find your own space as we travel
+M003	146	Take the lead along our route
+M004	147	Travel at my side
+M005	148	Keep to the rear
+M006	149	Stay here and make yourselves at home
+M007	150	Return travel and rest to Skyrim or your follower framework
+M008	151	Travel in the formation you drew in Travel settings
+M009	431	Key {}
+M010	446	Could not save settings. Check file access, then change the setting again.
+M011	483	Settings are unavailable until SKSE is ready.
+M012	555	Draw a custom formation in Travel settings first.
+M013	571	Look at a companion first
+M014	576	Move closer to your companion
+M015	668	C O M P A N I O N
+M016	716	Travel together
+M017	724	Return to their own travel and rest behavior
+M018	725	Use your party's travel and rest orders
+M019	747	Gentle push to help a frozen companion recover. Applies after the menu closes.
+M020	783	##WalkWithMeCompanion
+M021	831	Nearby recruited followers appear here. Add companions here or through dialogue.
+M022	833	No recruited followers detected nearby.
+M023	850	\nManaged by NFF
+M024	853	Travel control imported
+M025	854	Added manually
+M026	855	Managed by integration
+M027	856	Added automatically
+M028	858	Not added
+M029	865	##personality
+M030	866	Automatic\\0Balanced\\0Sociable\\0Curious\\0Reserved\\0Watchful\\0
+M031	902	Open this companion's travel control popup.
+M032	903	This registration is owned by another integration.
+M033	904	Release Walk With Me's control and prevent automatic re-addition. This does not dismiss the follower.
+M034	906	Allow Walk With Me to direct this companion's travel and relaxation. Works for any follower, whatever recruited them, and in any travel style. The choice is saved and can be removed here or in dialogue.
+M035	953	##value
+M036	990	Enable Walk With Me
+M037	990	Allow Walk With Me to manage the party.
+M038	993	Party orders
+M039	999	Companion control...
+M040	1002	Open a separate window to explicitly manage a nearby custom companion's travel or release a previous import.
+M041	1007	Companion limit
+M042	1008	Maximum managed companions.
+M043	1012	Automatically add followers
+M044	1013	Add recruited followers as they load nearby. Removed companions remain excluded. Manual Add still works.
+M045	1017	Include NFF followers
+M046	1018	Include active NFF followers in automatic enrollment.
+M047	1020	Include custom followers
+M048	1021	Include recruited custom teammates in automatic enrollment. Detection is not a compatibility guarantee.
+M049	1037	Default travel style
+M050	1044	##mode
+M051	1054	Distance between travelling companions. Larger values spread them out; interiors and narrow paths still constrain space. Changes take effect immediately.
+M052	1057	Adjust spacing
+M053	1064	Spread out
+M054	1069	Straggler distance
+M055	1070	Extra setback for one or two Natural-mode companions. Their mutual spacing stays normal. The choice stays stable while travelling; zero disables stragglers.
+M056	1075	Custom formation
+M057	1080	What the formation is called on the party wheel, the orders HUD and here.
+M058	1090	##customTitle
+M059	1098	The icon shown for the formation on the party wheel and the orders HUD.
+M060	1106	 at 
+M061	1112	Draw where each companion walks, and optionally who stands where. It appears on the party wheel once saved.
+M062	1116	 place
+M063	1116	 places
+M064	1119	None yet
+M065	1123	Edit formation
+M066	1123	Create formation
+M067	1126	Open the formation editor.
+M068	1126	Load a save first; the editor lists your party.
+M069	1130	Catch-up & teleport
+M070	1131	Catch-up response
+M071	1132	Lower values close gaps more quickly.
+M072	1133	Catch-up speed cap
+M073	1134	Normal catch-up limit. Distant companions use twice this value, then ease back to your pace.
+M074	1136	Distant boost starts
+M075	1138	Beyond this player distance, catch-up uses twice your selected speed cap.
+M076	1139	Normal pace within
+M077	1141	The boost ends inside this distance. Separate thresholds prevent repeated speed switching.
+M078	1143	Teleport distant companions
+M079	1144	Bring companions back after two seconds far away, or three seconds left in another cell. Works while you ride, sneak, fight, sit, craft or stand still, and pulls a companion out of a chair or bed if need be. Lands them behind you, then on your trail, then anywhere reachable nearby. Waiting, fighting, riding and scripted companions stay put, and so does everyone in Sovngarde, Skuldafn, Apocrypha, the Soul Cairn and the Underforge.
+M080	1152	Teleport beyond
+M081	1153	Distance from you before teleport catch-up. Each companion has an 8-second cooldown.
+M082	1155	Leave relaxing companions in place
+M083	1156	During a Relax order, companions keep their camp however far you go: nothing teleports them, NFF included. Off: they catch up like everyone else and relax wherever they land. Temporary rest never holds anyone back.
+M084	1160	Take over NFF's catch-up
+M085	1161	While Walk With Me teleports, it also teleports NFF's own followers and parks NFF's Catch Up timer, so the two never race and a Relax camp stays put. NFF's value is put back before every save, while the journal is open, and whenever this is off. Nothing changes if NFF's Catch Up is off.
+M086	1168	Movement tuning
+M087	1170	How far ahead the party predicts your route.
+M088	1171	Avoid obstacles ahead
+M089	1172	Take short, bounded detours around rocks while traveling nearby in the wilderness. Towns, interiors and distant catch-up use normal pathfinding. If a local detour fails, keep the native travel route. Hand-holding uses its own collision checks.
+M090	1175	Turn response delay
+M091	1176	Wait briefly before following a new direction, ignoring little zigzags and softening side steps. Real reversals respond sooner. Zero restores immediate steering. Does not affect Vanilla mode.
+M092	1179	Companion individuality
+M093	1180	Each companion has their own reaction time, turn response and comfortable pace. They let a small gap grow, then catch up. Higher values make the party less synchronized; zero restores shared movement. Large gaps still recover promptly. Does not affect Vanilla or sandboxing.
+M094	1186	Swap preferred side
+M095	1186	Swap left and right.
+M096	1188	Outdoors only
+M097	1188	Release formation control inside buildings.
+M098	1191	Hand holding (experimental)
+M099	1194	Hand-holding method
+M100	1198	##handHoldMethod
+M101	1209	Classic restores the earlier procedural hand holding and needs no generated clasp animations. TETHER uses a physics grip and requires generated OAR clasp clips. Changing methods releases the current grip before reconnecting.
+M102	1212	Hold hands (experimental)
+M103	1213	Work in progress: hands and wrists can still twist, and approach/turn animations may look awkward. Disabled by default. Choose one companion to hold hands in third-person Companion mode while walking, jogging or running. Sprinting, weapons, combat, jumping, swimming, scenes and rest release the grip.
+M104	1218	Hand-holding companion
+M105	1221	None - choose one
+M106	1230	##handHoldPartner
+M107	1256	Only this companion is eligible. They approach your side using normal pathfinding. Pause to let them arrive, turn and connect before walking together. After a failed attempt, step away before trying again. Selection saves automatically.
+M108	1259	Lead-in delay
+M109	1260	Time in eligible Companion mode before looking for the selected follower. Paused menus do not count. Releasing the grip restarts this delay.
+M110	1262	Connect within
+M111	1263	Pause and let the selected companion approach your side. Classic connects when the arms can reach; TETHER waits for aligned, close hands before its physics grip.
+M112	1266	Release beyond
+M113	1267	Release when the pair separates beyond this distance. TETHER allows a brief grace period. Reconnection waits through the lead-in again.
+M114	1270	Hand spacing
+M115	1271	Classic: distance between you and your companion while holding hands. Around 40 puts your shoulders together; wider leaves room between you. A change releases the grip, which then re-forms at the new spacing.
+M116	1275	Companion side
+M117	1280	##handHoldSide
+M118	1289	Classic: which of your hands the companion takes. Nearest uses whichever side they arrive on. If your camera sits over one shoulder and the companion fades out while holding hands, choose the other side. A change releases the grip.
+M119	1295	Restore travel defaults
+M120	1318	Rest & exploration
+M121	1320	Automatically rest after you stand still, then resume following when you leave the rest area. Turn off to disable automatic rest; the Relax command remains available. Saves immediately.
+M122	1324	Begin after
+M123	1325	Time standing still before automatic sandboxing. Travel resumes when you leave the resume area.
+M124	1328	Nearby rest radius
+M125	1330	Automatic stops only, until free roam opens. Companions head for activities inside it straight away; very small areas can leave them standing idle.
+M126	1333	Free-roam radius
+M127	1335	Activity area used immediately by a Relax order, or after the automatic nearby phase ends. Companions set out for seats, idle markers or open ground across it at once.
+M128	1337	Indoor & town range
+M129	1339	Use nearby seats and activity markers from the start in homes, inns, other safe interiors and towns. Capped by Free-roam radius. Wilderness and dungeons keep the nearby phase; temporary rest keeps its resume distance.
+M130	1344	Rest timing & limits
+M131	1345	Activity height
+M132	1346	How far above or below the fixed rest anchor to seek activities. Connected stairs or ramps are required; low values keep searches near the current floor. Does not change Skyrim's global sandbox settings.
+M133	1349	Free roam after
+M134	1350	Automatic stops only. One transition to the larger radius, after which companions head out across it. A direct Relax order skips this wait.
+M135	1352	Resume following beyond
+M136	1353	Temporary rest continues while you stay within this distance of where you stopped, including dialogue. Relax ignores player distance.
+M137	1355	Idle recovery delay
+M138	1356	After sustained inactivity, allow a short walk inside the rest area. Personality adjusts this delay; staggered by up to 15 seconds, one companion at a time. Zero disables recovery.
+M139	1363	Companion conversations
+M140	1364	From time to time two resting companions pair up and talk for two to three minutes, with silent gestures. If they are apart, one walks over first. With Area activities the place shapes it: hushed in caves and ruins, over a drink at an inn.
+M141	1368	Area activities
+M142	1369	Resting fits the place: warming hands at fires, praying at shrines, the water's edge and lookouts outdoors, sweeping at home, nervous glances in caves and ruins. At an inn they share a table, call a server for drinks and applaud the bard.
+M143	1372	Extra rest poses
+M144	1373	Optional scripted poses. Off by default: Skyrim chooses its normal furniture, idles and activities.
+M145	1376	Ground sitting
+M146	1377	Sit on suitable outdoor wilderness ground. Never used inside buildings or dungeons.
+M147	1380	Eating & drinking
+M148	1381	Native meals plus occasional refreshments for idle companions in safe interiors and towns. Inns favor drinking; other places favor food. Does not require Extra rest poses. Disabled in caves and dungeons.
+M149	1385	Read during quiet rests in safe locations.
+M150	1389	Occasional brief stretches between longer rests.
+M151	1393	Party life
+M152	1395	Give conversations space
+M153	1396	Other idle companions step aside during player dialogue. The speaking NPC, furniture users and active scenes are untouched.
+M154	1400	Walk during follower banter
+M155	1401	Keep simple two-follower conversations moving. Partners try to trade positions with a nearby companion and walk beside each other. Scripted movement scenes and player dialogue retain control.
+M156	1405	Companion personalities
+M157	1406	Stable automatic tendencies affect socializing, exploration and lookout preference. Override each companion on the Party page.
+M158	1408	Occasional lookout
+M159	1409	During longer wilderness or dungeon rests, one free companion watches briefly. Requires at least three companions so two can still socialize.
+M160	1415	Conversation space
+M161	1416	Clearance around you, the NPC and the space between you. Only reachable positions are used.
+M162	1420	Lookout after
+M163	1421	Minimum rest time before a lookout. Watches last 30-45 seconds, with 90-150 seconds between watches.
+M164	1427	Restore rest defaults
+M165	1438	Selected companion
+M166	1441	 (not nearby)
+M167	1461	This temporary actor has no persistent reference to remember. Choose a placed companion.
+M168	1463	Include this companion on the Party page first.
+M169	1478	Point out loot
+M170	1479	Your loot finder looks over the chests, bodies and valuable items in view, walks to the richest one and kneels to search it. One find per area. Works while travelling or standing still, not during rest or Relax.
+M171	1485	Loot finder
+M172	1487	##lootFinder
+M173	1488	Only one companion goes to a find at a time. Choose who does it, or leave Any companion to send whoever is nearest. Selection saves automatically.
+M174	1496	Chests, urns, sacks and other containers. Owned containers (stealing) and your own storage are ignored. Food-only containers are skipped.
+M175	1499	Dead people and creatures carrying real loot. Bodies with only pelts, meat or ingredients are skipped.
+M176	1501	Loose valuables
+M177	1502	Unowned items lying in the world, but only when they are worth more than the valuable threshold.
+M178	1505	Inside homes and inns
+M179	1506	Off: no scouting inside houses, inns, temples, shops, castles, guilds and your own home. Caves, ruins and the outdoors are unaffected.
+M180	1513	Search tuning
+M181	1516	Notice within
+M182	1517	How far from a companion a find can be. They must also have a clear line of sight to it.
+M183	1519	Leave when you are beyond
+M184	1523	Valuable above
+M185	1524	If any single item in the find is worth more than this, the icon turns gold. Piles of septims count as a whole.
+M186	1526	Search for
+M187	1527	How long the finder kneels at the find before standing up to wait beside it. Opening the find or moving away ends it sooner.
+M188	1529	Search again after moving
+M189	1530	After the finder reaches one find, they stop looking until you are this far from it, or enter another interior or worldspace.
+M190	1535	Restore loot tuning
+M191	1546	Point out new places
+M192	1547	In Natural, Lead, Companion and Custom, a companion who spots a place you have never found runs out toward it, turns to wave at you and points it out, then leads the way. Outdoors only, never while fighting, sneaking or riding.
+M193	1555	##pathfinder
+M194	1556	Any companion, curious first
+M195	1557	Who points places out. Any companion lets whoever can see it go, a curious one first.
+M196	1561	Wave first
+M197	1561	Turn to you and wave before pointing, to catch your eye.
+M198	1562	Name what they saw
+M199	1563	Show a notice naming what they saw and which way it lies.
+M200	1564	Lead the way
+M201	1565	After pointing it out, keep going toward it. Whenever they get far enough ahead they stop and wave you on, and walk on once you come close. Go another way, or find it, and they come back.
+M202	1572	Pathfinder tuning
+M203	1575	Notice places within
+M204	1576	How far away an undiscovered place can be spotted. Places closer than 1500 units are already on your compass.
+M205	1578	Stop ahead of you at
+M206	1579	How far ahead of you, straight toward the place, the pathfinder gets before stopping to wave you on. They stop 450 units short of the place itself.
+M207	1582	Walk on when you're within
+M208	1583	How close you come before they lead on. Never more than half the stopping distance.
+M209	1585	Between sightings
+M210	1586	The shortest time between two places being pointed out.
+M211	1590	Restore pathfinder tuning
+M212	1606	Follower icons
+M213	1608	Show chat icons
+M214	1609	Show an ivory speech bubble above resting companions with unheard conversation options. Filters follower commands, trading, services and random chatter.
+M215	1612	Animate chat icons
+M216	1613	Pop up and gently float chat icons above companions. Off keeps a still, slightly transparent icon.
+M217	1616	Show loot icons
+M218	1617	An animated chest marks the loot finder: ivory for ordinary loot, gold for valuable items. Requires loot scouting on the Loot page.
+M219	1620	Show pathfinder icons
+M220	1621	The Pathfinder emblem floats above a companion from the moment they spot a new place until they have pointed it out, or until they stop. Requires Pathfinder on the Roles page.
+M221	1626	Order emblem
+M222	1628	Show emblem
+M223	1629	Shows the current order on the right side of the screen.
+M224	1631	Soft HUD backing
+M225	1632	Subtle dark backing behind the order. Disable for bare icon and text.
+M226	1638	Scale the small order emblem.
+M227	1639	Distance down the right edge.
+M228	1648	Changes take effect and save automatically.
+M229	1652	Eligibility log
+M230	1652	Record why a companion is released.
+M231	1653	Movement log
+M232	1653	Record movement samples once per second.
+M233	1665	KEY BINDINGS
+M234	1666	Select a binding, then hold Shift, Ctrl or Alt and press a key. Modifiers can be combined; either side works. Esc cancels; Delete clears.
+M235	1668	Use the exact combination: G, Ctrl + G and Shift + G can each have their own action.
+M236	1682	Press a key or chord...
+M237	1702	Wheel & signals
+M238	1707	Gamepad wheel
+M239	1710	##gamepadWheel
+M240	1711	Unbound\\0LB + Right-stick click\\0LB + Y\\0LB + D-pad up\\0
+M241	1712	Hold LB and press the chosen button. Right stick aims; A confirms; B cancels.
+M242	1716	Command hand signal
+M243	1717	Third-person Lead, Companion and Rear gestures need OAR and generated GP Offset Movement Animation behaviors. First-person signals use installed First Person Interactions clips.
+M244	1722	Glance toward followers
+M245	1723	Briefly turn toward the party during a signal. Third person only.
+M246	1724	Point for Lead
+M247	1725	Use the bundled left-hand point in third person. First person keeps the installed FPI forward reach.
+M248	1728	Invitation for Companion
+M249	1729	Use the bundled two-arm invitation in third person. First person uses the installed FPI wave.
+M250	1735	Open party orders
+M251	1738	Commands pause in game menus. Avoid keys used by other mods or Skyrim quicksave / quickload.
+M252	1830	Bring every travelling companion to clear ground beside you, even from another cell.
+M253	1831	When you stop, the party settles in nearby. Off: they wait on their feet.
+M254	1832	Take or return control of the companion you were looking at.
+M255	1833	Switch party guidance on or off. Off hands everyone back to their own AI.
+M256	1834	Walk hand in hand in Companion style with your partner, or the nearest companion.
+M257	1835	Your finder points out chests, bodies and valuables worth a look.
+M258	1836	Your pathfinder points out places you have never found, in Natural, Lead and Companion.
+M259	1837	Give each companion a role, a focus and a place in battle. Comes with Fight With Me.
+M260	1992	Walk With Me enabled
+M261	1992	Walk With Me disabled
+M262	1995	Walk With Me could not save the enable setting
+M263	2027	No companion nearby to hold hands with
+M264	2044	Walk With Me could not save the hand-holding setting
+M265	2048	Hand holding off
+M266	2058	Holding hands with {}{}{}
+M267	2058	 in Companion style
+M268	2059	 (Classic: TETHER needs Open Animation Replacer)
+M269	2067	Walk With Me could not save the loot scouting setting
+M270	2070	Loot scouting on
+M271	2070	Loot scouting off
+M272	2078	Walk With Me could not save the pathfinder setting
+M273	2081	Pathfinder on
+M274	2081	Pathfinder off
+M275	2252	Teleport queued
+M276	2255	{} companion{} ready
+M277	2258	Teleport party
+M278	2260	Temporary rest
+M279	2261	Saving...
+M280	2262	Settle when you stop
+M281	2263	Keep to your feet
+M282	2271	Companion control
+M283	2272	Look at a companion
+M284	2274	Follower AI
+M285	2276	your partner
+M286	2278	Hold hands
+M287	2279	Nearest companion
+M288	2280	With 
+M289	2281	In Companion
+M290	2283	Loot scouting
+M291	2284	Any companion
+M292	2291	Not in this style
+M293	2292	Curious first
+M294	2296	Battle plan
+M295	2296	Roles and tactics
+M296	2296	Needs Fight With Me
+M297	2366	Find your own pace
+M298	2366	Take the road ahead
+M299	2367	Stay by my side
+M300	2367	Watch our backs
+M301	2368	Make yourselves at home
+M302	2368	Return to follower AI
+M303	2369	Walk as I drew it
+M304	2384	Draw one in Travel settings
+M305	2389	Available in game
+M306	2391	Walk With Me is disabled
+M307	2393	ACTIVE ORDER  /  {}
+M308	2401	P A R T Y   A C T I O N S
+M309	2417	P A R T Y   O R D E R S
+M310	2427	Draw a custom formation in Travel settings first
+M311	2483	Stick: aim    A: order    D-pad down: party actions    B: back
+M312	2484	Click / 1-7: order    Tab: party actions    Esc: back
+M313	2485	Stick / D-pad: choose    A: select    Up: party orders    B: back
+M314	2486	Click / arrows: choose    Enter: select    Tab: party orders    Esc: back
+M315	2593	W A L K   W I T H   M E
+M316	2622	 m
+M317	2634	A H E A D
+M318	2636	B E H I N D
+M319	2782	Click the map to add a place, drag to move it.
+M320	2783	Right-click or Delete removes; arrow keys nudge.
+M321	2791	Place 
+M322	2802	Who stands here
+M323	2807	##who
+M324	2834	Select a place to choose who stands there.
+M325	2834	No places yet.
+M326	2836	Click the map, or start from a style below.
+M327	2841	Start from
+M328	2865	Flip left and right
+M329	2875	Snap to a 35 cm grid
+M330	2878	Draw at least one place to use this formation.
+M331	2879	Your companions will take these places in order.
+M332	2881	 companion falls
+M333	2881	 companions fall
+M334	2882	 in behind (dotted).
+M335	2883	Everyone in your party has a place.
+M336	2891	Unsaved changes
+M337	2900	Save and use
+M338	2955	Walk With Me could not save the custom formation
+M339	2961	Travelling in {}
+M340	2964	Custom formation saved
+M341	2964	Custom formation cleared
+M342	3082	At Ease
+M343	3083	Travelling together
+M344	3083	Taking the lead
+M345	3083	By your side
+M346	3084	Watching your back
+M347	3084	Resting here
+M348	3084	Follower AI restored
+M349	3085	In your formation
+M350	3283	Walk With Me party menu requires SKSE Menu Framework 3
+M351	3291	Companion control requires SKSE Menu Framework 3
+M352	3395	SKSEMenuFramework.dll
+M353	3395	DLL not loaded
+M354	3396	no version export
+M355	3397	older than 3

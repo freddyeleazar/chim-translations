@@ -1,0 +1,167 @@
+M181	Detectar a menos de
+M182	A qué distancia de un compañero puede estar un hallazgo. Además debe tener línea de visión despejada.
+M183	Abandonar si te alejas más de
+M184	Valioso por encima de
+M185	Si un solo objeto del hallazgo vale más que esto, el icono se vuelve dorado. Los montones de septims cuentan como un todo.
+M186	Registrar durante
+M187	Cuánto tiempo se arrodilla el buscador en el hallazgo antes de levantarse a esperar al lado. Abrirlo o alejarte lo termina antes.
+M188	Buscar otra vez tras moverse
+M189	Cuando el buscador llega a un hallazgo, deja de buscar hasta que te alejes esta distancia o entres en otro interior o mundo.
+M190	Restaurar el ajuste del botín
+M191	Señalar lugares nuevos
+M192	En Natural, Vanguardia, A mi lado y Personalizada, un compañero que divisa un lugar que nunca has encontrado corre hacia él, se gira para saludarte y lo señala, y luego abre camino. Solo en el exterior, nunca al luchar, agacharte o montar.
+M194	Cualquier compañero, primero el curioso
+M195	Quién señala los lugares. Cualquier compañero deja ir a quien pueda verlo, primero uno curioso.
+M196	Saludar primero
+M197	Se gira hacia ti y saluda antes de señalar, para llamar tu atención.
+M198	Nombrar lo que vio
+M199	Muestra un aviso con el nombre de lo que vio y hacia dónde queda.
+M200	Abrir camino
+M201	Tras señalarlo, sigue avanzando hacia allí. Cuando se adelanta lo suficiente, se detiene y te hace señas para que sigas, y echa a andar cuando te acercas. Si vas por otro lado o lo encuentras, vuelve.
+M202	Ajuste del explorador
+M203	Detectar lugares a menos de
+M204	A qué distancia puede divisarse un lugar sin descubrir. Los lugares a menos de 1500 unidades ya están en tu brújula.
+M205	Detenerse por delante a
+M206	Cuánto se adelanta el explorador, en línea recta hacia el lugar, antes de detenerse a hacerte señas. Se detiene 450 unidades antes del lugar.
+M207	Seguir cuando estés a menos de
+M208	Cuánto tienes que acercarte para que siga. Nunca más de la mitad de la distancia de parada.
+M209	Entre avistamientos
+M210	El tiempo mínimo entre dos lugares señalados.
+M211	Restaurar el ajuste del explorador
+M212	Iconos de seguidores
+M213	Mostrar iconos de charla
+M214	Muestra un bocadillo de marfil sobre los compañeros que descansan y tienen opciones de conversación sin oír. Filtra las órdenes de seguidor, el comercio, los servicios y la charla aleatoria.
+M215	Animar los iconos de charla
+M216	Hace que los iconos de charla aparezcan y floten suavemente sobre los compañeros. Desactivado deja un icono quieto y algo transparente.
+M217	Mostrar iconos de botín
+M218	Un cofre animado marca al buscador de botín: marfil para el botín normal, dorado para los objetos valiosos. Requiere la búsqueda de botín en la página Botín.
+M219	Mostrar iconos del explorador
+M220	El emblema del explorador flota sobre el compañero desde que divisa un lugar nuevo hasta que lo señala o se detiene. Requiere Explorador en la página Roles.
+M221	Emblema de la orden
+M222	Mostrar emblema
+M223	Muestra la orden actual en el lado derecho de la pantalla.
+M224	Fondo suave del HUD
+M225	Un fondo oscuro sutil detrás de la orden. Desactívalo para dejar solo el icono y el texto.
+M226	Escala del emblema pequeño de la orden.
+M227	Distancia desde el borde derecho.
+M228	Los cambios se aplican y se guardan automáticamente.
+M229	Registro de elegibilidad
+M230	Anota por qué se suelta a un compañero.
+M231	Registro de movimiento
+M232	Anota muestras de movimiento una vez por segundo.
+M233	TECLAS
+M234	Selecciona una asignación y luego mantén Shift, Ctrl o Alt y pulsa una tecla. Los modificadores se pueden combinar; sirve cualquiera de los dos lados. Esc cancela; Supr borra.
+M235	Usa la combinación exacta: G, Ctrl + G y Shift + G pueden tener cada una su propia acción.
+M236	Pulsa una tecla o combinación...
+M237	Rueda y señales
+M238	Rueda con mando
+M240	Sin asignar\0LB + clic del stick derecho\0LB + Y\0LB + cruceta arriba\0
+M241	Mantén LB y pulsa el botón elegido. El stick derecho apunta; A confirma; B cancela.
+M242	Señal de mano de mando
+M243	Los gestos de Vanguardia, A mi lado y Retaguardia en tercera persona necesitan OAR y los comportamientos de animación GP Offset Movement generados. Las señales en primera persona usan los clips de First Person Interactions instalados.
+M244	Mirar hacia los seguidores
+M245	Se gira brevemente hacia el grupo durante una señal. Solo en tercera persona.
+M246	Señalar para Vanguardia
+M247	Usa el gesto de señalar con la mano izquierda incluido, en tercera persona. En primera persona se mantiene el alcance frontal de FPI.
+M248	Invitación para A mi lado
+M249	Usa la invitación a dos brazos incluida, en tercera persona. En primera persona se usa el saludo de FPI.
+M250	Abrir órdenes del grupo
+M251	Los comandos se pausan en los menús del juego. Evita teclas que usen otros mods o el guardado y la carga rápida de Skyrim.
+M252	Trae a todos los compañeros que viajan contigo a terreno despejado a tu lado, incluso desde otra celda.
+M253	Cuando te detienes, el grupo se instala cerca. Desactivado: esperan de pie.
+M254	Toma o devuelve el control del compañero al que mirabas.
+M255	Activa o desactiva la guía del grupo. Desactivado devuelve a todos a su propia IA.
+M256	Camina de la mano en estilo Compañía con tu pareja, o con el compañero más cercano.
+M257	Tu buscador señala cofres, cuerpos y objetos valiosos que merecen un vistazo.
+M258	Tu explorador señala lugares que nunca has encontrado, en Natural, Vanguardia y A mi lado.
+M259	Da a cada compañero un rol, un enfoque y un puesto en combate. Incluido con Fight With Me.
+M260	Walk With Me activado
+M261	Walk With Me desactivado
+M262	Walk With Me no pudo guardar el ajuste de activación
+M263	No hay ningún compañero cerca con quien tomarse de la mano
+M264	Walk With Me no pudo guardar el ajuste de manos
+M265	Manos desactivadas
+M266	De la mano con {}{}{}
+M267	 en estilo Compañía
+M268	 (Clásico: TETHER necesita Open Animation Replacer)
+M269	Walk With Me no pudo guardar el ajuste de búsqueda de botín
+M270	Búsqueda de botín activada
+M271	Búsqueda de botín desactivada
+M272	Walk With Me no pudo guardar el ajuste del explorador
+M273	Explorador activado
+M274	Explorador desactivado
+M275	Teletransporte en cola
+M276	Listos: {} compañero{}
+M277	Teletransportar al grupo
+M278	Descanso temporal
+M279	Guardando...
+M280	Instalarse al detenerte
+M281	Seguir de pie
+M282	Control de compañeros
+M283	Mira a un compañero
+M284	IA de seguidores
+M285	tu pareja
+M286	Tomarse de la mano
+M287	Compañero más cercano
+M288	Con 
+M289	En Compañía
+M290	Búsqueda de botín
+M291	Cualquier compañero
+M292	No en este estilo
+M293	Primero un curioso
+M294	Plan de batalla
+M295	Roles y tácticas
+M296	Requiere Fight With Me
+M297	Encuentra tu propio ritmo
+M298	Abre camino
+M299	A mi lado
+M300	Cubre nuestras espaldas
+M301	Ponte cómodo
+M302	Volver a la IA de seguidores
+M303	Camina como lo dibujé
+M304	Dibuja una en los ajustes de Viaje
+M305	Disponible en partida
+M306	Walk With Me está desactivado
+M307	ORDEN ACTIVA  /  {}
+M308	A C C I O N E S   D E L   G R U P O
+M309	Ó R D E N E S   D E L   G R U P O
+M310	Primero dibuja una formación personalizada en los ajustes de Viaje
+M311	Stick: apuntar    A: orden    Cruceta abajo: acciones del grupo    B: atrás
+M312	Clic / 1-7: orden    Tab: acciones del grupo    Esc: atrás
+M313	Stick / cruceta: elegir    A: seleccionar    Arriba: órdenes del grupo    B: atrás
+M314	Clic / flechas: elegir    Intro: seleccionar    Tab: órdenes del grupo    Esc: atrás
+M317	A D E L A N T E
+M318	D E T R Á S
+M319	Haz clic en el mapa para añadir un sitio; arrástralo para moverlo.
+M320	Clic derecho o Supr lo elimina; las flechas lo ajustan.
+M321	Sitio 
+M322	Quién se coloca aquí
+M324	Selecciona un sitio para elegir quién se coloca allí.
+M325	Aún no hay sitios.
+M326	Haz clic en el mapa o empieza con un estilo de abajo.
+M327	Empezar desde
+M328	Voltear izquierda y derecha
+M329	Ajustar a una rejilla de 35 cm
+M330	Dibuja al menos un sitio para usar esta formación.
+M331	Tus compañeros ocuparán estos sitios en orden.
+M332	 compañero queda
+M333	 compañeros quedan
+M334	 detrás (punteado).
+M335	Todos los de tu grupo tienen sitio.
+M336	Cambios sin guardar
+M337	Guardar y usar
+M338	Walk With Me no pudo guardar la formación personalizada
+M339	Viajando en {}
+M340	Formación personalizada guardada
+M341	Formación personalizada borrada
+M342	En descanso
+M343	Viajando juntos
+M344	Abriendo camino
+M345	A tu lado
+M346	Cubriendo tus espaldas
+M347	Descansando aquí
+M348	IA de seguidores restaurada
+M349	En tu formación
+M350	El menú de grupo de Walk With Me requiere SKSE Menu Framework 3
+M351	El control de compañeros requiere SKSE Menu Framework 3
+M353	DLL no cargada
