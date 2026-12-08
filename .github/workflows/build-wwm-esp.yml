@@ -1,0 +1,42 @@
+name: build-wwm-esp
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - name: Checkout translation project
+        uses: actions/checkout@v4
+
+      - name: Checkout Walk With Me 0.3.1
+        uses: actions/checkout@v4
+        with:
+          repository: fatalCMD/walk-with-me
+          ref: 1ccaa82c53e65a2feaca171a6182445df4f03993
+          path: src
+
+      - name: Translate dialogue prompts
+        run: node scripts/apply-wwm-esp-es.mjs --source src
+
+      - name: Build plugin
+        shell: powershell
+        run: |
+          New-Item -ItemType Directory -Force -Path out | Out-Null
+          & ./src/tools/build-esl.ps1 -Out "$PWD/out/Wayfarer.esp"
+          if (-not (Test-Path out/Wayfarer.esp)) { throw 'Wayfarer.esp was not produced' }
+          Get-Item out/Wayfarer.esp | Select-Object FullName, Length
+
+      - name: Check prompts
+        shell: pwsh
+        run: |
+          $text = [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes('out/Wayfarer.esp'))
+          if ($text -notmatch '\[Walk With Me\] Camina conmigo\.') { throw 'Spanish prompt missing' }
+          if ($text -notmatch '\[Walk With Me\] Sigue tu propio camino\.') { throw 'Spanish prompt missing' }
+
+      - name: Upload plugin
+        uses: actions/upload-artifact@v4
+        with:
+          name: wwm-es-esp
+          path: out/Wayfarer.esp
