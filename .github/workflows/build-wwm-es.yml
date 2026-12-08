@@ -50,6 +50,11 @@ jobs:
           $check = Select-String -Path src/src/menu_ui.cpp -Pattern 'Recuperaci' -Encoding UTF8
           if (-not $check) { throw 'menu_ui.cpp has no translated text' }
 
+      - name: Set up MSVC
+        uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: x64
+
       - name: Configure
         shell: pwsh
         run: |
