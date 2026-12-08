@@ -1,0 +1,1455 @@
+{
+  "summary": {
+    "MGEF": 47,
+    "SPEL": 41,
+    "ARMO": 5,
+    "BOOK": 1,
+    "CONT": 7,
+    "DIAL": 62,
+    "PERK": 4,
+    "MESG": 23
+  },
+  "records": [
+    {
+      "sig": "MGEF",
+      "formId": "050F84CA",
+      "editorId": "nwsSharpenWeapons",
+      "full": "Sharpen Weapons",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "05129E1D",
+      "editorId": "nwsFortifyMarksmanFX",
+      "full": "Fortify Marksman",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "0500A4FE",
+      "editorId": "nwsRestoreHealthFFActor",
+      "full": "Restore Health Alt",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "0500A501",
+      "editorId": "nwsPerkRestoreStaminaFFActor",
+      "full": "Restore Stamina Alt",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "05016EAB",
+      "editorId": "nwsHealSelfFX",
+      "full": "Restore Health",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "05025CA5",
+      "editorId": "nwsCommandAllFX",
+      "full": "Command All FX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "0505C4BF",
+      "editorId": "nwsCalmAlliesFX",
+      "full": "Calm Allies FX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "0505EC62",
+      "editorId": "nwsTauntEnemiesFX",
+      "full": "Taunt Enemies FX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "05061405",
+      "editorId": "nwsTauntBuffFX",
+      "full": "Taunt Buff FX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "05061406",
+      "editorId": "nwsTauntCDFX",
+      "full": "Taunt Cooldown FX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "05066342",
+      "editorId": "nwsRechargeFX",
+      "full": "Recharge FX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "0506B280",
+      "editorId": "nwsTargetAllyFX",
+      "full": "nwsTargetAllyFX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "05075113",
+      "editorId": "nwsGuardCDFX",
+      "full": "Hire Guard Cooldown FX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "0509CB1E",
+      "editorId": "nwsJiltedCDFX",
+      "full": "Jilted Cooldown FX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "050BA682",
+      "editorId": "nwsStaggerAllFX",
+      "full": "Stagger Effect All",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "050BCE23",
+      "editorId": "nwsCalmVisualFX",
+      "full": "Calm Visual FX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "053143B2",
+      "editorId": "nwsSetBehindFX",
+      "full": "nwsSetBehindFX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "0534FA7C",
+      "editorId": "nwsDispelFearFX",
+      "full": "Dispel Influence Effect",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "05129E1F",
+      "editorId": "nwsFortifyOneHandedFX",
+      "full": "Fortify One Handed",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "05129E20",
+      "editorId": "nwsFortifyTwoHandedFX",
+      "full": "Fortify Two Handed",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "05129E21",
+      "editorId": "nwsFortifyDestructionFX",
+      "full": "Fortify Destruction",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "05129E22",
+      "editorId": "nwsFortifyHealthFX",
+      "full": "Fortify Health",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "05129E23",
+      "editorId": "nwsFortifyStaminaFX",
+      "full": "Fortify Stamina",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "051A0C27",
+      "editorId": "nwsSneakEnhFX",
+      "full": "Sneak Enhancement FX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "051CD4F0",
+      "editorId": "nwsTauntBuffFXAlt",
+      "full": "Taunt Buff FX Alt",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "0527F97A",
+      "editorId": "nwsStaggerFX",
+      "full": "Stagger Effect",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "052B3947",
+      "editorId": "nwsDispelLightFX",
+      "full": "Dispel Light FX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "052C26F2",
+      "editorId": "nwsLightFFColdFX",
+      "full": "Candlelight Cold",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "052C26F3",
+      "editorId": "nwsLightFFWarmFX",
+      "full": "Candlelight Warm",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "052C4E94",
+      "editorId": "nwsLightFFGreyFX",
+      "full": "Candlelight Grey",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "052C9DCB",
+      "editorId": "nwsEvalPackFX",
+      "full": "Eval Package FX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "052CED05",
+      "editorId": "nwsLightFFCastFX",
+      "full": "Candlelight Cast FX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "05499213",
+      "editorId": "nwsTrackLocationFX",
+      "full": "Track Location FX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "05591A40",
+      "editorId": "nwsPlayerCbtTrackFX",
+      "full": "Player Combat Tracker",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "0536AE16",
+      "editorId": "nwsRetreatAlliesFX",
+      "full": "Allies Retreat",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "0536AE1A",
+      "editorId": "nwsAttackEnemyFX",
+      "full": "Allies Attack",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "0536AE1C",
+      "editorId": "nwsRetreatConFX",
+      "full": "Allies Retreat Con",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "0536AE1E",
+      "editorId": "nwsAttackConFX",
+      "full": "Allies Attack Con",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "0536AE20",
+      "editorId": "nwsFindTargetProjectileFX",
+      "full": "Followers Find Proj",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "0536AE22",
+      "editorId": "nwsFindTargetFX",
+      "full": "Find Target FX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "053724F0",
+      "editorId": "nwsRetreatCancelFX",
+      "full": "Allies Retreat Cancel",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "0537EAF1",
+      "editorId": "nwsStealthMuffleFX",
+      "full": "Muffle FX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "0537EAF2",
+      "editorId": "nwsStealthAggDownFX",
+      "full": "Calm",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "0539002E",
+      "editorId": "nwsWerewolfChangeFXEffect",
+      "full": "Beast Form",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "053D5517",
+      "editorId": "nwsAttackAggFX",
+      "full": "Combat Sense Aggression",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "053DF37D",
+      "editorId": "nwsTauntNoFlightFX",
+      "full": "Taunt Prevent Flying FX",
+      "desc": null
+    },
+    {
+      "sig": "MGEF",
+      "formId": "05494213",
+      "editorId": "nwsPlayerTrackerFX",
+      "full": "Player Tracker FX",
+      "desc": null
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0557D627",
+      "editorId": "nwsStaggerAll",
+      "full": "Stagger Allies",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "05591A41",
+      "editorId": "nwsPlayerCbtTrackSPL",
+      "full": "Player Combat Track Spell",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0500A4FD",
+      "editorId": "nwsHealOther",
+      "full": "Heal Other Alt",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "05016EAA",
+      "editorId": "nwsHealSelf",
+      "full": "Heal Self (Role)",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "05025CA6",
+      "editorId": "nwsCommandAllSpell",
+      "full": "Command Followers",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0505C4BE",
+      "editorId": "nwsCalmAllies",
+      "full": "Calm Followers",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0505EC63",
+      "editorId": "nwsTauntEnemies",
+      "full": "Taunt Enemies",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "05061407",
+      "editorId": "nwsTauntCD",
+      "full": "Taunt Cooldown",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "05061408",
+      "editorId": "nwsTauntBuff",
+      "full": "Taunt Buff",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "05066344",
+      "editorId": "nwsRechargeSpell",
+      "full": "Recharge Spell",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0506B281",
+      "editorId": "nwsTargetAllySpell",
+      "full": "Target Command Ally",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "05075112",
+      "editorId": "nwsGuardCD",
+      "full": "Hire Cooldown",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0509CB20",
+      "editorId": "nwsJiltedCD",
+      "full": "JiltedCD",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0509CB2C",
+      "editorId": "nwsRestore1",
+      "full": "Restore Health",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0509CB2D",
+      "editorId": "nwsRestore2",
+      "full": "Restore Health 2",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0509CB2F",
+      "editorId": "nwsRestore3",
+      "full": "Restore Health 3",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0509CB31",
+      "editorId": "nwsRestore4",
+      "full": "Restore Health 4",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0509CB33",
+      "editorId": "nwsRestore5",
+      "full": "Restore Health 5",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0509CB35",
+      "editorId": "nwsRestore6",
+      "full": "Restore Health 6",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "050F84CC",
+      "editorId": "nwsSharpenSpell",
+      "full": "Sharpened Weapons",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0511FEDE",
+      "editorId": "nwsRaiseMorale",
+      "full": "Raise Morale",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "05129E24",
+      "editorId": "nwsRegardInspired",
+      "full": "Inspired Presence",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "051A0C26",
+      "editorId": "nwsSneakSpell",
+      "full": "Sneak Enhancement",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0527F97B",
+      "editorId": "nwsStaggerAlly",
+      "full": "Stagger Ally",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "052B3946",
+      "editorId": "nwsDispelLight",
+      "full": "Dispel Light",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "052C26F6",
+      "editorId": "nwsCandlelightSpell",
+      "full": "Nether's Candlelight",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "052CED00",
+      "editorId": "nwsLightColdSpell",
+      "full": "Light Cold Spell",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "052CED01",
+      "editorId": "nwsLightWarmSpell",
+      "full": "Light Cold Spell",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "052CED03",
+      "editorId": "nwsLightGreySpell",
+      "full": "Light Grey Spell",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "053143B3",
+      "editorId": "nwsSetBehindSpell",
+      "full": "Set Allies Behind",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0534FA7D",
+      "editorId": "nwsDispelFear",
+      "full": "Dispel Fear",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0536AE17",
+      "editorId": "nwsRetreatAllies",
+      "full": "Followers Retreat",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0536AE1B",
+      "editorId": "nwsFindTargetSpell",
+      "full": "Followers Attack Target",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0536AE1F",
+      "editorId": "nwsAttackTargetSpell",
+      "full": "Followers Attack Found",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0536AE23",
+      "editorId": "nwsFindTargetProjSpell",
+      "full": "Find Enemy Target Proj",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "05374C8A",
+      "editorId": "nwsRetreatCancel",
+      "full": "Followers Cancel Retreat",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0537EAF3",
+      "editorId": "nwsImpStealthSpell",
+      "full": "Improved Stealth Effect",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "0539002D",
+      "editorId": "nwsWerewolfChangeFX",
+      "full": "Beast Form",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "053D5518",
+      "editorId": "nwsCombatSenseAgg",
+      "full": "Combat Sense Aggression",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "05494212",
+      "editorId": "nwsPlayerTrackerSpell",
+      "full": "Player Tracker Spell",
+      "desc": ""
+    },
+    {
+      "sig": "SPEL",
+      "formId": "05499214",
+      "editorId": "nwsTrackLocationSPL",
+      "full": "Track Location Spell",
+      "desc": ""
+    },
+    {
+      "sig": "ARMO",
+      "formId": "05212A1C",
+      "editorId": "nwsSeranaHoodCraftable",
+      "full": "Serana Hood (Crafted)",
+      "desc": ""
+    },
+    {
+      "sig": "ARMO",
+      "formId": "0521C88C",
+      "editorId": "nwsFF_specialArmor",
+      "full": "Naked",
+      "desc": ""
+    },
+    {
+      "sig": "ARMO",
+      "formId": "05331F49",
+      "editorId": "nwsFF_nakedHelmet",
+      "full": "Hidden Helmet",
+      "desc": "Naked helmet that can be crafted to help hide outfit helmet if you have issues."
+    },
+    {
+      "sig": "ARMO",
+      "formId": "054C0E11",
+      "editorId": "nwsFF_hoodieBlocker",
+      "full": "Naked",
+      "desc": ""
+    },
+    {
+      "sig": "ARMO",
+      "formId": "05208BB4",
+      "editorId": "nwsFF_silverRing",
+      "full": "Silver Ring",
+      "desc": ""
+    },
+    {
+      "sig": "BOOK",
+      "formId": "05363747",
+      "editorId": "nwsSpellTomeCandlelight",
+      "full": "Spell Tome: Nether's Candlelight",
+      "desc": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nCandlelight\r\n\r\n<font size='40'>Once cast, a wizard's light will follow you, illuminating the nearby area. You can set the light style in the MCM."
+    },
+    {
+      "sig": "CONT",
+      "formId": "0539EDDA",
+      "editorId": "nwsFFEquipBox",
+      "full": "Temporary Equipment Box",
+      "desc": null
+    },
+    {
+      "sig": "CONT",
+      "formId": "053E91E6",
+      "editorId": "nwsFFPlayerChest",
+      "full": "Player's Chest",
+      "desc": null
+    },
+    {
+      "sig": "CONT",
+      "formId": "05473C16",
+      "editorId": "nwsFFOutBox",
+      "full": "Follower Outfit",
+      "desc": null
+    },
+    {
+      "sig": "CONT",
+      "formId": "0500F7C1",
+      "editorId": "nwsFFOutBox1",
+      "full": "Adventuring Gear",
+      "desc": null
+    },
+    {
+      "sig": "CONT",
+      "formId": "054AF77E",
+      "editorId": "nwsFFSatchel",
+      "full": "Clothing Satchel",
+      "desc": null
+    },
+    {
+      "sig": "CONT",
+      "formId": "054F26A0",
+      "editorId": "nwsFFXSatchel",
+      "full": "Extra Storage",
+      "desc": null
+    },
+    {
+      "sig": "CONT",
+      "formId": "055C4446",
+      "editorId": "nwsFFViewableStorage",
+      "full": "Viewable Storage",
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05005376",
+      "editorId": "nwsFC_Shared",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "050750EF",
+      "editorId": "nwsFC_GuardRecruitTopic",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "050750F1",
+      "editorId": "nwsFC_GuardDismissTopic",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "050750F5",
+      "editorId": "nwsFC_GuardInFavorTopic",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05075104",
+      "editorId": "nwsFC_GuardRec250",
+      "full": "I can offer <Global=nwsExpCostFull> gold.",
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05075105",
+      "editorId": "nwsFC_GuardRec150",
+      "full": "I can offer <Global=nwsExpCostMid> gold.",
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05075106",
+      "editorId": "nwsFC_GuardRec75",
+      "full": "I can offer <Global=nwsExpCostLow> gold.",
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05075117",
+      "editorId": "nwsFC_GuardReject",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0509CB23",
+      "editorId": "nwsFC_JiltedTopic",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "050FAC72",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "050FAC74",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "050FFBBC",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05118803",
+      "editorId": "nwsFC_PayChecker",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05118805",
+      "editorId": "nwsFC_PayAgree",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0511FEE3",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0511FF0B",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0511FF33",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0511FF5B",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0511FF83",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05133CA1",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0526BCAE",
+      "editorId": "nwsFC_SubMenuChoices",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05325904",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05325912",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0532591A",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05325922",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0532592A",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05325940",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "053B79DA",
+      "editorId": "nwsFC_ElopeStoreTopic",
+      "full": "Has the store made any money?",
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "053B79DC",
+      "editorId": "nwsFC_ElopeMealTopic",
+      "full": "Would you mind cooking something for me?",
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0542488F",
+      "editorId": "nwsFollowerXStorageTopic",
+      "full": "I'd like to see your additional follower inventory.",
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "054538FC",
+      "editorId": "nwsFC_Idle",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "054538FE",
+      "editorId": "nwsFollowerPack_IdleBlock",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05453900",
+      "editorId": "nwsFollowerPack_High_IdleBlock",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05453901",
+      "editorId": "nwsFollowerPack_VHigh_IdleBlock",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05453904",
+      "editorId": "nwsFollowerPack_Serana_IdleBlock",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0549BA7A",
+      "editorId": "nwsFC_OutfitCreateSub",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0549BA7D",
+      "editorId": "nwsFC_OutfitCreateBase",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0549BA7E",
+      "editorId": "nwsFC_OutfitCreateTown",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0549BA7F",
+      "editorId": "nwsFC_OutfitCreateHome",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0549BA80",
+      "editorId": "nwsFC_OutfitRemoveBase",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0549BA81",
+      "editorId": "nwsFC_OutfitRemoveTown",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0549BA82",
+      "editorId": "nwsFC_OutfitRemoveHome",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "054B6F1D",
+      "editorId": "nwsFC_OutfitCreateMenuTopic",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "054BE605",
+      "editorId": "nwsFC_LootAsk",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "054C35AC",
+      "editorId": "nwsFC_LootDestAsk",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "054C35B1",
+      "editorId": "nwsFC_LootDestChoice0",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "054C35B2",
+      "editorId": "nwsFC_LootDestChoice1",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "054C35B3",
+      "editorId": "nwsFC_LootDestChoice1alt",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "054C35B4",
+      "editorId": "nwsFC_LootDestChoice2",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "054C35B9",
+      "editorId": "nwsFC_LootDestChoiceForgetIt",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "054C8509",
+      "editorId": "nwsFC_RoleAsk",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05523EA8",
+      "editorId": "nwsFC_Sparring0Topic",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05526656",
+      "editorId": "nwsFC_Sparring1Topic",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05526658",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0552665F",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "0552667A",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05526682",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05528E25",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "05528E3C",
+      "editorId": null,
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "055507EF",
+      "editorId": "nwsFC_Collide",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "055507F1",
+      "editorId": "nwsFCVar_Collide",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "DIAL",
+      "formId": "055CE64A",
+      "editorId": "nwsFCVar_Hit",
+      "full": null,
+      "desc": null
+    },
+    {
+      "sig": "PERK",
+      "formId": "054F9D6D",
+      "editorId": "nwsFFPerk_MagMod",
+      "full": "Modify Magnitude Perk",
+      "desc": ""
+    },
+    {
+      "sig": "PERK",
+      "formId": "05573425",
+      "editorId": "nwsFFPerkLinkMAG",
+      "full": "Link Damage Mult to Magnitude",
+      "desc": ""
+    },
+    {
+      "sig": "PERK",
+      "formId": "052ECA12",
+      "editorId": "nwsNoTeamDamagePerk",
+      "full": null,
+      "desc": ""
+    },
+    {
+      "sig": "PERK",
+      "formId": "054F9D6C",
+      "editorId": "nwsFFPerk_FriendlyFire",
+      "full": "Friendly Fire Perk (NFF)",
+      "desc": ""
+    },
+    {
+      "sig": "MESG",
+      "formId": "05025CA4",
+      "editorId": "nwsCmdAll_MSG",
+      "full": null,
+      "desc": "Command All Followers",
+      "itxt": [
+        "Wait/Follow",
+        "Behind Me",
+        "Sandbox Toggle",
+        "Distance",
+        "Summon",
+        "Dismiss",
+        "[Exit]"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "05025CA7",
+      "editorId": "nwsCmdOne_MSG",
+      "full": null,
+      "desc": "Command <Alias=followerSpeaker>",
+      "itxt": [
+        "Wait/Follow",
+        "Trade",
+        "Set Gear",
+        "Sell Items",
+        "Teach",
+        "Dismiss",
+        "[All]",
+        "[Exit]"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "05025CA9",
+      "editorId": "nwsCmdRange_MSG",
+      "full": null,
+      "desc": "Choose Range:",
+      "itxt": [
+        "Close",
+        "Medium",
+        "Far",
+        "[Back]"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "05025CAA",
+      "editorId": "nwsCmdDist_MSG",
+      "full": null,
+      "desc": "Choose Distance:",
+      "itxt": [
+        "Following",
+        "Combat",
+        "(Main)",
+        "[Exit]"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "05025CAC",
+      "editorId": "nwsCmdWait_MSG",
+      "full": null,
+      "desc": "Wait or Follow",
+      "itxt": [
+        "Wait",
+        "Follow",
+        "Behind Me",
+        "Behind Me (All)",
+        "(Main)"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "050F3591",
+      "editorId": "nwsCmdSpell_MSG",
+      "full": null,
+      "desc": "Spell in Hand:",
+      "itxt": [
+        "Left Hand",
+        "Right Hand",
+        "[Main]"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "0511FEDC",
+      "editorId": "nwsPhatLoot_MSG",
+      "full": null,
+      "desc": "<Global=nwsGoldLooted> Gold... Nice Haul!\r\n\r\nWould you like to share this loot with your followers?",
+      "itxt": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "05156758",
+      "editorId": "nwsImport_MSG",
+      "full": null,
+      "desc": "Import <Alias=followerSpeaker> into the Framework?",
+      "itxt": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "05156759",
+      "editorId": "nwsExport_MSG",
+      "full": null,
+      "desc": "Export <Alias=followerSpeaker> from the Framework?",
+      "itxt": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "051F9E01",
+      "editorId": "nwsStoreGear_MSG",
+      "full": null,
+      "desc": "Would you like to Store the Adventuring Gear for <Alias=followerSpeaker>?\r\n\r\n(Stored Gear is updated automatically and will be re-applied if the follower is recruited later)",
+      "itxt": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "052305C0",
+      "editorId": "nwsImportSetCraft_MSG",
+      "full": null,
+      "desc": "Remove Crafting/Interactions for <Alias=followerSpeaker>?\r\n\r\n(Doesn't prevent you from making your own changes)",
+      "itxt": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "052305C1",
+      "editorId": "nwsImportSetGear_MSG",
+      "full": null,
+      "desc": "Remove Adventuring Gear for <Alias=followerSpeaker>?\r\n\r\n(Doesn't prevent you from making your own changes)",
+      "itxt": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "052305C2",
+      "editorId": "nwsImportSetBehavior_MSG",
+      "full": null,
+      "desc": "Remove Behaviorial Settings for <Alias=followerSpeaker>?\r\n\r\n(Doesn't prevent you from making your own changes)",
+      "itxt": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "052BB015",
+      "editorId": "nwsCmdSpellDlg_MSG",
+      "full": null,
+      "desc": "Spell in Hand:",
+      "itxt": [
+        "Left Hand",
+        "Right Hand",
+        "[Cancel]"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "052E7908",
+      "editorId": "nwsSummon_MSG",
+      "full": null,
+      "desc": "<Alias=followerSpeaker> is waiting. Summon them to you?",
+      "itxt": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "05302E78",
+      "editorId": "nwsPurge_MSG",
+      "full": null,
+      "desc": "Please choose the type of Follower to remove:\r\n\r\nStandard - Vanilla voiced, 3DNPC or otherwise normal follower.\r\nExpendable - Recruited npc via NFF's hiring dialogue. (Not Vanilla hirelings).\r\nImported - Follower that was imported into NFF. (Serana, Sofia, etc.)",
+      "itxt": [
+        "Standard",
+        "Expendable Recruit",
+        "Imported",
+        "(Cancel)"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "054B6F1B",
+      "editorId": "nwsStorageOff_MSG",
+      "full": null,
+      "desc": "Temporary storage for <Alias=followerSpeaker> will be disabled and any items will be moved to the clothing satchel which can be used as additional storage.\r\n\r\n(This message will only show once)",
+      "itxt": [
+        "Ok"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "054D72C3",
+      "editorId": "nwsSwitchMenu_MSG",
+      "full": null,
+      "desc": "Outfit:",
+      "itxt": [
+        "$FF_Outfits_0",
+        "$FF_Outfits_1",
+        "$FF_Outfits_2",
+        "$FF_Cancel"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "0550B2A0",
+      "editorId": "nwsAutoExport_MSG",
+      "full": null,
+      "desc": "<Alias=followerSpeaker> is no longer flagged as a Player Teammate and may have been dismissed.\r\n\r\nDo you want to automatically Export them from NFF when this happens?",
+      "itxt": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "0550B2A2",
+      "editorId": "nwsAutoImport_MSG",
+      "full": null,
+      "desc": "<Alias=checkActor> is currently a Player Teammate.\r\n\r\nDo you want to automatically Import them into NFF when this happens?\r\n\r\n(This will only be asked once per unique NPC)",
+      "itxt": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "05208BB3",
+      "editorId": "nwsClearGear_MSG",
+      "full": null,
+      "desc": "<Alias=followerSpeaker>'s Adventuring Gear is empty. Do you wish to stop managing gear for this follower?\r\n\r\n(Choosing \"No\" will set Gear to be Naked, giving you the default equipping style without the outfit in the way)",
+      "itxt": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "052305BF",
+      "editorId": "nwsImportSet_MSG",
+      "full": null,
+      "desc": "Apply Recommended Tweak Settings for <Alias=followerSpeaker>?\r\n\r\n(Doesn't prevent you from making your own changes)",
+      "itxt": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "sig": "MESG",
+      "formId": "050079A8",
+      "editorId": "nwsTut_countMSG",
+      "full": "Real Time Follower Count",
+      "desc": "By default, the Follower Framework checks the current follower count periodically (in real time). This allows maximum compatibility with both vanilla systems and follower mods, which might set the follower count to 1 upon recruiting any follower.\r\n\r\nIf turned off, you can still have the Framework check and adjust the follower count by telling a potential follower that you have room in your party via a dialogue option."
+    }
+  ]
+}

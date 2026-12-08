@@ -1,0 +1,1618 @@
+[
+  {
+    "formId": "050F84CA",
+    "sig": "MGEF",
+    "editorId": "nwsSharpenWeapons",
+    "field": "Name",
+    "en": "Sharpen Weapons",
+    "es": "Afilado de armas"
+  },
+  {
+    "formId": "05129E1D",
+    "sig": "MGEF",
+    "editorId": "nwsFortifyMarksmanFX",
+    "field": "Name",
+    "en": "Fortify Marksman",
+    "es": "Fortalecer arquería"
+  },
+  {
+    "formId": "0500A4FE",
+    "sig": "MGEF",
+    "editorId": "nwsRestoreHealthFFActor",
+    "field": "Name",
+    "en": "Restore Health Alt",
+    "es": "Restaurar salud (versión alternativa)"
+  },
+  {
+    "formId": "0500A501",
+    "sig": "MGEF",
+    "editorId": "nwsPerkRestoreStaminaFFActor",
+    "field": "Name",
+    "en": "Restore Stamina Alt",
+    "es": "Restaurar aguante (versión alternativa)"
+  },
+  {
+    "formId": "05016EAB",
+    "sig": "MGEF",
+    "editorId": "nwsHealSelfFX",
+    "field": "Name",
+    "en": "Restore Health",
+    "es": "Restaurar salud"
+  },
+  {
+    "formId": "05025CA5",
+    "sig": "MGEF",
+    "editorId": "nwsCommandAllFX",
+    "field": "Name",
+    "en": "Command All FX",
+    "es": "Efecto de comandar a todos"
+  },
+  {
+    "formId": "0505C4BF",
+    "sig": "MGEF",
+    "editorId": "nwsCalmAlliesFX",
+    "field": "Name",
+    "en": "Calm Allies FX",
+    "es": "Efecto de calmar aliados"
+  },
+  {
+    "formId": "0505EC62",
+    "sig": "MGEF",
+    "editorId": "nwsTauntEnemiesFX",
+    "field": "Name",
+    "en": "Taunt Enemies FX",
+    "es": "Efecto de provocar a los enemigos"
+  },
+  {
+    "formId": "05061405",
+    "sig": "MGEF",
+    "editorId": "nwsTauntBuffFX",
+    "field": "Name",
+    "en": "Taunt Buff FX",
+    "es": "Efecto de mejora de provocación"
+  },
+  {
+    "formId": "05061406",
+    "sig": "MGEF",
+    "editorId": "nwsTauntCDFX",
+    "field": "Name",
+    "en": "Taunt Cooldown FX",
+    "es": "Efecto de recarga de provocación"
+  },
+  {
+    "formId": "05066342",
+    "sig": "MGEF",
+    "editorId": "nwsRechargeFX",
+    "field": "Name",
+    "en": "Recharge FX",
+    "es": "Efecto de recarga"
+  },
+  {
+    "formId": "0506B280",
+    "sig": "MGEF",
+    "editorId": "nwsTargetAllyFX",
+    "field": "Name",
+    "en": "nwsTargetAllyFX",
+    "es": "nwsTargetAllyFX"
+  },
+  {
+    "formId": "05075113",
+    "sig": "MGEF",
+    "editorId": "nwsGuardCDFX",
+    "field": "Name",
+    "en": "Hire Guard Cooldown FX",
+    "es": "Efecto de recarga de contratación de guardia"
+  },
+  {
+    "formId": "0509CB1E",
+    "sig": "MGEF",
+    "editorId": "nwsJiltedCDFX",
+    "field": "Name",
+    "en": "Jilted Cooldown FX",
+    "es": "Efecto de recarga de despecho"
+  },
+  {
+    "formId": "050BA682",
+    "sig": "MGEF",
+    "editorId": "nwsStaggerAllFX",
+    "field": "Name",
+    "en": "Stagger Effect All",
+    "es": "Efecto de tambaleo (todos)"
+  },
+  {
+    "formId": "050BCE23",
+    "sig": "MGEF",
+    "editorId": "nwsCalmVisualFX",
+    "field": "Name",
+    "en": "Calm Visual FX",
+    "es": "Efecto visual de calma"
+  },
+  {
+    "formId": "053143B2",
+    "sig": "MGEF",
+    "editorId": "nwsSetBehindFX",
+    "field": "Name",
+    "en": "nwsSetBehindFX",
+    "es": "nwsSetBehindFX"
+  },
+  {
+    "formId": "0534FA7C",
+    "sig": "MGEF",
+    "editorId": "nwsDispelFearFX",
+    "field": "Name",
+    "en": "Dispel Influence Effect",
+    "es": "Efecto de disipar influencia"
+  },
+  {
+    "formId": "05129E1F",
+    "sig": "MGEF",
+    "editorId": "nwsFortifyOneHandedFX",
+    "field": "Name",
+    "en": "Fortify One Handed",
+    "es": "Fortalecer una mano"
+  },
+  {
+    "formId": "05129E20",
+    "sig": "MGEF",
+    "editorId": "nwsFortifyTwoHandedFX",
+    "field": "Name",
+    "en": "Fortify Two Handed",
+    "es": "Fortalecer dos manos"
+  },
+  {
+    "formId": "05129E21",
+    "sig": "MGEF",
+    "editorId": "nwsFortifyDestructionFX",
+    "field": "Name",
+    "en": "Fortify Destruction",
+    "es": "Fortalecer destrucción"
+  },
+  {
+    "formId": "05129E22",
+    "sig": "MGEF",
+    "editorId": "nwsFortifyHealthFX",
+    "field": "Name",
+    "en": "Fortify Health",
+    "es": "Fortalecer salud"
+  },
+  {
+    "formId": "05129E23",
+    "sig": "MGEF",
+    "editorId": "nwsFortifyStaminaFX",
+    "field": "Name",
+    "en": "Fortify Stamina",
+    "es": "Fortalecer aguante"
+  },
+  {
+    "formId": "051A0C27",
+    "sig": "MGEF",
+    "editorId": "nwsSneakEnhFX",
+    "field": "Name",
+    "en": "Sneak Enhancement FX",
+    "es": "Efecto de mejora de sigilo"
+  },
+  {
+    "formId": "051CD4F0",
+    "sig": "MGEF",
+    "editorId": "nwsTauntBuffFXAlt",
+    "field": "Name",
+    "en": "Taunt Buff FX Alt",
+    "es": "Efecto de mejora de provocación (alt.)"
+  },
+  {
+    "formId": "0527F97A",
+    "sig": "MGEF",
+    "editorId": "nwsStaggerFX",
+    "field": "Name",
+    "en": "Stagger Effect",
+    "es": "Efecto de tambaleo"
+  },
+  {
+    "formId": "052B3947",
+    "sig": "MGEF",
+    "editorId": "nwsDispelLightFX",
+    "field": "Name",
+    "en": "Dispel Light FX",
+    "es": "Efecto de disipar luz"
+  },
+  {
+    "formId": "052C26F2",
+    "sig": "MGEF",
+    "editorId": "nwsLightFFColdFX",
+    "field": "Name",
+    "en": "Candlelight Cold",
+    "es": "Luz de vela fría"
+  },
+  {
+    "formId": "052C26F3",
+    "sig": "MGEF",
+    "editorId": "nwsLightFFWarmFX",
+    "field": "Name",
+    "en": "Candlelight Warm",
+    "es": "Luz de vela cálida"
+  },
+  {
+    "formId": "052C4E94",
+    "sig": "MGEF",
+    "editorId": "nwsLightFFGreyFX",
+    "field": "Name",
+    "en": "Candlelight Grey",
+    "es": "Luz de vela gris"
+  },
+  {
+    "formId": "052C9DCB",
+    "sig": "MGEF",
+    "editorId": "nwsEvalPackFX",
+    "field": "Name",
+    "en": "Eval Package FX",
+    "es": "Efecto de evaluación de paquete"
+  },
+  {
+    "formId": "052CED05",
+    "sig": "MGEF",
+    "editorId": "nwsLightFFCastFX",
+    "field": "Name",
+    "en": "Candlelight Cast FX",
+    "es": "Efecto de lanzamiento de luz de vela"
+  },
+  {
+    "formId": "05499213",
+    "sig": "MGEF",
+    "editorId": "nwsTrackLocationFX",
+    "field": "Name",
+    "en": "Track Location FX",
+    "es": "Efecto de rastreo de ubicación"
+  },
+  {
+    "formId": "05591A40",
+    "sig": "MGEF",
+    "editorId": "nwsPlayerCbtTrackFX",
+    "field": "Name",
+    "en": "Player Combat Tracker",
+    "es": "Rastreador de combate del jugador"
+  },
+  {
+    "formId": "0536AE16",
+    "sig": "MGEF",
+    "editorId": "nwsRetreatAlliesFX",
+    "field": "Name",
+    "en": "Allies Retreat",
+    "es": "Retirada de aliados"
+  },
+  {
+    "formId": "0536AE1A",
+    "sig": "MGEF",
+    "editorId": "nwsAttackEnemyFX",
+    "field": "Name",
+    "en": "Allies Attack",
+    "es": "Ataque de aliados"
+  },
+  {
+    "formId": "0536AE1C",
+    "sig": "MGEF",
+    "editorId": "nwsRetreatConFX",
+    "field": "Name",
+    "en": "Allies Retreat Con",
+    "es": "Retirada de aliados (concentración)"
+  },
+  {
+    "formId": "0536AE1E",
+    "sig": "MGEF",
+    "editorId": "nwsAttackConFX",
+    "field": "Name",
+    "en": "Allies Attack Con",
+    "es": "Ataque de aliados (concentración)"
+  },
+  {
+    "formId": "0536AE20",
+    "sig": "MGEF",
+    "editorId": "nwsFindTargetProjectileFX",
+    "field": "Name",
+    "en": "Followers Find Proj",
+    "es": "Proyectil de búsqueda de seguidores"
+  },
+  {
+    "formId": "0536AE22",
+    "sig": "MGEF",
+    "editorId": "nwsFindTargetFX",
+    "field": "Name",
+    "en": "Find Target FX",
+    "es": "Efecto de búsqueda de objetivo"
+  },
+  {
+    "formId": "053724F0",
+    "sig": "MGEF",
+    "editorId": "nwsRetreatCancelFX",
+    "field": "Name",
+    "en": "Allies Retreat Cancel",
+    "es": "Cancelar retirada de aliados"
+  },
+  {
+    "formId": "0537EAF1",
+    "sig": "MGEF",
+    "editorId": "nwsStealthMuffleFX",
+    "field": "Name",
+    "en": "Muffle FX",
+    "es": "Efecto de amortiguación de sonido"
+  },
+  {
+    "formId": "0537EAF2",
+    "sig": "MGEF",
+    "editorId": "nwsStealthAggDownFX",
+    "field": "Name",
+    "en": "Calm",
+    "es": "Calma"
+  },
+  {
+    "formId": "0539002E",
+    "sig": "MGEF",
+    "editorId": "nwsWerewolfChangeFXEffect",
+    "field": "Name",
+    "en": "Beast Form",
+    "es": "Forma de bestia"
+  },
+  {
+    "formId": "053D5517",
+    "sig": "MGEF",
+    "editorId": "nwsAttackAggFX",
+    "field": "Name",
+    "en": "Combat Sense Aggression",
+    "es": "Agresividad del sentido de combate"
+  },
+  {
+    "formId": "053DF37D",
+    "sig": "MGEF",
+    "editorId": "nwsTauntNoFlightFX",
+    "field": "Name",
+    "en": "Taunt Prevent Flying FX",
+    "es": "Efecto de provocación sin huida"
+  },
+  {
+    "formId": "05494213",
+    "sig": "MGEF",
+    "editorId": "nwsPlayerTrackerFX",
+    "field": "Name",
+    "en": "Player Tracker FX",
+    "es": "Efecto de rastreo del jugador"
+  },
+  {
+    "formId": "0557D627",
+    "sig": "SPEL",
+    "editorId": "nwsStaggerAll",
+    "field": "Name",
+    "en": "Stagger Allies",
+    "es": "Tambalear aliados"
+  },
+  {
+    "formId": "05591A41",
+    "sig": "SPEL",
+    "editorId": "nwsPlayerCbtTrackSPL",
+    "field": "Name",
+    "en": "Player Combat Track Spell",
+    "es": "Hechizo de rastreo de combate del jugador"
+  },
+  {
+    "formId": "0500A4FD",
+    "sig": "SPEL",
+    "editorId": "nwsHealOther",
+    "field": "Name",
+    "en": "Heal Other Alt",
+    "es": "Curar a otro (versión alternativa)"
+  },
+  {
+    "formId": "05016EAA",
+    "sig": "SPEL",
+    "editorId": "nwsHealSelf",
+    "field": "Name",
+    "en": "Heal Self (Role)",
+    "es": "Curarse a uno mismo (rol)"
+  },
+  {
+    "formId": "05025CA6",
+    "sig": "SPEL",
+    "editorId": "nwsCommandAllSpell",
+    "field": "Name",
+    "en": "Command Followers",
+    "es": "Comandar seguidores"
+  },
+  {
+    "formId": "0505C4BE",
+    "sig": "SPEL",
+    "editorId": "nwsCalmAllies",
+    "field": "Name",
+    "en": "Calm Followers",
+    "es": "Calmar seguidores"
+  },
+  {
+    "formId": "0505EC63",
+    "sig": "SPEL",
+    "editorId": "nwsTauntEnemies",
+    "field": "Name",
+    "en": "Taunt Enemies",
+    "es": "Provocar a los enemigos"
+  },
+  {
+    "formId": "05061407",
+    "sig": "SPEL",
+    "editorId": "nwsTauntCD",
+    "field": "Name",
+    "en": "Taunt Cooldown",
+    "es": "Recarga de provocación"
+  },
+  {
+    "formId": "05061408",
+    "sig": "SPEL",
+    "editorId": "nwsTauntBuff",
+    "field": "Name",
+    "en": "Taunt Buff",
+    "es": "Mejora de provocación"
+  },
+  {
+    "formId": "05066344",
+    "sig": "SPEL",
+    "editorId": "nwsRechargeSpell",
+    "field": "Name",
+    "en": "Recharge Spell",
+    "es": "Hechizo de recarga"
+  },
+  {
+    "formId": "0506B281",
+    "sig": "SPEL",
+    "editorId": "nwsTargetAllySpell",
+    "field": "Name",
+    "en": "Target Command Ally",
+    "es": "Comandar aliado objetivo"
+  },
+  {
+    "formId": "05075112",
+    "sig": "SPEL",
+    "editorId": "nwsGuardCD",
+    "field": "Name",
+    "en": "Hire Cooldown",
+    "es": "Recarga de contratación"
+  },
+  {
+    "formId": "0509CB20",
+    "sig": "SPEL",
+    "editorId": "nwsJiltedCD",
+    "field": "Name",
+    "en": "JiltedCD",
+    "es": "Recarga de despecho"
+  },
+  {
+    "formId": "0509CB2C",
+    "sig": "SPEL",
+    "editorId": "nwsRestore1",
+    "field": "Name",
+    "en": "Restore Health",
+    "es": "Restaurar salud"
+  },
+  {
+    "formId": "0509CB2D",
+    "sig": "SPEL",
+    "editorId": "nwsRestore2",
+    "field": "Name",
+    "en": "Restore Health 2",
+    "es": "Restaurar salud 2"
+  },
+  {
+    "formId": "0509CB2F",
+    "sig": "SPEL",
+    "editorId": "nwsRestore3",
+    "field": "Name",
+    "en": "Restore Health 3",
+    "es": "Restaurar salud 3"
+  },
+  {
+    "formId": "0509CB31",
+    "sig": "SPEL",
+    "editorId": "nwsRestore4",
+    "field": "Name",
+    "en": "Restore Health 4",
+    "es": "Restaurar salud 4"
+  },
+  {
+    "formId": "0509CB33",
+    "sig": "SPEL",
+    "editorId": "nwsRestore5",
+    "field": "Name",
+    "en": "Restore Health 5",
+    "es": "Restaurar salud 5"
+  },
+  {
+    "formId": "0509CB35",
+    "sig": "SPEL",
+    "editorId": "nwsRestore6",
+    "field": "Name",
+    "en": "Restore Health 6",
+    "es": "Restaurar salud 6"
+  },
+  {
+    "formId": "050F84CC",
+    "sig": "SPEL",
+    "editorId": "nwsSharpenSpell",
+    "field": "Name",
+    "en": "Sharpened Weapons",
+    "es": "Armas afiladas"
+  },
+  {
+    "formId": "0511FEDE",
+    "sig": "SPEL",
+    "editorId": "nwsRaiseMorale",
+    "field": "Name",
+    "en": "Raise Morale",
+    "es": "Elevar la moral"
+  },
+  {
+    "formId": "05129E24",
+    "sig": "SPEL",
+    "editorId": "nwsRegardInspired",
+    "field": "Name",
+    "en": "Inspired Presence",
+    "es": "Presencia inspiradora"
+  },
+  {
+    "formId": "051A0C26",
+    "sig": "SPEL",
+    "editorId": "nwsSneakSpell",
+    "field": "Name",
+    "en": "Sneak Enhancement",
+    "es": "Mejora de sigilo"
+  },
+  {
+    "formId": "0527F97B",
+    "sig": "SPEL",
+    "editorId": "nwsStaggerAlly",
+    "field": "Name",
+    "en": "Stagger Ally",
+    "es": "Tambalear aliado"
+  },
+  {
+    "formId": "052B3946",
+    "sig": "SPEL",
+    "editorId": "nwsDispelLight",
+    "field": "Name",
+    "en": "Dispel Light",
+    "es": "Disipar luz"
+  },
+  {
+    "formId": "052C26F6",
+    "sig": "SPEL",
+    "editorId": "nwsCandlelightSpell",
+    "field": "Name",
+    "en": "Nether's Candlelight",
+    "es": "Luz de vela de Nether"
+  },
+  {
+    "formId": "052CED00",
+    "sig": "SPEL",
+    "editorId": "nwsLightColdSpell",
+    "field": "Name",
+    "en": "Light Cold Spell",
+    "es": "Hechizo de luz fría"
+  },
+  {
+    "formId": "052CED01",
+    "sig": "SPEL",
+    "editorId": "nwsLightWarmSpell",
+    "field": "Name",
+    "en": "Light Cold Spell",
+    "es": "Hechizo de luz cálida"
+  },
+  {
+    "formId": "052CED03",
+    "sig": "SPEL",
+    "editorId": "nwsLightGreySpell",
+    "field": "Name",
+    "en": "Light Grey Spell",
+    "es": "Hechizo de luz gris"
+  },
+  {
+    "formId": "053143B3",
+    "sig": "SPEL",
+    "editorId": "nwsSetBehindSpell",
+    "field": "Name",
+    "en": "Set Allies Behind",
+    "es": "Colocar aliados detrás"
+  },
+  {
+    "formId": "0534FA7D",
+    "sig": "SPEL",
+    "editorId": "nwsDispelFear",
+    "field": "Name",
+    "en": "Dispel Fear",
+    "es": "Disipar miedo"
+  },
+  {
+    "formId": "0536AE17",
+    "sig": "SPEL",
+    "editorId": "nwsRetreatAllies",
+    "field": "Name",
+    "en": "Followers Retreat",
+    "es": "Retirada de seguidores"
+  },
+  {
+    "formId": "0536AE1B",
+    "sig": "SPEL",
+    "editorId": "nwsFindTargetSpell",
+    "field": "Name",
+    "en": "Followers Attack Target",
+    "es": "Seguidores: atacar objetivo"
+  },
+  {
+    "formId": "0536AE1F",
+    "sig": "SPEL",
+    "editorId": "nwsAttackTargetSpell",
+    "field": "Name",
+    "en": "Followers Attack Found",
+    "es": "Seguidores: atacar al encontrado"
+  },
+  {
+    "formId": "0536AE23",
+    "sig": "SPEL",
+    "editorId": "nwsFindTargetProjSpell",
+    "field": "Name",
+    "en": "Find Enemy Target Proj",
+    "es": "Proyectil de búsqueda de enemigo"
+  },
+  {
+    "formId": "05374C8A",
+    "sig": "SPEL",
+    "editorId": "nwsRetreatCancel",
+    "field": "Name",
+    "en": "Followers Cancel Retreat",
+    "es": "Seguidores: cancelar retirada"
+  },
+  {
+    "formId": "0537EAF3",
+    "sig": "SPEL",
+    "editorId": "nwsImpStealthSpell",
+    "field": "Name",
+    "en": "Improved Stealth Effect",
+    "es": "Efecto de sigilo mejorado"
+  },
+  {
+    "formId": "0539002D",
+    "sig": "SPEL",
+    "editorId": "nwsWerewolfChangeFX",
+    "field": "Name",
+    "en": "Beast Form",
+    "es": "Forma de bestia"
+  },
+  {
+    "formId": "053D5518",
+    "sig": "SPEL",
+    "editorId": "nwsCombatSenseAgg",
+    "field": "Name",
+    "en": "Combat Sense Aggression",
+    "es": "Agresividad del sentido de combate"
+  },
+  {
+    "formId": "05494212",
+    "sig": "SPEL",
+    "editorId": "nwsPlayerTrackerSpell",
+    "field": "Name",
+    "en": "Player Tracker Spell",
+    "es": "Hechizo de rastreo del jugador"
+  },
+  {
+    "formId": "05499214",
+    "sig": "SPEL",
+    "editorId": "nwsTrackLocationSPL",
+    "field": "Name",
+    "en": "Track Location Spell",
+    "es": "Hechizo de rastreo de ubicación"
+  },
+  {
+    "formId": "05212A1C",
+    "sig": "ARMO",
+    "editorId": "nwsSeranaHoodCraftable",
+    "field": "Name",
+    "en": "Serana Hood (Crafted)",
+    "es": "Capucha de Serana (fabricada)"
+  },
+  {
+    "formId": "0521C88C",
+    "sig": "ARMO",
+    "editorId": "nwsFF_specialArmor",
+    "field": "Name",
+    "en": "Naked",
+    "es": "Desnudo"
+  },
+  {
+    "formId": "05331F49",
+    "sig": "ARMO",
+    "editorId": "nwsFF_nakedHelmet",
+    "field": "Name",
+    "en": "Hidden Helmet",
+    "es": "Yelmo oculto"
+  },
+  {
+    "formId": "05331F49",
+    "sig": "ARMO",
+    "editorId": "nwsFF_nakedHelmet",
+    "field": "Description",
+    "en": "Naked helmet that can be crafted to help hide outfit helmet if you have issues.",
+    "es": "Casco «desnudo» que se puede fabricar para ayudar a ocultar el casco del conjunto si tienes problemas."
+  },
+  {
+    "formId": "054C0E11",
+    "sig": "ARMO",
+    "editorId": "nwsFF_hoodieBlocker",
+    "field": "Name",
+    "en": "Naked",
+    "es": "Desnudo"
+  },
+  {
+    "formId": "05208BB4",
+    "sig": "ARMO",
+    "editorId": "nwsFF_silverRing",
+    "field": "Name",
+    "en": "Silver Ring",
+    "es": "Anillo de plata"
+  },
+  {
+    "formId": "05363747",
+    "sig": "BOOK",
+    "editorId": "nwsSpellTomeCandlelight",
+    "field": "Name",
+    "en": "Spell Tome: Nether's Candlelight",
+    "es": "Tomo de hechizo: Luz de vela de Nether"
+  },
+  {
+    "formId": "05363747",
+    "sig": "BOOK",
+    "editorId": "nwsSpellTomeCandlelight",
+    "field": "BookText",
+    "en": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\r\nCandlelight\r\n\r\n<font size='40'>Once cast, a wizard's light will follow you, illuminating the nearby area. You can set the light style in the MCM.",
+    "es": "<font face'$HandwrittenFont'><font size='40'><p align='center'>\nLuz de vela\n\n<font size='40'>Una vez lanzada, la luz de un mago te seguirá e iluminará la zona cercana. Puedes ajustar el estilo de la luz en el MCM."
+  },
+  {
+    "formId": "0539EDDA",
+    "sig": "CONT",
+    "editorId": "nwsFFEquipBox",
+    "field": "Name",
+    "en": "Temporary Equipment Box",
+    "es": "Caja de equipo temporal"
+  },
+  {
+    "formId": "053E91E6",
+    "sig": "CONT",
+    "editorId": "nwsFFPlayerChest",
+    "field": "Name",
+    "en": "Player's Chest",
+    "es": "Cofre del jugador"
+  },
+  {
+    "formId": "05473C16",
+    "sig": "CONT",
+    "editorId": "nwsFFOutBox",
+    "field": "Name",
+    "en": "Follower Outfit",
+    "es": "Conjunto del seguidor"
+  },
+  {
+    "formId": "0500F7C1",
+    "sig": "CONT",
+    "editorId": "nwsFFOutBox1",
+    "field": "Name",
+    "en": "Adventuring Gear",
+    "es": "Equipo de aventura"
+  },
+  {
+    "formId": "054AF77E",
+    "sig": "CONT",
+    "editorId": "nwsFFSatchel",
+    "field": "Name",
+    "en": "Clothing Satchel",
+    "es": "Bolsa de ropa"
+  },
+  {
+    "formId": "054F26A0",
+    "sig": "CONT",
+    "editorId": "nwsFFXSatchel",
+    "field": "Name",
+    "en": "Extra Storage",
+    "es": "Almacenamiento extra"
+  },
+  {
+    "formId": "055C4446",
+    "sig": "CONT",
+    "editorId": "nwsFFViewableStorage",
+    "field": "Name",
+    "en": "Viewable Storage",
+    "es": "Almacenamiento visible"
+  },
+  {
+    "formId": "05075104",
+    "sig": "DIAL",
+    "editorId": "nwsFC_GuardRec250",
+    "field": "Name",
+    "en": "I can offer <Global=nwsExpCostFull> gold.",
+    "es": "Puedo ofrecer oro <Global=nwsExpCostFull>."
+  },
+  {
+    "formId": "05075105",
+    "sig": "DIAL",
+    "editorId": "nwsFC_GuardRec150",
+    "field": "Name",
+    "en": "I can offer <Global=nwsExpCostMid> gold.",
+    "es": "Puedo ofrecer oro <Global=nwsExpCostMid>."
+  },
+  {
+    "formId": "05075106",
+    "sig": "DIAL",
+    "editorId": "nwsFC_GuardRec75",
+    "field": "Name",
+    "en": "I can offer <Global=nwsExpCostLow> gold.",
+    "es": "Puedo ofrecer oro <Global=nwsExpCostLow>."
+  },
+  {
+    "formId": "053B79DA",
+    "sig": "DIAL",
+    "editorId": "nwsFC_ElopeStoreTopic",
+    "field": "Name",
+    "en": "Has the store made any money?",
+    "es": "¿Ha ganado algo de dinero la tienda?"
+  },
+  {
+    "formId": "053B79DC",
+    "sig": "DIAL",
+    "editorId": "nwsFC_ElopeMealTopic",
+    "field": "Name",
+    "en": "Would you mind cooking something for me?",
+    "es": "¿Te importaría prepararme algo de comer?"
+  },
+  {
+    "formId": "0542488F",
+    "sig": "DIAL",
+    "editorId": "nwsFollowerXStorageTopic",
+    "field": "Name",
+    "en": "I'd like to see your additional follower inventory.",
+    "es": "Me gustaría ver tu inventario adicional de seguidores."
+  },
+  {
+    "formId": "054F9D6D",
+    "sig": "PERK",
+    "editorId": "nwsFFPerk_MagMod",
+    "field": "Name",
+    "en": "Modify Magnitude Perk",
+    "es": "Modificar la ventaja «Magnitude»"
+  },
+  {
+    "formId": "05573425",
+    "sig": "PERK",
+    "editorId": "nwsFFPerkLinkMAG",
+    "field": "Name",
+    "en": "Link Damage Mult to Magnitude",
+    "es": "Vincular «Damage Mult» a «Magnitude»"
+  },
+  {
+    "formId": "054F9D6C",
+    "sig": "PERK",
+    "editorId": "nwsFFPerk_FriendlyFire",
+    "field": "Name",
+    "en": "Friendly Fire Perk (NFF)",
+    "es": "Ventaja «Fuego amigo» (NFF)"
+  },
+  {
+    "formId": "05025CA4",
+    "sig": "MESG",
+    "editorId": "nwsCmdAll_MSG",
+    "field": "Description",
+    "en": "Command All Followers",
+    "es": "Comandar a todos los seguidores"
+  },
+  {
+    "formId": "05025CA4",
+    "sig": "MESG",
+    "editorId": "nwsCmdAll_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Wait/Follow",
+    "es": "Esperar/Seguir"
+  },
+  {
+    "formId": "05025CA4",
+    "sig": "MESG",
+    "editorId": "nwsCmdAll_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "Behind Me",
+    "es": "Detrás de mí"
+  },
+  {
+    "formId": "05025CA4",
+    "sig": "MESG",
+    "editorId": "nwsCmdAll_MSG",
+    "field": "MenuButtons[2].Text",
+    "en": "Sandbox Toggle",
+    "es": "Alternar deambular"
+  },
+  {
+    "formId": "05025CA4",
+    "sig": "MESG",
+    "editorId": "nwsCmdAll_MSG",
+    "field": "MenuButtons[3].Text",
+    "en": "Distance",
+    "es": "Distancia"
+  },
+  {
+    "formId": "05025CA4",
+    "sig": "MESG",
+    "editorId": "nwsCmdAll_MSG",
+    "field": "MenuButtons[4].Text",
+    "en": "Summon",
+    "es": "Invocar"
+  },
+  {
+    "formId": "05025CA4",
+    "sig": "MESG",
+    "editorId": "nwsCmdAll_MSG",
+    "field": "MenuButtons[5].Text",
+    "en": "Dismiss",
+    "es": "Despedir"
+  },
+  {
+    "formId": "05025CA4",
+    "sig": "MESG",
+    "editorId": "nwsCmdAll_MSG",
+    "field": "MenuButtons[6].Text",
+    "en": "[Exit]",
+    "es": "[Salir]"
+  },
+  {
+    "formId": "05025CA7",
+    "sig": "MESG",
+    "editorId": "nwsCmdOne_MSG",
+    "field": "Description",
+    "en": "Command <Alias=followerSpeaker>",
+    "es": "Comandar a <Alias=followerSpeaker>"
+  },
+  {
+    "formId": "05025CA7",
+    "sig": "MESG",
+    "editorId": "nwsCmdOne_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Wait/Follow",
+    "es": "Esperar/Seguir"
+  },
+  {
+    "formId": "05025CA7",
+    "sig": "MESG",
+    "editorId": "nwsCmdOne_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "Trade",
+    "es": "Comerciar"
+  },
+  {
+    "formId": "05025CA7",
+    "sig": "MESG",
+    "editorId": "nwsCmdOne_MSG",
+    "field": "MenuButtons[2].Text",
+    "en": "Set Gear",
+    "es": "Configurar equipo"
+  },
+  {
+    "formId": "05025CA7",
+    "sig": "MESG",
+    "editorId": "nwsCmdOne_MSG",
+    "field": "MenuButtons[3].Text",
+    "en": "Sell Items",
+    "es": "Vender objetos"
+  },
+  {
+    "formId": "05025CA7",
+    "sig": "MESG",
+    "editorId": "nwsCmdOne_MSG",
+    "field": "MenuButtons[4].Text",
+    "en": "Teach",
+    "es": "Enseñar"
+  },
+  {
+    "formId": "05025CA7",
+    "sig": "MESG",
+    "editorId": "nwsCmdOne_MSG",
+    "field": "MenuButtons[5].Text",
+    "en": "Dismiss",
+    "es": "Despedir"
+  },
+  {
+    "formId": "05025CA7",
+    "sig": "MESG",
+    "editorId": "nwsCmdOne_MSG",
+    "field": "MenuButtons[6].Text",
+    "en": "[All]",
+    "es": "[Todos]"
+  },
+  {
+    "formId": "05025CA7",
+    "sig": "MESG",
+    "editorId": "nwsCmdOne_MSG",
+    "field": "MenuButtons[7].Text",
+    "en": "[Exit]",
+    "es": "[Salir]"
+  },
+  {
+    "formId": "05025CA9",
+    "sig": "MESG",
+    "editorId": "nwsCmdRange_MSG",
+    "field": "Description",
+    "en": "Choose Range:",
+    "es": "Elegir alcance:"
+  },
+  {
+    "formId": "05025CA9",
+    "sig": "MESG",
+    "editorId": "nwsCmdRange_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Close",
+    "es": "Cerca"
+  },
+  {
+    "formId": "05025CA9",
+    "sig": "MESG",
+    "editorId": "nwsCmdRange_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "Medium",
+    "es": "Medio"
+  },
+  {
+    "formId": "05025CA9",
+    "sig": "MESG",
+    "editorId": "nwsCmdRange_MSG",
+    "field": "MenuButtons[2].Text",
+    "en": "Far",
+    "es": "Lejos"
+  },
+  {
+    "formId": "05025CA9",
+    "sig": "MESG",
+    "editorId": "nwsCmdRange_MSG",
+    "field": "MenuButtons[3].Text",
+    "en": "[Back]",
+    "es": "[Volver]"
+  },
+  {
+    "formId": "05025CAA",
+    "sig": "MESG",
+    "editorId": "nwsCmdDist_MSG",
+    "field": "Description",
+    "en": "Choose Distance:",
+    "es": "Elegir distancia:"
+  },
+  {
+    "formId": "05025CAA",
+    "sig": "MESG",
+    "editorId": "nwsCmdDist_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Following",
+    "es": "Siguiendo"
+  },
+  {
+    "formId": "05025CAA",
+    "sig": "MESG",
+    "editorId": "nwsCmdDist_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "Combat",
+    "es": "Combate"
+  },
+  {
+    "formId": "05025CAA",
+    "sig": "MESG",
+    "editorId": "nwsCmdDist_MSG",
+    "field": "MenuButtons[2].Text",
+    "en": "(Main)",
+    "es": "(Principal)"
+  },
+  {
+    "formId": "05025CAA",
+    "sig": "MESG",
+    "editorId": "nwsCmdDist_MSG",
+    "field": "MenuButtons[3].Text",
+    "en": "[Exit]",
+    "es": "[Salir]"
+  },
+  {
+    "formId": "05025CAC",
+    "sig": "MESG",
+    "editorId": "nwsCmdWait_MSG",
+    "field": "Description",
+    "en": "Wait or Follow",
+    "es": "Esperar o seguir"
+  },
+  {
+    "formId": "05025CAC",
+    "sig": "MESG",
+    "editorId": "nwsCmdWait_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Wait",
+    "es": "Esperar"
+  },
+  {
+    "formId": "05025CAC",
+    "sig": "MESG",
+    "editorId": "nwsCmdWait_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "Follow",
+    "es": "Seguir"
+  },
+  {
+    "formId": "05025CAC",
+    "sig": "MESG",
+    "editorId": "nwsCmdWait_MSG",
+    "field": "MenuButtons[2].Text",
+    "en": "Behind Me",
+    "es": "Detrás de mí"
+  },
+  {
+    "formId": "05025CAC",
+    "sig": "MESG",
+    "editorId": "nwsCmdWait_MSG",
+    "field": "MenuButtons[3].Text",
+    "en": "Behind Me (All)",
+    "es": "Detrás de mí (todos)"
+  },
+  {
+    "formId": "05025CAC",
+    "sig": "MESG",
+    "editorId": "nwsCmdWait_MSG",
+    "field": "MenuButtons[4].Text",
+    "en": "(Main)",
+    "es": "(Principal)"
+  },
+  {
+    "formId": "050F3591",
+    "sig": "MESG",
+    "editorId": "nwsCmdSpell_MSG",
+    "field": "Description",
+    "en": "Spell in Hand:",
+    "es": "Hechizo en la mano:"
+  },
+  {
+    "formId": "050F3591",
+    "sig": "MESG",
+    "editorId": "nwsCmdSpell_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Left Hand",
+    "es": "Mano izquierda"
+  },
+  {
+    "formId": "050F3591",
+    "sig": "MESG",
+    "editorId": "nwsCmdSpell_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "Right Hand",
+    "es": "Mano derecha"
+  },
+  {
+    "formId": "050F3591",
+    "sig": "MESG",
+    "editorId": "nwsCmdSpell_MSG",
+    "field": "MenuButtons[2].Text",
+    "en": "[Main]",
+    "es": "[Principal]"
+  },
+  {
+    "formId": "0511FEDC",
+    "sig": "MESG",
+    "editorId": "nwsPhatLoot_MSG",
+    "field": "Description",
+    "en": "<Global=nwsGoldLooted> Gold... Nice Haul!\r\n\r\nWould you like to share this loot with your followers?",
+    "es": "<Global=nwsGoldLooted> Oro... ¡Menudo botín!\r\n¿Te gustaría compartir este botín con tus seguidores?"
+  },
+  {
+    "formId": "0511FEDC",
+    "sig": "MESG",
+    "editorId": "nwsPhatLoot_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Yes",
+    "es": "Sí"
+  },
+  {
+    "formId": "0511FEDC",
+    "sig": "MESG",
+    "editorId": "nwsPhatLoot_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "No",
+    "es": "No"
+  },
+  {
+    "formId": "05156758",
+    "sig": "MESG",
+    "editorId": "nwsImport_MSG",
+    "field": "Description",
+    "en": "Import <Alias=followerSpeaker> into the Framework?",
+    "es": "¿Importar <Alias=followerSpeaker> al sistema?"
+  },
+  {
+    "formId": "05156758",
+    "sig": "MESG",
+    "editorId": "nwsImport_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Yes",
+    "es": "Sí"
+  },
+  {
+    "formId": "05156758",
+    "sig": "MESG",
+    "editorId": "nwsImport_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "No",
+    "es": "No"
+  },
+  {
+    "formId": "05156759",
+    "sig": "MESG",
+    "editorId": "nwsExport_MSG",
+    "field": "Description",
+    "en": "Export <Alias=followerSpeaker> from the Framework?",
+    "es": "¿Exportar <Alias=followerSpeaker> desde el sistema?"
+  },
+  {
+    "formId": "05156759",
+    "sig": "MESG",
+    "editorId": "nwsExport_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Yes",
+    "es": "Sí"
+  },
+  {
+    "formId": "05156759",
+    "sig": "MESG",
+    "editorId": "nwsExport_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "No",
+    "es": "No"
+  },
+  {
+    "formId": "051F9E01",
+    "sig": "MESG",
+    "editorId": "nwsStoreGear_MSG",
+    "field": "Description",
+    "en": "Would you like to Store the Adventuring Gear for <Alias=followerSpeaker>?\r\n\r\n(Stored Gear is updated automatically and will be re-applied if the follower is recruited later)",
+    "es": "¿Quieres guardar el equipo de aventura para <Alias=followerSpeaker>?\r\n(El equipo guardado se actualiza automáticamente y se volverá a aplicar si se recluta al seguidor más adelante)"
+  },
+  {
+    "formId": "051F9E01",
+    "sig": "MESG",
+    "editorId": "nwsStoreGear_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Yes",
+    "es": "Sí"
+  },
+  {
+    "formId": "051F9E01",
+    "sig": "MESG",
+    "editorId": "nwsStoreGear_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "No",
+    "es": "No"
+  },
+  {
+    "formId": "052305C0",
+    "sig": "MESG",
+    "editorId": "nwsImportSetCraft_MSG",
+    "field": "Description",
+    "en": "Remove Crafting/Interactions for <Alias=followerSpeaker>?\r\n\r\n(Doesn't prevent you from making your own changes)",
+    "es": "¿Eliminar «Crafting/Interactions» para <Alias=followerSpeaker>?\r\n(Esto no te impide realizar tus propios cambios)"
+  },
+  {
+    "formId": "052305C0",
+    "sig": "MESG",
+    "editorId": "nwsImportSetCraft_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Yes",
+    "es": "Sí"
+  },
+  {
+    "formId": "052305C0",
+    "sig": "MESG",
+    "editorId": "nwsImportSetCraft_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "No",
+    "es": "No"
+  },
+  {
+    "formId": "052305C1",
+    "sig": "MESG",
+    "editorId": "nwsImportSetGear_MSG",
+    "field": "Description",
+    "en": "Remove Adventuring Gear for <Alias=followerSpeaker>?\r\n\r\n(Doesn't prevent you from making your own changes)",
+    "es": "¿Eliminar «Adventuring Gear» para <Alias=followerSpeaker>?\r\n(Esto no te impide realizar tus propios cambios)"
+  },
+  {
+    "formId": "052305C1",
+    "sig": "MESG",
+    "editorId": "nwsImportSetGear_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Yes",
+    "es": "Sí"
+  },
+  {
+    "formId": "052305C1",
+    "sig": "MESG",
+    "editorId": "nwsImportSetGear_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "No",
+    "es": "No"
+  },
+  {
+    "formId": "052305C2",
+    "sig": "MESG",
+    "editorId": "nwsImportSetBehavior_MSG",
+    "field": "Description",
+    "en": "Remove Behaviorial Settings for <Alias=followerSpeaker>?\r\n\r\n(Doesn't prevent you from making your own changes)",
+    "es": "¿Eliminar la configuración de comportamiento para <Alias=followerSpeaker>?\r\n(Esto no te impide realizar tus propios cambios)"
+  },
+  {
+    "formId": "052305C2",
+    "sig": "MESG",
+    "editorId": "nwsImportSetBehavior_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Yes",
+    "es": "Sí"
+  },
+  {
+    "formId": "052305C2",
+    "sig": "MESG",
+    "editorId": "nwsImportSetBehavior_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "No",
+    "es": "No"
+  },
+  {
+    "formId": "052BB015",
+    "sig": "MESG",
+    "editorId": "nwsCmdSpellDlg_MSG",
+    "field": "Description",
+    "en": "Spell in Hand:",
+    "es": "Hechizo en la mano:"
+  },
+  {
+    "formId": "052BB015",
+    "sig": "MESG",
+    "editorId": "nwsCmdSpellDlg_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Left Hand",
+    "es": "Mano izquierda"
+  },
+  {
+    "formId": "052BB015",
+    "sig": "MESG",
+    "editorId": "nwsCmdSpellDlg_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "Right Hand",
+    "es": "Mano derecha"
+  },
+  {
+    "formId": "052BB015",
+    "sig": "MESG",
+    "editorId": "nwsCmdSpellDlg_MSG",
+    "field": "MenuButtons[2].Text",
+    "en": "[Cancel]",
+    "es": "[Cancelar]"
+  },
+  {
+    "formId": "052E7908",
+    "sig": "MESG",
+    "editorId": "nwsSummon_MSG",
+    "field": "Description",
+    "en": "<Alias=followerSpeaker> is waiting. Summon them to you?",
+    "es": "<Alias=followerSpeaker> está esperando. ¿Quieres convocarlos?"
+  },
+  {
+    "formId": "052E7908",
+    "sig": "MESG",
+    "editorId": "nwsSummon_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Yes",
+    "es": "Sí"
+  },
+  {
+    "formId": "052E7908",
+    "sig": "MESG",
+    "editorId": "nwsSummon_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "No",
+    "es": "No"
+  },
+  {
+    "formId": "05302E78",
+    "sig": "MESG",
+    "editorId": "nwsPurge_MSG",
+    "field": "Description",
+    "en": "Please choose the type of Follower to remove:\r\n\r\nStandard - Vanilla voiced, 3DNPC or otherwise normal follower.\r\nExpendable - Recruited npc via NFF's hiring dialogue. (Not Vanilla hirelings).\r\nImported - Follower that was imported into NFF. (Serana, Sofia, etc.)",
+    "es": "Elige el tipo de seguidor que deseas eliminar:\r\nEstándar: con voz predeterminada, 3DNPC o cualquier otro seguidor normal.\r\nPrescindible: PNJ reclutado a través del diálogo de contratación de NFF. (No incluye a los mercenarios predeterminados).\r\nImportado: seguidor que se importó a NFF. (Serana, Sofia, etc.)"
+  },
+  {
+    "formId": "05302E78",
+    "sig": "MESG",
+    "editorId": "nwsPurge_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Standard",
+    "es": "Estándar"
+  },
+  {
+    "formId": "05302E78",
+    "sig": "MESG",
+    "editorId": "nwsPurge_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "Expendable Recruit",
+    "es": "Recluta desechable"
+  },
+  {
+    "formId": "05302E78",
+    "sig": "MESG",
+    "editorId": "nwsPurge_MSG",
+    "field": "MenuButtons[2].Text",
+    "en": "Imported",
+    "es": "Importado"
+  },
+  {
+    "formId": "05302E78",
+    "sig": "MESG",
+    "editorId": "nwsPurge_MSG",
+    "field": "MenuButtons[3].Text",
+    "en": "(Cancel)",
+    "es": "(Cancelar)"
+  },
+  {
+    "formId": "054B6F1B",
+    "sig": "MESG",
+    "editorId": "nwsStorageOff_MSG",
+    "field": "Description",
+    "en": "Temporary storage for <Alias=followerSpeaker> will be disabled and any items will be moved to the clothing satchel which can be used as additional storage.\r\n\r\n(This message will only show once)",
+    "es": "Se desactivará el almacenamiento temporal de <Alias=followerSpeaker> y todos los objetos se trasladarán a la bolsa de ropa, que puede utilizarse como almacenamiento adicional.\r\n(Este mensaje solo se mostrará una vez)"
+  },
+  {
+    "formId": "054B6F1B",
+    "sig": "MESG",
+    "editorId": "nwsStorageOff_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Ok",
+    "es": "Vale"
+  },
+  {
+    "formId": "054D72C3",
+    "sig": "MESG",
+    "editorId": "nwsSwitchMenu_MSG",
+    "field": "Description",
+    "en": "Outfit:",
+    "es": "Conjunto:"
+  },
+  {
+    "formId": "054D72C3",
+    "sig": "MESG",
+    "editorId": "nwsSwitchMenu_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "$FF_Outfits_0",
+    "es": "$FF_Outfits_0"
+  },
+  {
+    "formId": "054D72C3",
+    "sig": "MESG",
+    "editorId": "nwsSwitchMenu_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "$FF_Outfits_1",
+    "es": "$FF_Outfits_1"
+  },
+  {
+    "formId": "054D72C3",
+    "sig": "MESG",
+    "editorId": "nwsSwitchMenu_MSG",
+    "field": "MenuButtons[2].Text",
+    "en": "$FF_Outfits_2",
+    "es": "$FF_Outfits_2"
+  },
+  {
+    "formId": "054D72C3",
+    "sig": "MESG",
+    "editorId": "nwsSwitchMenu_MSG",
+    "field": "MenuButtons[3].Text",
+    "en": "$FF_Cancel",
+    "es": "$FF_Cancel"
+  },
+  {
+    "formId": "0550B2A0",
+    "sig": "MESG",
+    "editorId": "nwsAutoExport_MSG",
+    "field": "Description",
+    "en": "<Alias=followerSpeaker> is no longer flagged as a Player Teammate and may have been dismissed.\r\n\r\nDo you want to automatically Export them from NFF when this happens?",
+    "es": "<Alias=followerSpeaker> ya no aparece marcado como compañero de equipo del jugador y es posible que haya sido expulsado.\r\n¿Quieres exportarlos automáticamente desde NFF cuando esto ocurra?"
+  },
+  {
+    "formId": "0550B2A0",
+    "sig": "MESG",
+    "editorId": "nwsAutoExport_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Yes",
+    "es": "Sí"
+  },
+  {
+    "formId": "0550B2A0",
+    "sig": "MESG",
+    "editorId": "nwsAutoExport_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "No",
+    "es": "No"
+  },
+  {
+    "formId": "0550B2A2",
+    "sig": "MESG",
+    "editorId": "nwsAutoImport_MSG",
+    "field": "Description",
+    "en": "<Alias=checkActor> is currently a Player Teammate.\r\n\r\nDo you want to automatically Import them into NFF when this happens?\r\n\r\n(This will only be asked once per unique NPC)",
+    "es": "<Alias=checkActor> es actualmente un compañero de equipo del jugador.\r\n¿Quieres importarlos automáticamente a NFF cuando esto ocurra?\r\n(Esto solo se preguntará una vez por cada PNJ único)"
+  },
+  {
+    "formId": "0550B2A2",
+    "sig": "MESG",
+    "editorId": "nwsAutoImport_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Yes",
+    "es": "Sí"
+  },
+  {
+    "formId": "0550B2A2",
+    "sig": "MESG",
+    "editorId": "nwsAutoImport_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "No",
+    "es": "No"
+  },
+  {
+    "formId": "05208BB3",
+    "sig": "MESG",
+    "editorId": "nwsClearGear_MSG",
+    "field": "Description",
+    "en": "<Alias=followerSpeaker>'s Adventuring Gear is empty. Do you wish to stop managing gear for this follower?\r\n\r\n(Choosing \"No\" will set Gear to be Naked, giving you the default equipping style without the outfit in the way)",
+    "es": "El equipo de aventura de <Alias=followerSpeaker> está vacío. ¿Deseas dejar de gestionar el equipo de este seguidor?\r\n(Si eliges «No», el equipo se establecerá en «Desnudo», lo que te proporcionará el estilo de equipamiento predeterminado sin que el conjunto te estorbe)"
+  },
+  {
+    "formId": "05208BB3",
+    "sig": "MESG",
+    "editorId": "nwsClearGear_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Yes",
+    "es": "Sí"
+  },
+  {
+    "formId": "05208BB3",
+    "sig": "MESG",
+    "editorId": "nwsClearGear_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "No",
+    "es": "No"
+  },
+  {
+    "formId": "052305BF",
+    "sig": "MESG",
+    "editorId": "nwsImportSet_MSG",
+    "field": "Description",
+    "en": "Apply Recommended Tweak Settings for <Alias=followerSpeaker>?\r\n\r\n(Doesn't prevent you from making your own changes)",
+    "es": "¿Aplicar la configuración de ajustes recomendada para <Alias=followerSpeaker>?\r\n(Esto no te impide realizar tus propios cambios)"
+  },
+  {
+    "formId": "052305BF",
+    "sig": "MESG",
+    "editorId": "nwsImportSet_MSG",
+    "field": "MenuButtons[0].Text",
+    "en": "Yes",
+    "es": "Sí"
+  },
+  {
+    "formId": "052305BF",
+    "sig": "MESG",
+    "editorId": "nwsImportSet_MSG",
+    "field": "MenuButtons[1].Text",
+    "en": "No",
+    "es": "No"
+  },
+  {
+    "formId": "050079A8",
+    "sig": "MESG",
+    "editorId": "nwsTut_countMSG",
+    "field": "Description",
+    "en": "By default, the Follower Framework checks the current follower count periodically (in real time). This allows maximum compatibility with both vanilla systems and follower mods, which might set the follower count to 1 upon recruiting any follower.\r\n\r\nIf turned off, you can still have the Framework check and adjust the follower count by telling a potential follower that you have room in your party via a dialogue option.",
+    "es": "Por defecto, «sistema de seguidores» comprueba periódicamente (en tiempo real) el número actual de seguidores. Esto permite la máxima compatibilidad tanto con los sistemas originales como con los mods de seguidores, que podrían establecer el número de seguidores en 1 al reclutar a cualquier seguidor.\r\nSi se desactiva, el sistema seguirá comprobando y ajustando el número de seguidores al indicar a un posible seguidor que tienes sitio en tu grupo mediante una opción de diálogo."
+  }
+]

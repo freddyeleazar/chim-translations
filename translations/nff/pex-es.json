@@ -1,0 +1,94 @@
+{
+  "nwsFollowerMCMScript.pex": {
+    "Current Game Difficulty": "Dificultad actual del juego",
+    "Player Damage Dealt (Multiplier)": "Daño infligido por el jugador (multiplicador)",
+    "Player Damage Received (Multiplier)": "Daño recibido por el jugador (multiplicador)",
+    "Headwear Stored: None": "Prenda de cabeza guardada: ninguna",
+    "Headwear Stored:\u0020": "Prenda de cabeza guardada:\u0020",
+    "Shield Stored: None": "Escudo guardado: ninguno",
+    "Shield Stored:\u0020": "Escudo guardado:\u0020",
+    "Game Slot": "Ranura de juego",
+    "Number of Spouses": "Número de cónyuges",
+    "Selected Spouse": "Cónyuge seleccionado",
+    "No Spouses": "Sin cónyuges",
+    "New Base": "Nueva base",
+    "Command Followers": "Comandar seguidores",
+    "Calm Followers": "Calmar seguidores",
+    "Call Player Horse": "Llamar al caballo del jugador",
+    "Toggle Sandbox": "Alternar deambular",
+    "Teleport Followers": "Teletransportar seguidores",
+    "Outfit Switch": "Cambiar conjunto",
+    "Clone Outfit": "Clonar conjunto",
+    "Sell Items": "Vender objetos",
+    "Trade Items": "Comerciar objetos",
+    "Followers Behind You": "Seguidores detrás de ti",
+    "History Menu": "Menú de historial",
+    "Favorites Menu": "Menú de favoritos",
+    "Followers Retreat": "Seguidores: retirada",
+    "Followers Attack": "Seguidores: atacar",
+    "Place Player Chest": "Colocar cofre del jugador",
+    "Open Player Chest": "Abrir cofre del jugador",
+    "Auto-Loot in Combat": "Botín automático en combate",
+    "Create Outfit": "Crear conjunto",
+    "Remove Outfit": "Quitar conjunto"
+  },
+  "nwsFollowerMCMExScript.pex": {
+    "Type: Light,\u0020": "Tipo: ligera,\u0020",
+    "Type: Heavy,\u0020": "Tipo: pesada,\u0020",
+    "Armor Slots:\u0020": "Ranuras de armadura:\u0020",
+    "Armor Slot:\u0020": "Ranura de armadura:\u0020",
+    "Do you wish to take ownership of this area? Cannot be reversed.": "¿Quieres tomar posesión de esta zona? No se puede deshacer.",
+    "Do you wish to take ownership of beds? Cannot be reversed.": "¿Quieres tomar posesión de las camas? No se puede deshacer.",
+    "New Base": "Nueva base",
+    "This will set this spot as\u0020": "Esto establecerá este lugar como\u0020",
+    "Setting on Exit": "Configurar al salir",
+    "All followers assigned to\u0020": "Todos los seguidores asignados a\u0020",
+    "This will remove\u0020": "Esto eliminará\u0020",
+    "Former residents moved to\u0020": "Los antiguos residentes se trasladarán a\u0020",
+    "Removing the home location of\u0020": "Eliminando la ubicación de origen de\u0020"
+  },
+  "nwsFollowerUILIBScript.pex": {
+    "Dynamic Damage Mult:\u0020": "Multiplicador de daño dinámico:\u0020",
+    "Favorite Categories": "Categorías favoritas",
+    "Set Outfit": "Establecer conjunto",
+    "Change Outfit": "Cambiar conjunto",
+    "Restore Outfit": "Restaurar conjunto",
+    "Stored Headwear:\u0020": "Prenda de cabeza guardada:\u0020",
+    "Stored Shield:\u0020": "Escudo guardado:\u0020",
+    "Teach (Left):\u0020": "Enseñar (izquierda):\u0020",
+    "Teach (Right):\u0020": "Enseñar (derecha):\u0020",
+    "Set Home Base (": "Establecer base de origen (",
+    "Health:\u0020": "Salud:\u0020",
+    "Followers Attack:\u0020": "Ataque de seguidores:\u0020",
+    "Regard:\u0020": "Consideración:\u0020",
+    "Location:\u0020": "Ubicación:\u0020",
+    "Follower Sent Home": "Seguidor enviado a casa"
+  },
+  "nwsFollowerStorageScript.pex": {
+    "You can move the Player Chest again in\u0020": "Podrás mover el cofre del jugador de nuevo en\u0020",
+    "You can't place the Player Chest here.": "No puedes colocar el cofre del jugador aquí."
+  },
+  "nwsFollowerHomeScript.pex": {
+    "You now own\u0020": "Ahora eres dueño de\u0020"
+  },
+  "nwsFollowerFavScript.pex": {
+    "Favorites\u0020": "Favoritos\u0020",
+    "Category Name": "Nombre de la categoría",
+    "Default Favorites": "Favoritos predeterminados"
+  },
+  "nwsFollower_PlayerAlias.pex": {
+    "Follower Framework Version\u0020": "Versión del sistema de seguidores\u0020",
+    "Follower Framework Updated to Version\u0020": "Sistema de seguidores actualizado a la versión\u0020"
+  },
+  "nwsFollower_AttackEnemyFX.pex": {
+    "Followers are on alert": "Los seguidores están en alerta",
+    "Followers attacking\u0020": "Seguidores atacando\u0020"
+  },
+  "nwsFollower_Sparring.pex": {
+    "Sparring starts in\u0020": "El combate de práctica empieza en\u0020"
+  },
+  "FollowerAliasScript.pex": {
+    "Stored headwear set to\u0020": "Prenda de cabeza guardada:\u0020",
+    "You've given\u0020": "Has dado\u0020"
+  }
+}

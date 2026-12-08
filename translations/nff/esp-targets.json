@@ -1,0 +1,1135 @@
+[
+  {
+    "formId": "050F84CA:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsSharpenWeapons",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05129E1D:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsFortifyMarksmanFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0500A4FE:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsRestoreHealthFFActor",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0500A501:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsPerkRestoreStaminaFFActor",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05016EAB:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsHealSelfFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05025CA5:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsCommandAllFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0505C4BF:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsCalmAlliesFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0505EC62:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsTauntEnemiesFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05061405:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsTauntBuffFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05061406:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsTauntCDFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05066342:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsRechargeFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0506B280:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsTargetAllyFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05075113:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsGuardCDFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0509CB1E:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsJiltedCDFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "050BA682:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsStaggerAllFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "050BCE23:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsCalmVisualFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "053143B2:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsSetBehindFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0534FA7C:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsDispelFearFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05129E1F:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsFortifyOneHandedFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05129E20:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsFortifyTwoHandedFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05129E21:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsFortifyDestructionFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05129E22:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsFortifyHealthFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05129E23:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsFortifyStaminaFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "051A0C27:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsSneakEnhFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "051CD4F0:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsTauntBuffFXAlt",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0527F97A:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsStaggerFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "052B3947:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsDispelLightFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "052C26F2:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsLightFFColdFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "052C26F3:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsLightFFWarmFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "052C4E94:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsLightFFGreyFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "052C9DCB:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsEvalPackFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "052CED05:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsLightFFCastFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05499213:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsTrackLocationFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05591A40:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsPlayerCbtTrackFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0536AE16:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsRetreatAlliesFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0536AE1A:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsAttackEnemyFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0536AE1C:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsRetreatConFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0536AE1E:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsAttackConFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0536AE20:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsFindTargetProjectileFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0536AE22:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsFindTargetFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "053724F0:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsRetreatCancelFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0537EAF1:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsStealthMuffleFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0537EAF2:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsStealthAggDownFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0539002E:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsWerewolfChangeFXEffect",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "053D5517:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsAttackAggFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "053DF37D:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsTauntNoFlightFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05494213:nwsFollowerFramework.esp",
+    "sig": "MGEF",
+    "editorId": "nwsPlayerTrackerFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0557D627:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsStaggerAll",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05591A41:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsPlayerCbtTrackSPL",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0500A4FD:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsHealOther",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05016EAA:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsHealSelf",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05025CA6:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsCommandAllSpell",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0505C4BE:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsCalmAllies",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0505EC63:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsTauntEnemies",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05061407:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsTauntCD",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05061408:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsTauntBuff",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05066344:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsRechargeSpell",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0506B281:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsTargetAllySpell",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05075112:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsGuardCD",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0509CB20:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsJiltedCD",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0509CB2C:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsRestore1",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0509CB2D:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsRestore2",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0509CB2F:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsRestore3",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0509CB31:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsRestore4",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0509CB33:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsRestore5",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0509CB35:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsRestore6",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "050F84CC:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsSharpenSpell",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0511FEDE:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsRaiseMorale",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05129E24:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsRegardInspired",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "051A0C26:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsSneakSpell",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0527F97B:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsStaggerAlly",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "052B3946:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsDispelLight",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "052C26F6:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsCandlelightSpell",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "052CED00:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsLightColdSpell",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "052CED01:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsLightWarmSpell",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "052CED03:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsLightGreySpell",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "053143B3:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsSetBehindSpell",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0534FA7D:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsDispelFear",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0536AE17:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsRetreatAllies",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0536AE1B:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsFindTargetSpell",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0536AE1F:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsAttackTargetSpell",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0536AE23:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsFindTargetProjSpell",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05374C8A:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsRetreatCancel",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0537EAF3:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsImpStealthSpell",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0539002D:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsWerewolfChangeFX",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "053D5518:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsCombatSenseAgg",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05494212:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsPlayerTrackerSpell",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05499214:nwsFollowerFramework.esp",
+    "sig": "SPEL",
+    "editorId": "nwsTrackLocationSPL",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05212A1C:nwsFollowerFramework.esp",
+    "sig": "ARMO",
+    "editorId": "nwsSeranaHoodCraftable",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0521C88C:nwsFollowerFramework.esp",
+    "sig": "ARMO",
+    "editorId": "nwsFF_specialArmor",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05331F49:nwsFollowerFramework.esp",
+    "sig": "ARMO",
+    "editorId": "nwsFF_nakedHelmet",
+    "fields": [
+      "Name",
+      "Description"
+    ]
+  },
+  {
+    "formId": "054C0E11:nwsFollowerFramework.esp",
+    "sig": "ARMO",
+    "editorId": "nwsFF_hoodieBlocker",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05208BB4:nwsFollowerFramework.esp",
+    "sig": "ARMO",
+    "editorId": "nwsFF_silverRing",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05363747:nwsFollowerFramework.esp",
+    "sig": "BOOK",
+    "editorId": "nwsSpellTomeCandlelight",
+    "fields": [
+      "Name",
+      "BookText"
+    ]
+  },
+  {
+    "formId": "0539EDDA:nwsFollowerFramework.esp",
+    "sig": "CONT",
+    "editorId": "nwsFFEquipBox",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "053E91E6:nwsFollowerFramework.esp",
+    "sig": "CONT",
+    "editorId": "nwsFFPlayerChest",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05473C16:nwsFollowerFramework.esp",
+    "sig": "CONT",
+    "editorId": "nwsFFOutBox",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0500F7C1:nwsFollowerFramework.esp",
+    "sig": "CONT",
+    "editorId": "nwsFFOutBox1",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "054AF77E:nwsFollowerFramework.esp",
+    "sig": "CONT",
+    "editorId": "nwsFFSatchel",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "054F26A0:nwsFollowerFramework.esp",
+    "sig": "CONT",
+    "editorId": "nwsFFXSatchel",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "055C4446:nwsFollowerFramework.esp",
+    "sig": "CONT",
+    "editorId": "nwsFFViewableStorage",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05075104:nwsFollowerFramework.esp",
+    "sig": "DIAL",
+    "editorId": "nwsFC_GuardRec250",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05075105:nwsFollowerFramework.esp",
+    "sig": "DIAL",
+    "editorId": "nwsFC_GuardRec150",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05075106:nwsFollowerFramework.esp",
+    "sig": "DIAL",
+    "editorId": "nwsFC_GuardRec75",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "053B79DA:nwsFollowerFramework.esp",
+    "sig": "DIAL",
+    "editorId": "nwsFC_ElopeStoreTopic",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "053B79DC:nwsFollowerFramework.esp",
+    "sig": "DIAL",
+    "editorId": "nwsFC_ElopeMealTopic",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "0542488F:nwsFollowerFramework.esp",
+    "sig": "DIAL",
+    "editorId": "nwsFollowerXStorageTopic",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "054F9D6D:nwsFollowerFramework.esp",
+    "sig": "PERK",
+    "editorId": "nwsFFPerk_MagMod",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05573425:nwsFollowerFramework.esp",
+    "sig": "PERK",
+    "editorId": "nwsFFPerkLinkMAG",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "054F9D6C:nwsFollowerFramework.esp",
+    "sig": "PERK",
+    "editorId": "nwsFFPerk_FriendlyFire",
+    "fields": [
+      "Name"
+    ]
+  },
+  {
+    "formId": "05025CA4:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsCmdAll_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text",
+      "MenuButtons[2].Text",
+      "MenuButtons[3].Text",
+      "MenuButtons[4].Text",
+      "MenuButtons[5].Text",
+      "MenuButtons[6].Text"
+    ]
+  },
+  {
+    "formId": "05025CA7:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsCmdOne_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text",
+      "MenuButtons[2].Text",
+      "MenuButtons[3].Text",
+      "MenuButtons[4].Text",
+      "MenuButtons[5].Text",
+      "MenuButtons[6].Text",
+      "MenuButtons[7].Text"
+    ]
+  },
+  {
+    "formId": "05025CA9:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsCmdRange_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text",
+      "MenuButtons[2].Text",
+      "MenuButtons[3].Text"
+    ]
+  },
+  {
+    "formId": "05025CAA:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsCmdDist_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text",
+      "MenuButtons[2].Text",
+      "MenuButtons[3].Text"
+    ]
+  },
+  {
+    "formId": "05025CAC:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsCmdWait_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text",
+      "MenuButtons[2].Text",
+      "MenuButtons[3].Text",
+      "MenuButtons[4].Text"
+    ]
+  },
+  {
+    "formId": "050F3591:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsCmdSpell_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text",
+      "MenuButtons[2].Text"
+    ]
+  },
+  {
+    "formId": "0511FEDC:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsPhatLoot_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text"
+    ]
+  },
+  {
+    "formId": "05156758:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsImport_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text"
+    ]
+  },
+  {
+    "formId": "05156759:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsExport_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text"
+    ]
+  },
+  {
+    "formId": "051F9E01:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsStoreGear_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text"
+    ]
+  },
+  {
+    "formId": "052305C0:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsImportSetCraft_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text"
+    ]
+  },
+  {
+    "formId": "052305C1:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsImportSetGear_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text"
+    ]
+  },
+  {
+    "formId": "052305C2:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsImportSetBehavior_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text"
+    ]
+  },
+  {
+    "formId": "052BB015:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsCmdSpellDlg_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text",
+      "MenuButtons[2].Text"
+    ]
+  },
+  {
+    "formId": "052E7908:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsSummon_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text"
+    ]
+  },
+  {
+    "formId": "05302E78:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsPurge_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text",
+      "MenuButtons[2].Text",
+      "MenuButtons[3].Text"
+    ]
+  },
+  {
+    "formId": "054B6F1B:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsStorageOff_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text"
+    ]
+  },
+  {
+    "formId": "054D72C3:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsSwitchMenu_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text",
+      "MenuButtons[2].Text",
+      "MenuButtons[3].Text"
+    ]
+  },
+  {
+    "formId": "0550B2A0:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsAutoExport_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text"
+    ]
+  },
+  {
+    "formId": "0550B2A2:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsAutoImport_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text"
+    ]
+  },
+  {
+    "formId": "05208BB3:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsClearGear_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text"
+    ]
+  },
+  {
+    "formId": "052305BF:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsImportSet_MSG",
+    "fields": [
+      "Description",
+      "MenuButtons[0].Text",
+      "MenuButtons[1].Text"
+    ]
+  },
+  {
+    "formId": "050079A8:nwsFollowerFramework.esp",
+    "sig": "MESG",
+    "editorId": "nwsTut_countMSG",
+    "fields": [
+      "Description"
+    ]
+  }
+]
