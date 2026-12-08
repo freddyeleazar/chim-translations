@@ -121,6 +121,12 @@ const sourcePatches = [
     from: 'static constexpr const char* sides[]{"Left", "Nearest", "Right"};',
     to: 'static constexpr const char* sides[]{"Izquierda", "Más cercano", "Derecha"};',
   },
+  {
+    // Logs print this literal as a fallback name; keep them ASCII so the build check stays meaningful.
+    file: 'src/formation_controller.cpp',
+    from: 'actor ? actor->GetName() : "Companion"',
+    to: 'actor ? actor->GetName() : "companion"',
+  },
 ];
 
 for (const patch of sourcePatches) {
