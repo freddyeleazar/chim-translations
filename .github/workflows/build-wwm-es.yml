@@ -1,11 +1,11 @@
-name: build-wwm-es
+﻿name: build-wwm-es
 
 on:
   workflow_dispatch:
 
 jobs:
   build:
-    runs-on: windows-latest
+    runs-on: windows-2022
     steps:
       - name: Checkout translation project
         uses: actions/checkout@v4
@@ -86,3 +86,4 @@ jobs:
         with:
           name: wwm-es-dll
           path: wayfarer-es.dll
+
