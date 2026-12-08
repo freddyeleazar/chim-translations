@@ -1,4 +1,9 @@
 _src/
+_esp-src*/
+_dw-src/
+stage/
 _test*/
 artifacts/
 *.zip
+*.bak
+translations/nff/pex-stage/
