@@ -103,6 +103,37 @@ function groupLiterals(text) {
 const map = JSON.parse(fs.readFileSync(translation, 'utf8'));
 let total = 0;
 
+// These literals are shared with code that must not change (INI section names, asset
+// folders), so the visible copy is rewritten at the source instead of through the map.
+const sourcePatches = [
+  {
+    file: 'src/menu_ui.cpp',
+    from: 'MF::AddSectionItem("Interface", RenderInterface);',
+    to: 'MF::AddSectionItem("Interfaz", RenderInterface);',
+  },
+  {
+    file: 'src/menu_ui.cpp',
+    from: 'Group("Pathfinder", pathfinderIcon)',
+    to: 'Group("Explorador", pathfinderIcon)',
+  },
+  {
+    file: 'src/menu_ui.cpp',
+    from: 'static constexpr const char* sides[]{"Left", "Nearest", "Right"};',
+    to: 'static constexpr const char* sides[]{"Izquierda", "Más cercano", "Derecha"};',
+  },
+];
+
+for (const patch of sourcePatches) {
+  const file = path.join(source, patch.file);
+  const text = fs.readFileSync(file, 'utf8');
+  if (!text.includes(patch.from)) {
+    console.error(`${patch.file}: source patch not found: ${patch.from}`);
+    process.exit(1);
+  }
+  fs.writeFileSync(file, text.split(patch.from).join(patch.to), 'utf8');
+  console.log(`${patch.file}: patched ${patch.from.slice(0, 48)}`);
+}
+
 for (const rel of files) {
   const file = path.join(source, rel);
   const text = fs.readFileSync(file, 'utf8');

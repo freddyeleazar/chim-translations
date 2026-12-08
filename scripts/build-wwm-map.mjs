@@ -53,9 +53,9 @@ const used = new Set();
 const problems = [];
 
 for (const file of ['_menu-es-1.tsv', '_menu-es-2.tsv', '_others-es.tsv']) {
-  const path = `${dir}/${file}`;
-  if (!fs.existsSync(path)) { problems.push(`missing ${file}`); continue; }
-  for (const raw of fs.readFileSync(path, 'utf8').split(/\r?\n/)) {
+  const filePath = `${dir}/${file}`;
+  if (!fs.existsSync(filePath)) { problems.push(`missing ${file}`); continue; }
+  for (const raw of fs.readFileSync(filePath, 'utf8').split(/\r?\n/)) {
     if (!raw.trim() || raw.startsWith('#')) continue;
     const tab = raw.indexOf('\t');
     if (tab < 0) { problems.push(`${file}: no tab in "${raw.slice(0, 40)}"`); continue; }
@@ -70,8 +70,54 @@ for (const file of ['_menu-es-1.tsv', '_menu-es-2.tsv', '_others-es.tsv']) {
   }
 }
 
+// Single-word labels: their English text is the key, so each is checked against the
+// literal set of the real source before it is written.
+const sourceArg = (() => {
+  const i = process.argv.indexOf('--source');
+  return i >= 0 && process.argv[i + 1] ? process.argv[i + 1] : '_src/wwm/src';
+})();
+
+function sourceLiterals(root) {
+  const values = new Set();
+  const files = [];
+  (function walk(dir) {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = `${dir}/${entry.name}`;
+      if (entry.isDirectory()) walk(full);
+      else if (/\.(cpp|h|hpp)$/i.test(entry.name)) files.push(full);
+    }
+  })(root);
+  for (const file of files) {
+    const text = fs.readFileSync(file, 'utf8');
+    for (const match of text.matchAll(/"((?:\\.|[^"\\\n])*)"/g)) {
+      let value;
+      try { value = JSON.parse(`"${match[1]}"`); } catch { value = match[1]; }
+      values.add(value);
+    }
+  }
+  return values;
+}
+
+let labels = 0;
+const labelFile = `${dir}/_labels-es.tsv`;
+if (fs.existsSync(labelFile)) {
+  const literals = sourceLiterals(sourceArg);
+  for (const raw of fs.readFileSync(labelFile, 'utf8').split(/\r?\n/)) {
+    if (!raw.trim()) continue;
+    const tab = raw.indexOf('\t');
+    if (tab < 0) { problems.push(`label without tab: "${raw.slice(0, 30)}"`); continue; }
+    const english = raw.slice(0, tab);
+    const spanish = unescape(raw.slice(tab + 1));
+    if (!literals.has(english)) { problems.push(`label not found in source: ${english}`); continue; }
+    if (used.has(english)) continue;
+    used.add(english);
+    map[english] = spanish;
+    labels++;
+  }
+}
+
 const entries = Object.keys(map).length;
-console.log(`keys=${entries}`);
+console.log(`keys=${entries} (labels=${labels})`);
 console.log(`menu translated=${[...idSpace.menu.keys()].filter((id) => used.has(idSpace.menu.get(id))).length}/${idSpace.menu.size}`);
 console.log(`others translated=${[...idSpace.others.keys()].filter((id) => used.has(idSpace.others.get(id))).length}/${idSpace.others.size}`);
 for (const problem of problems) console.log(`  problem: ${problem}`);
