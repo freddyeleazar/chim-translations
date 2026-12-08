@@ -9,6 +9,10 @@ Source mods are checked out at pinned tags; translations are applied before buil
 | frostfall | CageTV/Frostfall-2026 | v4.5.0 |
 | campfire | CageTV/Campfire-2026 | v1.2.1 |
 | diseasewidget | CageTV/Disease-Widget | v1.1.1 |
+| nff | Nether's Follower Framework (Nexus) | 2.8.6b |
 
-Artifacts are the translated DLLs only. Install them as Mod Organizer 2 overrides
-above the original mods. No ESP/ESL, scripts or saves are changed.
+Artifacts are the translated DLLs, ESP/ESM overrides, SkyUI MCM text files and PEX
+overrides. Install them as Mod Organizer 2 overrides above the original mods.
+
+The NFF translation is a manual pipeline (text + ESP patch + PEX strings) built from the
+installed mod; it does not run in GitHub Actions.
