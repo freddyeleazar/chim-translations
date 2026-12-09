@@ -1,0 +1,17 @@
+{
+  "dtaMainAliasScript.pex": {
+    "Destruction skill increased": "Tu habilidad de Destrucción ha aumentado",
+    "You are too close to the target to train effectively": "Estás demasiado cerca del objetivo para entrenar con eficacia",
+    "Archery skill increased": "Tu habilidad de Arquearía ha aumentado",
+    "Two-handed skill increased": "Tu habilidad de A dos manos ha aumentado",
+    "One-handed skill increased": "Tu habilidad de A una mano ha aumentado",
+    "Block skill increased": "Tu habilidad de Bloqueo ha aumentado"
+  },
+  "dtaQuestScript.pex": {
+    "Enable/disable getting experience from targets and dummies.": "Activa o desactiva la obtención de experiencia con dianas y muñecos.",
+    "How much experience you get from targets and dummies.": "Cuánta experiencia se obtiene con dianas y muñecos.",
+    "Targets and Dummies": "Dianas y muñecos",
+    "Earn Experience": "Obtener experiencia",
+    "Experience Multiplier": "Multiplicador de experiencia"
+  }
+}
