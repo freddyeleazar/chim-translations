@@ -21,6 +21,16 @@ let text = fs.readFileSync(file, 'utf8');
 const replacements = [
   ["'[Walk With Me] Walk with me.'", "'[Walk With Me] Camina conmigo.'"],
   ["'[Walk With Me] Follow your own lead.'", "'[Walk With Me] Sigue tu propio camino.'"],
+  // 0.3.1 builds INFO records with no response data, so Skyrim never offers the topic.
+  // These four subrecords mirror a working silent response (TRDT + empty NAM1) from NFF.
+  [
+    "AddSub $info 'CNAM' ([byte[]](0))",
+    "AddSub $info 'CNAM' ([byte[]](0))\n" +
+      "    AddSub $info 'TRDT' ([byte[]](0,0,0,0,50,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0))\n" +
+      "    AddSub $info 'NAM1' ([byte[]](0x20,0))\n" +
+      "    AddSub $info 'NAM2' ([byte[]](0))\n" +
+      "    AddSub $info 'NAM3' ([byte[]](0))",
+  ],
 ];
 
 let count = 0;
@@ -29,7 +39,7 @@ for (const [from, to] of replacements) {
     console.error(`missing prompt: ${from}`);
     process.exit(1);
   }
-  if (/[^\x20-\x7E]/.test(to)) {
+  if (/[^\x09\x0A\x0D\x20-\x7E]/.test(to)) {
     console.error(`non-ASCII prompt: ${to}`);
     process.exit(1);
   }

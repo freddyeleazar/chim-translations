@@ -127,42 +127,6 @@ const sourcePatches = [
     from: 'actor ? actor->GetName() : "Companion"',
     to: 'actor ? actor->GetName() : "companion"',
   },
-  {
-    // Diagnostics for the dialogue topic: the faction lookup and the computed rank were silent.
-    file: 'src/dialogue_management.cpp',
-    from: `        if (!faction) {
-            return;
-        }`,
-    to: `        if (!faction) {
-            static bool reportedMissingFaction = false;
-            if (!reportedMissingFaction) {
-                reportedMissingFaction = true;
-                logger::warn("[Dialogue] faction 0x880 missing from {}; the topic cannot appear",
-                             Settings::GetSingleton().Get().pluginName);
-            }
-            return;
-        }`,
-  },
-  {
-    file: 'src/dialogue_management.cpp',
-    from: `        if (Engine::FactionRank(actor, faction) == rank) {
-            return;
-        }`,
-    to: `        const auto current = Engine::FactionRank(actor, faction);
-        if (current == rank) {
-            if (Settings::GetSingleton().Get().logDiagnostics && actor.IsPlayerTeammate()) {
-                static std::uint64_t lastDialogueDiag = 0;
-                const auto diagNow = GetTickCount64();
-                if (diagNow - lastDialogueDiag > 10000) {
-                    lastDialogueDiag = diagNow;
-                    logger::info("[Dialogue] {} rank={} current={} eligible={} nff={}", actor.GetName(), rank,
-                                 current, IsDialogueFollower(actor), IsNFFFollower(actor));
-                }
-            }
-            return;
-        }
-        logger::info("[Dialogue] {} rank {} -> {}", actor.GetName(), current, rank);`,
-  },
 ];
 
 for (const patch of sourcePatches) {
