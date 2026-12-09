@@ -1,0 +1,63 @@
+name: build-ic-es
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - name: Checkout translation project
+        uses: actions/checkout@v4
+
+      - name: Checkout Improved Camera SE 1.1.2
+        uses: actions/checkout@v4
+        with:
+          repository: ArranzCNL/ImprovedCameraSE-NG
+          ref: 2e441c190e46d96eefb7738a3276308e9c36e939
+          path: src
+          submodules: recursive
+
+      - name: Check Improved Camera revision
+        shell: pwsh
+        run: |
+          $revision = git -C src rev-parse HEAD
+          if ($revision -ne '2e441c190e46d96eefb7738a3276308e9c36e939') { throw "Unexpected Improved Camera revision $revision" }
+
+      - name: Apply Spanish menu
+        run: node scripts/apply-ic-es.mjs --source src --translation translations/ic/es.json --vcxproj src/ImprovedCamera/build/VC17/ImprovedCameraSE.vcxproj
+
+      - name: Validate translation
+        shell: pwsh
+        run: |
+          $logs = Select-String -Path src/ImprovedCamera/source/menu/*.cpp -Pattern 'LOG_(TRACE|INFO|WARN|ERROR|DEBUG)\("[^"]*[^\x00-\x7F]' -Encoding UTF8
+          if ($logs) { $logs | ForEach-Object { Write-Host $_.Line }; throw 'A log message was translated' }
+
+          $check = Select-String -Path src/ImprovedCamera/source/menu/General.cpp -Pattern 'Cuerpo en primera persona' -Encoding UTF8
+          if (-not $check) { throw 'General.cpp has no translated text' }
+
+          $english = Select-String -Path src/ImprovedCamera/source/menu/*.cpp -Pattern '"Enable/Disable First Person Body visibility"' -Encoding UTF8
+          if ($english) { throw 'An English menu string is still present' }
+
+      - name: Set up MSVC
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Build
+        shell: pwsh
+        run: |
+          msbuild src/build/VC17/ImprovedCameraSE_VS2022.sln /m /p:Configuration=Release /p:Platform=x64 /p:TreatWarningsAsErrors=false
+          if ($LASTEXITCODE -ne 0) { throw 'Build failed' }
+
+      - name: Show artifact
+        shell: pwsh
+        run: |
+          $dll = Get-ChildItem src/build/VC17/.bin -Recurse -Filter ImprovedCameraSE.dll | Select-Object -First 1
+          if (-not $dll) { throw 'ImprovedCameraSE.dll was not produced' }
+          Get-Item $dll.FullName | Select-Object FullName, Length
+          Copy-Item $dll.FullName improvedcamerase-es.dll
+
+      - name: Upload DLL
+        uses: actions/upload-artifact@v4
+        with:
+          name: ic-es-dll
+          path: improvedcamerase-es.dll

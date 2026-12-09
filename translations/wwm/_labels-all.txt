@@ -1,0 +1,176 @@
+Actor	formation_controller.cpp:304 hand_holding.cpp:205
+Anyone	menu_ui.cpp:2804 menu_ui.cpp:2808
+BarterMenu	formation_controller.cpp:6634 loot_scout.cpp:281
+Classic	hand_holding_dispatch.cpp:55 menu_ui.cpp:1198
+Clear	menu_ui.cpp:1693 menu_ui.cpp:2868
+Companion	formation_controller.cpp:410 formation_controller.cpp:6125
+Compatibility	config.cpp:123 config.cpp:125
+Console	formation_controller.cpp:6633 loot_scout.cpp:280
+ContainerMenu	formation_controller.cpp:6633 loot_scout.cpp:281
+Custom	config.cpp:184 formation_controller.cpp:412
+CustomFormation	config.cpp:174 config.cpp:178
+Debug	config.cpp:122 config.cpp:136
+Direction	hand_holding.cpp:118 hand_holding.cpp:799
+FavoritesMenu	formation_controller.cpp:6634 loot_scout.cpp:282
+General	config.cpp:83 config.cpp:103
+HandHolding	config.cpp:145 config.cpp:146
+Hotkeys	config.cpp:135 config.cpp:361
+IdleChairExitStart	formation_controller.cpp:3031 loot_scout.cpp:519
+IdleForceDefaultState	formation_controller.cpp:3133 loot_scout.cpp:554
+IdleStop	formation_controller.cpp:3032 formation_controller.cpp:3037
+Interface	config.cpp:126 config.cpp:127
+InventoryMenu	formation_controller.cpp:6633 loot_scout.cpp:281
+IsNPC	gesture_head_tracking.cpp:45 gesture_head_tracking.cpp:78
+Lead	formation_controller.cpp:406 menu_ui.cpp:141
+Left	menu_ui.cpp:1278 tether_clasp.cpp:65
+Loot	config.cpp:245 config.cpp:246
+MagicMenu	formation_controller.cpp:6633 loot_scout.cpp:281
+MapMenu	formation_controller.cpp:6634 loot_scout.cpp:281
+MessageBoxMenu	formation_controller.cpp:6635 loot_scout.cpp:283
+Movement	config.cpp:191 config.cpp:192
+Natural	formation_controller.cpp:414 menu_ui.cpp:141
+None	menu_ui.cpp:1221 menu_ui.cpp:1231
+OffsetGPMAStop	command_gesture.cpp:129 command_gesture.cpp:165
+PartyLife	config.cpp:85 config.cpp:86
+Pathfinder	config.cpp:196 config.cpp:197
+Personalities	config.cpp:96 config.cpp:98
+Places	menu_ui.cpp:1111 menu_ui.cpp:2775
+Rear	formation_controller.cpp:408 menu_ui.cpp:141
+Relax	formation_controller.cpp:404 menu_ui.cpp:142
+Remove	menu_ui.cpp:882 menu_ui.cpp:2827
+Removed	dialogue_management.cpp:141 menu_ui.cpp:857
+Right	menu_ui.cpp:1278 tether_clasp.cpp:65
+Safety	config.cpp:112 config.cpp:114
+Sandbox	config.cpp:262 config.cpp:263
+Sandboxing	formation_controller.cpp:6644 formation_controller.cpp:6772
+Speed	follower_diagnostics.cpp:127 hand_holding.cpp:89
+StatsMenu	formation_controller.cpp:6634 loot_scout.cpp:282
+TETHER	hand_holding_dispatch.cpp:55 menu_ui.cpp:1198
+TurnDelta	hand_holding.cpp:118 hand_holding.cpp:800
+TweenMenu	formation_controller.cpp:6633 loot_scout.cpp:280
+Vanilla	formation_controller.cpp:402 menu_ui.cpp:142
+WalkWithMeInscription	menu_ui.cpp:227 menu_ui.cpp:230
+WayfarerQuestScript	formation_controller.cpp:806 formation_controller.cpp:4583
+WayfarerRecovery	formation_controller.cpp:2157 papyrus_bridge.cpp:193
+WayfarerVictoryVoice	papyrus_bridge.cpp:218 victory_celebration.cpp:316
+Action	menu_ui.cpp:1671
+Activities	menu_ui.cpp:1361
+Add	menu_ui.cpp:882
+AliasSyncAllowed	papyrus_bridge.cpp:214
+Anticipation	menu_ui.cpp:1169
+Apocrypha	formation_controller.cpp:384
+Bark	victory_celebration.cpp:316
+Bodies	menu_ui.cpp:1498
+Cancel	menu_ui.cpp:750
+ClearKeepOffsetFromActor	hand_holding.cpp:210
+Close	menu_ui.cpp:2894
+COMPANIONS	menu_ui.cpp:996
+ConfirmTetherHandoff	papyrus_bridge.cpp:225
+ConsumePush	papyrus_bridge.cpp:193
+ConsumeRestIdle	papyrus_bridge.cpp:208
+ConsumeSocialIdle	papyrus_bridge.cpp:220
+Containers	menu_ui.cpp:1495
+Control	menu_ui.cpp:882
+Controls	menu_ui.cpp:3406
+CONTROLS	menu_ui.cpp:1664
+Data	rest_dialogue.cpp:136
+Disabled	formation_controller.cpp:6641
+Emblem	menu_ui.cpp:1097
+Enabled	dialogue_management.cpp:141
+Enrollment	menu_ui.cpp:1005
+Esc	menu_ui.cpp:750
+ExcludeFollower	papyrus_bridge.cpp:196
+Formation	menu_ui.cpp:1035
+GetEnabled	papyrus_bridge.cpp:200
+GetFormationMode	papyrus_bridge.cpp:202
+GetGatherMarker	papyrus_bridge.cpp:207
+GetManagedCount	papyrus_bridge.cpp:203
+GetMenuFrameworkVersion	menu_ui.cpp:3392
+GetRestSeat	papyrus_bridge.cpp:206
+GetSlotFollower	papyrus_bridge.cpp:204
+GetSlotMarker	papyrus_bridge.cpp:205
+GetSocialTarget	papyrus_bridge.cpp:210
+GetTetherHandoffAlias	papyrus_bridge.cpp:224
+GetTetherHandoffTicket	papyrus_bridge.cpp:223
+Guiding	menu_ui.cpp:2274
+HasRestActivities	papyrus_bridge.cpp:211
+HasSocialGroup	papyrus_bridge.cpp:212
+Height	menu_ui.cpp:1639
+Hold	victory_celebration.cpp:656
+HoldState	papyrus_bridge.cpp:218
+IdleKneeling	loot_scout.cpp:502
+IdleSearchingChest	loot_scout.cpp:503
+IdleSearchingTable	loot_scout.cpp:504
+IncludeFollower	papyrus_bridge.cpp:197
+Independent	menu_ui.cpp:675
+INTERFACE	menu_ui.cpp:1605
+IsManaged	papyrus_bridge.cpp:198
+KeepOffsetFromActor	hand_holding.cpp:242
+Key	menu_ui.cpp:1672
+LEFT	menu_ui.cpp:2639
+Manage	menu_ui.cpp:841
+Mirror	menu_ui.cpp:2820
+Name	menu_ui.cpp:1079
+Nearest	menu_ui.cpp:1278
+OffsetGPMA	command_gesture.cpp:265
+Party	menu_ui.cpp:3401
+PARTY	menu_ui.cpp:988
+PathToReference	formation_controller.cpp:5023
+Personality	menu_ui.cpp:840
+PlayIdle	formation_controller.cpp:5211
+Push	formation_controller.cpp:2157
+Reading	menu_ui.cpp:1385
+Ready	formation_controller.cpp:6777
+RegisterFollower	papyrus_bridge.cpp:192
+Release	menu_ui.cpp:716
+ReloadSettings	papyrus_bridge.cpp:221
+ReportAliasCleanup	papyrus_bridge.cpp:216
+ReportAliasLook	papyrus_bridge.cpp:215
+ReportAliasSync	papyrus_bridge.cpp:217
+ReportRestIdle	papyrus_bridge.cpp:209
+ReportSocialIdle	papyrus_bridge.cpp:219
+RequestTetherHandoff	formation_controller.cpp:806
+Rest	menu_ui.cpp:3403
+REST	menu_ui.cpp:1317
+Returning	formation_controller.cpp:2299
+RIGHT	menu_ui.cpp:2641
+Roles	menu_ui.cpp:3404
+ROLES	menu_ui.cpp:1475
+Save	menu_ui.cpp:2897
+SetDialogueManagement	papyrus_bridge.cpp:194
+SetEnabled	papyrus_bridge.cpp:199
+SetFormationMode	papyrus_bridge.cpp:201
+Setting	menu_ui.cpp:964
+ShouldSuspendForDialogue	papyrus_bridge.cpp:213
+Size	menu_ui.cpp:1638
+Skuldafn	formation_controller.cpp:383
+Sovngarde	formation_controller.cpp:382
+Spacing	menu_ui.cpp:1053
+Status	menu_ui.cpp:839
+Stretching	menu_ui.cpp:1388
+SyncRequested	formation_controller.cpp:4583
+TetherStepStatus	papyrus_bridge.cpp:222
+Tighten	menu_ui.cpp:1059
+Travel	menu_ui.cpp:3402
+TRAVEL	menu_ui.cpp:1034
+Travelling	formation_controller.cpp:6645
+Troubleshooting	menu_ui.cpp:1650
+TryStep	hand_holding_tether.cpp:194
+Unavailable	menu_ui.cpp:676
+Unbound	menu_ui.cpp:423
+UnregisterFollower	papyrus_bridge.cpp:195
+Unstick	menu_ui.cpp:741
+Value	menu_ui.cpp:965
+Victory	victory_animation.cpp:86
+WalkWithMeCompanionPause	menu_ui.cpp:41
+WalkWithMeControls	menu_ui.cpp:1663
+WalkWithMeFormationEditor	menu_ui.cpp:2929
+WalkWithMeInterface	menu_ui.cpp:1604
+WalkWithMeOrders	menu_ui.cpp:2115
+WalkWithMeParty	menu_ui.cpp:987
+WalkWithMeRest	menu_ui.cpp:1316
+WalkWithMeRoles	menu_ui.cpp:1474
+WalkWithMeTravel	menu_ui.cpp:1033
+Wayfarer	papyrus_bridge.cpp:12
+WayfarerTether	hand_holding_tether.cpp:194
+You	menu_ui.cpp:2649

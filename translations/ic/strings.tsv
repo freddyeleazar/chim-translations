@@ -1,0 +1,312 @@
+About Dear ImGui	UIMenu.cpp:454
+Adjust field of view at Crafting (Forge, Smelter. Grinding Stone, ect)	Fov.cpp:64
+Adjust field of view during Killmoves	Fov.cpp:66
+Adjust field of view for Cannibal	Fov.cpp:72
+Adjust field of view for Death	Fov.cpp:70
+Adjust field of view for Dragon Combat	Fov.cpp:86
+Adjust field of view for Dragon Transition (Mounting/Dismounting)	Fov.cpp:88
+Adjust field of view for First Person	Fov.cpp:58
+Adjust field of view for First Person Combat	Fov.cpp:60
+Adjust field of view for Furniture (Bed, Chair, Bench, etc)	Fov.cpp:62
+Adjust field of view for Horse Transition (Mounting/Dismounting)	Fov.cpp:78
+Adjust field of view for mounted Combat	Fov.cpp:76
+Adjust field of view for Ragdolling	Fov.cpp:68
+Adjust field of view for Scripted Events	Fov.cpp:96
+Adjust field of view for Third Person	Fov.cpp:98
+Adjust field of view for Vampire Lord	Fov.cpp:90
+Adjust field of view for Werewolf	Fov.cpp:92
+Adjust field of view while Mounted On A Dragon	Fov.cpp:84
+Adjust field of view while mounted on a Horse (Idle)	Fov.cpp:74
+Adjust First Person Camera Height to match character's race scale	General.cpp:59
+Adjust Player Scale	General.cpp:59
+Adjust the field of view for Lich	Fov.cpp:94
+Adjust the field of view of Hands	Fov.cpp:54
+Animations	UIMenu.cpp:438
+Attack	Hide.cpp:68
+Attack Bow	Hide.cpp:72
+Body Height Offset	General.cpp:61
+Bow	Hide.cpp:52
+Camera	Camera.cpp:114
+Camera Delta	UIMenu.cpp:440
+CameraTable	Camera.cpp:127
+Cannibal	EventsMenu.cpp:62
+Close	Camera.cpp:131
+Combat	Headbob.cpp:55
+Combat Rotation	Headbob.cpp:72
+Compatibility with First Person Animation mods	General.cpp:96
+Control for Cannibal	NearDistance.cpp:73
+Control for Crafting	NearDistance.cpp:65
+Control for Death	NearDistance.cpp:71
+Control for Default that works outside of the pitch threshold	NearDistance.cpp:53
+Control for Dragon (Mounted)	NearDistance.cpp:82
+Control for Dragon Combat (Mounted)	NearDistance.cpp:84
+Control for Dragon Transition (Mounting/Dismounting)	NearDistance.cpp:86
+Control for First Person Combat	NearDistance.cpp:59
+Control for Furniture	NearDistance.cpp:63
+Control for Horse (Mounted)	NearDistance.cpp:76
+Control for Horse Combat (Mounted)	NearDistance.cpp:78
+Control for Horse Transition (Mounting/Dismounting)	NearDistance.cpp:80
+Control for Killmove	NearDistance.cpp:67
+Control for Lich	NearDistance.cpp:92
+Control for Ragdoll	NearDistance.cpp:69
+Control for Scripted Events	NearDistance.cpp:94
+Control for Sitting/Sleeping	NearDistance.cpp:61
+Control for Third Person	NearDistance.cpp:96
+Control for Vampire Lord	NearDistance.cpp:88
+Control for Werewolf	NearDistance.cpp:90
+Crafting	EventsMenu.cpp:54
+CTRL+CLICK on the sliders to input your desired value	Camera.cpp:124
+Ctrl+S	UIMenu.cpp:383
+Death	EventsMenu.cpp:60
+Default	UIMenu.cpp:389
+Delete Profile	UIMenu.cpp:390
+Dragon	EventsMenu.cpp:71
+Dragon Combat	EventsMenu.cpp:73
+Dragon Position X	Camera.cpp:79
+Dragon Position Y	Camera.cpp:81
+Dragon Position Z	Camera.cpp:83
+Dragon Transition	EventsMenu.cpp:75
+Enable FOV Override	Fov.cpp:56
+Enable Near Distance Override	NearDistance.cpp:51
+Enable/Disable First Person Body visibility	General.cpp:53
+Enable/disable First Person Body visibility while the console is open	General.cpp:57
+Enable/Disable First Person Head (May Make Hair Visible)	General.cpp:63
+Enable/Disable First Person Head during scripted animations	General.cpp:75
+Enable/Disable First Person Head for Vampire Lord	General.cpp:71
+Enable/Disable First Person Head For Werewolf	General.cpp:73
+Enable/Disable First Person Head while mounted On a dragon (May Make Hair Visible)	General.cpp:69
+Enable/Disable First Person Head while mounted on a horse (May Make Hair Visible)	General.cpp:67
+Enable/Disable First Person Head whilst weapons are drawn (May Make Hair Visible)	General.cpp:65
+Enable/Disable First Person Shadows on Character (Only Working Outdoors!)	General.cpp:55
+Enable/Disable Ther Person Crossbow when in First Person	General.cpp:92
+Enable/Disable Third person Arms when in First Person	General.cpp:78
+Enable/Disable Third Person Bow Aiming when in First Person	General.cpp:90
+Enable/Disable Third Person Crossbow Aiming when in First Person	General.cpp:94
+Enable/Disable Third Person Shield Blocking when in First Person	General.cpp:86
+Enable/Disable Third Person Shield when in First Person	General.cpp:84
+Enable/Disable Third Person Torch when in First Person	General.cpp:80
+Enable/Disable Torch Blocking when in First Person	General.cpp:82
+Enables First Person cannibal where Third Person would normally take over	EventsMenu.cpp:62
+Enables First Person Combat where Third Person would normally take over	EventsMenu.cpp:50
+Enables First Person Crafting where Third Person would normally take over	EventsMenu.cpp:54
+Enables First Person death where Third Person would normally take over	EventsMenu.cpp:60
+Enables First Person Dragon (Mounted) where Third Person would normally take over	EventsMenu.cpp:71
+Enables First Person Dragon Combat (Mounted) where Third Person would normally take over	EventsMenu.cpp:73
+Enables First Person dragon Transition (Mounting/Dismounting) where Third Person would normally take over	EventsMenu.cpp:75
+Enables First Person Furniture where Third Person would normally take over	EventsMenu.cpp:52
+Enables First Person Horse (Mounted) where Third Person would normally take over	EventsMenu.cpp:64
+Enables First Person Horse Combat (Mounted) where Third Person would normally take over	EventsMenu.cpp:66
+Enables First Person Horse Trasition (Mounting/Dismounting) where Third Person would normally take over	EventsMenu.cpp:68
+Enables First Person Killmove where Third Person would normally take over	EventsMenu.cpp:56
+Enables First Person lich where Third Person would normally take over	EventsMenu.cpp:83
+Enables First Person Ragdoll where Third Person would normally take over	EventsMenu.cpp:58
+Enables First Person Scripted where Third Person would normally take over	EventsMenu.cpp:85
+Enables First Person Transform where Third Person would normally take over	EventsMenu.cpp:77
+Enables First Person Vampire Lord where Third Person would normally take over	EventsMenu.cpp:79
+Enables First Person Werewolf where Third Person would normally take over	EventsMenu.cpp:81
+Enables First Person where Third Person would normally take over	EventsMenu.cpp:48
+Enables Headbob when in First Person for Combat (May Not be Compatible With Some Animations)	Headbob.cpp:55
+Enables Headbob when in First Person for Idles (May Not be Compatible With Some Animations)	Headbob.cpp:47
+Enables Headbob when in First Person for Running (May Not be Compatible With Some Animations)	Headbob.cpp:51
+Enables Headbob when in First Person for Sneak Rolling (May Not be Compatible With Some Animations)	Headbob.cpp:59
+Enables Headbob when in First Person for Sneaking (May Not be Compatible With Some Animations)	Headbob.cpp:57
+Enables Headbob when in First Person for Sprinting (May Not be Compatible With Some Animations)	Headbob.cpp:53
+Enables Headbob when in First Person for Walking (May Not be Compatible With Some Animations)	Headbob.cpp:49
+Enables/Disables Third Person Bow when in First Person	General.cpp:88
+Esc	UIMenu.cpp:398
+Events	EventsMenu.cpp:93
+EventsTable	EventsMenu.cpp:103
+File	UIMenu.cpp:371
+FileName	UIMenu.cpp:587
+FileVersionMax	UIMenu.cpp:589
+FileVersionMin	UIMenu.cpp:588
+First Person	EventsMenu.cpp:48
+First Person Body	General.cpp:53
+First Person Body Console	General.cpp:57
+First Person Combat	EventsMenu.cpp:50
+First Person Default	NearDistance.cpp:53
+First Person Hands	Fov.cpp:54
+First Person Overhaul	General.cpp:96
+First Person Shadows	General.cpp:55
+Flying Max Looking Down	RestrictAngles.cpp:56
+Flying Max Looking Up	RestrictAngles.cpp:54
+Flying Restrict Angle	RestrictAngles.cpp:52
+FontAwesome\	UIMenu.cpp:70
+FOV	Fov.cpp:104
+FOVTable	Fov.cpp:114
+Furniture	EventsMenu.cpp:52
+General	General.cpp:104
+GeneralTable	General.cpp:114
+Head First Person	General.cpp:63
+Head First Person Combat	General.cpp:65
+Head First Person Dragon	General.cpp:69
+Head First Person Horse	General.cpp:67
+Head First Person Scripted	General.cpp:75
+Head First Person Vampire Lord	General.cpp:71
+Head First Person Werewolf	General.cpp:73
+Headbob	Headbob.cpp:82
+HeadbobTable	Headbob.cpp:92
+Help	UIMenu.cpp:445
+Hide	Hide.cpp:80
+HideTable	Hide.cpp:96
+Horse	EventsMenu.cpp:64
+Horse Combat	EventsMenu.cpp:66
+Horse Combat Position X	Camera.cpp:73
+Horse Combat Position Y	Camera.cpp:75
+Horse Combat Position Z	Camera.cpp:77
+Horse Position X	Camera.cpp:67
+Horse Position Y	Camera.cpp:69
+Horse Position Z	Camera.cpp:71
+Horse Transition	EventsMenu.cpp:68
+Idle	Headbob.cpp:47
+Idle must be active for this to work	Headbob.cpp:62
+Idle Rotation	Headbob.cpp:64
+ImGui Demo	UIMenu.cpp:430
+Immersive Equipment Displays detected!	Hide.cpp:92
+Journal Menu	UIMenu.cpp:338
+Jumping	Hide.cpp:62
+Killmove	EventsMenu.cpp:56
+Lich	EventsMenu.cpp:83
+Lich Position X	Camera.cpp:98
+Lich Position Y	Camera.cpp:100
+Lich Position Z	Camera.cpp:102
+Lich Restrict Angle	RestrictAngles.cpp:62
+Logging	UIMenu.cpp:436
+MenuFont	UIMenu.cpp:604
+MenuFontSize	UIMenu.cpp:605
+MenuKey	UIMenu.cpp:598
+MenuMode	UIMenu.cpp:591
+Menus	UIMenu.cpp:439
+MenuTimeout	UIMenu.cpp:592
+Metrics/Debugger	UIMenu.cpp:422
+Module Data	UIMenu.cpp:405
+Mounted Max Looking Down	RestrictAngles.cpp:50
+Mounted Max Looking Up	RestrictAngles.cpp:48
+Mounted Restrict Angle	RestrictAngles.cpp:46
+Movements	Hide.cpp:57
+Moves the character's body in First Person Up/Down	General.cpp:61
+Near Distance	NearDistance.cpp:102
+NearDistanceTable	NearDistance.cpp:112
+On by default, Turn off for manual adjustment(s)	Fov.cpp:56
+Override Vanilla Arms on Movement	General.cpp:98
+Pitch Threshold	NearDistance.cpp:55
+Pitch Threshold for changing the fNearDistance automatically	NearDistance.cpp:55
+Player Combat Position X	Camera.cpp:61
+Player Combat Position Y	Camera.cpp:63
+Player Combat Position Z	Camera.cpp:65
+Player Position X	Camera.cpp:55
+Player Position Y	Camera.cpp:57
+Player Position Z	Camera.cpp:59
+Please use IED to hide weapons.	Hide.cpp:93
+Power Attack	Hide.cpp:70
+Profile Name:	UIMenu.cpp:529
+ProfileName	UIMenu.cpp:606
+Profiles	UIMenu.cpp:375
+Quiver	Hide.cpp:54
+Ragdoll	EventsMenu.cpp:58
+Reduce Near Distance when Pitch threshold is met	NearDistance.cpp:57
+Reset State	UIMenu.cpp:449
+Restores vanilla arms for movement	General.cpp:98
+Restrict Angles	RestrictAngles.cpp:72
+RestrictAnglesTable	RestrictAngles.cpp:82
+Restricts Down Angle to prevent clipping into Head/Body	RestrictAngles.cpp:44
+Restricts Left/Right Angle to prevent clipping into Head/Body	RestrictAngles.cpp:40
+Restricts Left/Right Angles to prevent clipping into Head/Body	RestrictAngles.cpp:46
+Restricts Up Angle to prevent clipping into Head/Body	RestrictAngles.cpp:42
+Restricts Up/Down Angles to prevent clipping into Head/Body	RestrictAngles.cpp:66
+Rotation setting to match camera rotation to head rotation. Valid values between 0.0 and 1.0 controlling the amount of rotation	Headbob.cpp:66
+Rotation setting to match camera rotation to head rotation. Valid values between 0.0 and 1.0 controlling the amount of rotation 	Headbob.cpp:64
+Run	Headbob.cpp:51
+Run Rotation	Headbob.cpp:68
+Save Profile	UIMenu.cpp:383
+Save Settings	UIMenu.cpp:511
+Scripted	EventsMenu.cpp:85
+Scripted Position X	Camera.cpp:104
+Scripted Position Y	Camera.cpp:106
+Scripted Position Z	Camera.cpp:108
+Scripted Restrict Angle	RestrictAngles.cpp:64
+Scripted Restrict Pitch	RestrictAngles.cpp:66
+Sets First Person Camera Combat Position X Relative to the Head Node if Headbob is Enable, otherwise Moves the Body	Camera.cpp:61
+Sets First Person Camera Combat Position Y Relative to the Head Node if Headbob is Enable, otherwise Moves the Body	Camera.cpp:63
+Sets First Person Camera Combat Position Z Relative to the Head Node if Headbob is Enable, otherwise Moves the Body	Camera.cpp:65
+Sets First Person Camera Dragon Riding Position X Relative to the Head Node	Camera.cpp:79
+Sets First Person Camera Dragon Riding Position Y Relative to the Head Node	Camera.cpp:81
+Sets First Person Camera Dragon Riding Position Z Relative to the Head Node	Camera.cpp:83
+Sets First Person Camera Horse Riding Combat Position X Relative to the Head Node	Camera.cpp:73
+Sets First Person Camera Horse Riding Combat Position Y Relative to the Head Node	Camera.cpp:75
+Sets First Person Camera Horse Riding Combat Position Z Relative to the Head Node	Camera.cpp:77
+Sets First Person Camera Horse Riding Position X Relative to the Head Node	Camera.cpp:67
+Sets First Person Camera Horse Riding Position Y Relative to the Head Node	Camera.cpp:69
+Sets First Person Camera Horse Riding Position Z Relative to the Head Node	Camera.cpp:71
+Sets First Person Camera Lich Position X Relative to the Head Node	Camera.cpp:98
+Sets First Person Camera Lich Position Y Relative to the Head Node	Camera.cpp:100
+Sets First Person Camera Lich Position Z Relative to the Head Node	Camera.cpp:102
+Sets First Person Camera Position X Relative to the Head Node if Headbob is Enable, otherwise Moves the Body	Camera.cpp:55
+Sets First Person Camera Position Y Relative to the Head Node if Headbob is Enable, otherwise Moves the Body	Camera.cpp:57
+Sets First Person Camera Position Z Relative to the Head Node if Headbob is Enable, otherwise Moves the Body	Camera.cpp:59
+Sets First Person Camera Vampire Lord Position X Relative to the Head Node	Camera.cpp:86
+Sets First Person Camera Vampire Lord Position Y Relative to the Head Node	Camera.cpp:88
+Sets First Person Camera Vampire Lord Position Z Relative to the Head Node	Camera.cpp:90
+Sets First Person Camera Werewolf Position X Relative to the Head Node	Camera.cpp:92
+Sets First Person Camera Werewolf Position Y Relative to the Head Node	Camera.cpp:94
+Sets First Person Camera Werewolf Position Z Relative to the Head Node	Camera.cpp:96
+Sets the camera position X for scripted forced third person	Camera.cpp:104
+Sets the camera position Y for scripted forced third person	Camera.cpp:106
+Sets the camera position Z for scripted forced third person	Camera.cpp:108
+Setting to hide Bow(s) on back to prevent camera clipping	Hide.cpp:52
+Setting to hide Quiver(s) on back to prevent camera clipping	Hide.cpp:54
+Setting to hide the body during Sneak Rolling	Hide.cpp:66
+Setting to hide the body while Attacking	Hide.cpp:68
+Setting to hide the body while Attacking with a Bow	Hide.cpp:72
+Setting to hide the body while in a Killmove	Hide.cpp:74
+Setting to hide the body while Jumping	Hide.cpp:62
+Setting to hide the body while Power Attacking	Hide.cpp:70
+Setting to hide the body while Sitting	Hide.cpp:58
+Setting to hide the body while Sleeping	Hide.cpp:60
+Setting to hide the body while Swimming	Hide.cpp:64
+Setting to hide Two Handed Weapon(s) on back to prevent camera clipping	Hide.cpp:50
+Sitting	Hide.cpp:58
+Sitting / Sleeping	NearDistance.cpp:61
+Sitting Max Looking Down	RestrictAngles.cpp:44
+Sitting Max Looking Up	RestrictAngles.cpp:42
+Sitting Restrict Angle	RestrictAngles.cpp:40
+Sleeping	Hide.cpp:60
+Sneak	Headbob.cpp:57
+Sneak Roll	Headbob.cpp:59
+Sneak Roll Rotation	Headbob.cpp:76
+Sneak Rotation	Headbob.cpp:74
+Sprint	Headbob.cpp:53
+Sprint Rotation	Headbob.cpp:70
+Stack Tool	UIMenu.cpp:417
+Style Editor	UIMenu.cpp:291
+Swimming	Hide.cpp:64
+Sync Sliders	Headbob.cpp:62
+Third Person	EventsMenu.cpp:87
+Third Person Arms	General.cpp:78
+Third Person Bow	General.cpp:88
+Third Person Bow Aim	General.cpp:90
+Third Person Crossbow	General.cpp:92
+Third Person Crossbow Aim	General.cpp:94
+Third Person Shield	General.cpp:84
+Third Person Shield Block	General.cpp:86
+Third Person Torch	General.cpp:80
+Third Person Torch Block	General.cpp:82
+Tools	UIMenu.cpp:413
+Transform	EventsMenu.cpp:77
+Two-Handed Weapon	Hide.cpp:50
+UIMenu Loaded.	UIMenu.cpp:118
+Vampire Lord	EventsMenu.cpp:79
+Vampire Lord Position X	Camera.cpp:86
+Vampire Lord Position Y	Camera.cpp:88
+Vampire Lord Position Z	Camera.cpp:90
+VampireLord Restrict Angle	RestrictAngles.cpp:58
+View	UIMenu.cpp:403
+Walk	Headbob.cpp:49
+Walk Rotation	Headbob.cpp:66
+Weaponary	Hide.cpp:49
+Werewolf	EventsMenu.cpp:81
+Werewolf Position X	Camera.cpp:92
+Werewolf Position Y	Camera.cpp:94
+Werewolf Position Z	Camera.cpp:96
+Werewolf Restrict Angle	RestrictAngles.cpp:60
+WindowName	UIMenu.cpp:590
