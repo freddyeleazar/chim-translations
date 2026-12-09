@@ -19,7 +19,8 @@ if (!pluginPath || !mapPath || !outPath) {
   process.exit(2);
 }
 
-const names = JSON.parse(fs.readFileSync(mapPath, 'utf8'));
+const names = JSON.parse(fs.readFileSync(mapPath, 'utf8').replace(/^\uFEFF/, ''));
+const subs = new Set((arg('--subs', 'FULL,DESC') || 'FULL,DESC').split(',').map((s) => s.trim().toUpperCase()));
 const b = fs.readFileSync(pluginPath);
 const headerSize = b.readUInt32LE(4);
 const headerEnd = 24 + headerSize;
@@ -80,18 +81,20 @@ function parseRange(buf, start, end) {
 const nodes = parseRange(b, headerEnd, b.length);
 const roundtrip = process.argv.includes('--verify-roundtrip');
 const touched = [];
+const touchedRecords = new Set();
 const applied = new Set();
 
 if (!roundtrip) {
   const walk = (n) => {
     if (n.kind === 'group') { n.children.forEach(walk); return; }
     for (const sub of n.subs) {
-      if (sub.sig !== 'FULL' && sub.sig !== 'DESC') continue;
+      if (!subs.has(sub.sig)) continue;
       const current = sub.data.toString('latin1').replace(/\0+$/, '');
       if (!Object.prototype.hasOwnProperty.call(names, current)) continue;
       sub.data = Buffer.concat([Buffer.from(names[current], 'latin1'), Buffer.from([0])]);
       n.dirty = true;
       applied.add(current);
+      touchedRecords.add(n.formId);
       touched.push({ sig: n.sig, formId: n.formId, from: current, to: names[current] });
     }
   };
@@ -192,8 +195,8 @@ for (let i = 0; i < beforeList.length; i++) {
   }
   if (signature(beforeList[i]) !== signature(afterList[i])) diffs++;
 }
-if (diffs !== touched.length) {
-  console.error(`unexpected modified records: ${diffs} (patched ${touched.length})`);
+if (diffs !== touchedRecords.size) {
+  console.error(`unexpected modified records: ${diffs} (patched ${touchedRecords.size} records, ${touched.length} fields)`);
   process.exit(1);
 }
 console.log(`patched ${touched.length} record(s) with ${applied.size} names; size ${b.length} -> ${output.length}`);
